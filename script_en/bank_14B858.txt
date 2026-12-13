@@ -1,0 +1,1051 @@
+#### 14B858:000 @148F94 term=FC
+Duel Masters is a trading card game
+where two players each bring<wait>
+their own deck
+and battle it out!<wait>
+#### 14B858:001 @148FDE term=FC
+A deck is 40 cards you pick
+from all the cards you own.<wait>
+During a duel, it becomes
+your draw pile.<wait>
+There are 2 rules
+for building a deck!<wait>
+A deck must have exactly 40 cards.
+No more, no less!<wait>
+And you can't put more than 4 cards
+with the same name in your deck.<wait>
+Follow these 2 rules and build
+any deck you like!<wait>
+#### 14B858:002 @1490AB term=FC
+In a duel, you and your opponent
+take turns playing.<wait>
+Each of those is called a turn.<wait>
+Basically, you can only use
+cards during your own turn.<wait>
+Use creatures and spells
+to attack your opponent,<wait>
+#### 14B858:003 @14911F term=F8
+break all their shields, then
+hit them with an attack to win!
+#### 14B858:004 @14914D term=FC
+Let me explain how to read
+Duel Masters cards.<wait>
+There are 2 kinds of cards:
+creatures and spells.<wait>
+#### 14B858:005 @149194 term=FC
+The stars of any duel are,
+of course, the creatures!<wait>
+Once used they stay in the
+battle zone and fight for you!<wait>
+#### 14B858:006 @1491E1 term=FC
+Their art frame is square, and
+their power is in the lower left.<wait>
+In a battle between creatures,
+the one with more power wins.<wait>
+If both have the same power,
+both go to the graveyard.<wait>
+#### 14B858:007 @149253 term=FC
+These spell cards
+support you in a duel.<wait>
+Every spell has a
+powerful effect,<wait>
+but after its effect, it goes to
+the graveyard. One use only.<wait>
+#### 14B858:008 @1492B2 term=FC
+Spell cards have an art frame
+with a rounded top.<wait>
+#### 14B858:009 @1492DA term=FC
+You pay a cost to use both
+creatures and spells.<wait>
+#### 14B858:010 @1492FB term=FC
+The cost is written here,
+in the card's upper left.<wait>
+To use a card, tap as much mana
+as this number<wait>
+to pay its mana cost.<wait>
+At least 1 of the mana you pay
+must be the same color<wait>
+as the card you're using.
+Use your mana wisely!<wait>
+#### 14B858:011 @14938C term=FC
+Some special abilities
+are shown as icons.<wait>
+You can check the details in
+the keyword explanations.<wait>
+#### 14B858:012 @1493D3 term=FC
+In a game, put the cursor
+on a card<wait>
+and press L to see
+the card's information.<wait>
+#### 14B858:013 @14940E term=FC
+Check a card's detailed
+abilities on this screen.<wait>
+#### 14B858:014 @149430 term=FC
+First, at the very top
+is the card's name.<wait>
+#### 14B858:015 @149448 term=FC
+For creature cards,
+their power is shown here.<wait>
+#### 14B858:016 @14946E term=FC
+The mana cost
+is shown here.<wait>
+#### 14B858:017 @149485 term=FC
+For creature cards,
+their race is shown here.<wait>
+#### 14B858:018 @1494AB term=FC
+This shows the
+card's rarity.<wait>
+It tells you how rare
+the card is.<wait>
+#### 14B858:019 @1494E7 term=FC
+Which set the card is from and its
+number in that set are shown here.<wait>
+#### 14B858:020 @149512 term=F8
+The card's detailed abilities
+are shown here.<wait>
+Read the explanation carefully
+before you use a card.
+#### 14B858:021 @14954E term=FC
+Cards have 2 states:
+tapped and untapped.<wait>
+#### 14B858:022 @149574 term=FC
+When a card is upright,
+it's untapped.<wait>
+That means the card
+can be used this turn.<wait>
+#### 14B858:023 @1495B2 term=FC
+When a card is turned sideways,
+it's tapped.<wait>
+Mana cards tapped to pay a cost,
+and creatures that attacked<wait>
+or blocked, end up
+in this state.<wait>
+A card that's already tapped
+can't be used again that turn<wait>
+for mana, attacking
+or blocking.<wait>
+#### 14B858:024 @14965F term=F8
+At the start of your turn,
+all your tapped cards<wait>
+get untapped and can
+be used again.
+#### 14B858:025 @1496A2 term=FC
+When your turn begins,
+first comes the untap step.<F6>
+#### 14B858:026 @1496C4 term=FC
+Untap all of your
+tapped cards.<F6>
+#### 14B858:027 @1496EB term=FC
+Next comes the draw step.
+"Draw" means take a card.<wait>
+Draw 1 card from
+the top of your deck.<F6>
+#### 14B858:028 @149738 term=FC
+A player whose deck runs
+out loses the game.<wait>
+Be careful not to
+draw too many cards.<wait>
+Also, the player who goes first
+can't draw on their first turn.<wait>
+It's a penalty for having
+the advantage of going first.<wait>
+The second player can draw
+from their first turn.<F6>
+#### 14B858:029 @1497DA term=FC
+In the mana charge step,
+you can put 1 card from your hand<wait>
+into the mana zone.
+This is called charging mana.<F6>
+#### 14B858:030 @149824 term=FC
+To play a card from your hand,
+tap cards in your mana zone<wait>
+to play creatures
+and spells.<wait>
+Without mana, you can't summon
+powerful creatures!<F6>
+#### 14B858:031 @14988E term=FC
+Once a card is in the mana zone,
+it's treated as mana.<wait>
+You can't battle with it
+or cast it as a spell anymore.<wait>
+Think carefully about which
+card you charge.<wait>
+If you don't want to charge,
+just pass this step.<F6>
+#### 14B858:032 @149918 term=FC
+In the main step, you can play
+as many cards from hand as you like.<F6>
+#### 14B858:033 @149943 term=FC
+The number in the card's
+upper left is its cost.<wait>
+Tap that much mana
+to play the card.<wait>
+The mana you tap must include
+at least 1 mana of the same<wait>
+civilization as the
+card you're playing.<F6>
+#### 14B858:034 @1499CF term=FC
+For example, to play this card,
+out of the 4 mana,<wait>
+at least 1 must be
+Nature mana.<F6>
+#### 14B858:035 @149A10 term=FC
+With cards and mana, you can play
+as many cards a turn as you like.<wait>
+Of course, you can also pass
+without playing any.<wait>
+When you have nothing left to play,
+go on to the next step.<F6>
+#### 14B858:036 @149A81 term=FC
+This is the step where your
+creatures attack your opponent.<wait>
+Creatures attack one at
+a time, in turn.<wait>
+First, choose 1 creature in your
+battle zone to attack with.<F6>
+#### 14B858:037 @149AEF term=FC
+Only creatures without summoning
+sickness can attack,<wait>
+and they must also
+be untapped.<F6>
+#### 14B858:038 @149B2D term=FC
+Next, choose the
+target of the attack.<F6>
+#### 14B858:039 @149B4B term=FC
+You can attack your
+opponent (their shields)<F6>
+#### 14B858:040 @149B6D term=FC
+or 1 of their tapped creatures
+in the battle zone.<F6>
+#### 14B858:041 @149B97 term=FC
+First, let's try attacking
+this opposing creature.<F6>
+#### 14B858:042 @149BB7 term=FC
+A creature that attacked is
+tapped to show it attacked.<F6>
+#### 14B858:043 @149BE2 term=FC
+When an opposing creature attacks,<wait>
+if you have a creature with Blocker
+in the battle zone,<F6>
+#### 14B858:044 @149C22 term=FC
+
+#### 14B858:045 @149C23 term=FC
+Hello, <CMD 0A>.
+I'm Duel Jacker Show!<wait>
+I hear you beat the Four Elites.
+Congratulations!<wait>
+Next you'll take on
+the Arena, right?<wait>
+Let me explain
+the places in town,<wait>
+so listen up if you want
+to get strong and win!<wait>
+#### 14B858:046 @149CA7 term=FC
+First, at the very top is your house.
+There you can tune your decks<wait>
+and check your record.
+You save your data there, too.<wait>
+#### 14B858:047 @149CEF term=FC
+When you want to duel,
+head to the shop or the Arena.<wait>
+#### 14B858:048 @149D0D term=FC
+The shop has free duels:
+1-point matches vs anyone you like.<wait>
+#### 14B858:049 @149D38 term=FC
+The Arena has 2-point matches:
+a 6-round knockout tournament!<wait>
+#### 14B858:050 @149D62 term=FC
+Win free duels or Arena duels
+and you get DP!<wait>
+Save up DP and the card shop
+will trade it for booster packs!<wait>
+Tune up your deck and
+go for the Arena title!<wait>
+#### 14B858:051 @149DCB term=FC
+Link play and option settings
+are at the DM Center.<wait>
+#### 14B858:052 @149DEF term=F8
+And that's about it.
+Got all that?<wait>
+Well then, go for the Arena
+title. Good luck!
+#### 14B858:053 @149E22 term=F8
+Welcome!
+Oh, a new face!<wait>
+Is this your first time
+playing Duel Masters?<wait>
+Alright, first I'll teach you
+the rules of Duel Masters!<wait>
+If you don't want to hear it,
+press START to skip.
+#### 14B858:054 @149E9E term=F8
+Got it? If you want to see
+the rules again,<wait>
+you can review them in
+the DM Center options.<wait>
+To celebrate you starting
+Duel Masters, take this!<wait>
+Pick 1 of these 5 decks.
+#### 14B858:055 @149F0F term=F8
+Just this once, as a special treat,
+I'll throw this in too!
+#### 14B858:056 @149F2E term=F8
+<CMD 0A> got lots
+more cards!<wait>
+Check your decks and cards
+at your house.<wait>
+When you want more cards,
+I'll trade you packs for DP.<wait>
+Well then, go for the Arena title.
+Good luck!
+#### 14B858:057 @149FA4 term=FC
+Please connect the link cable.
+B Button: Cancel
+#### 14B858:058 @149FC5 term=FC
+Press A to start the link.
+B Button: Cancel
+#### 14B858:059 @149FE7 term=FC
+Link error.
+Turn the power off and on again.
+#### 14B858:060 @14A002 term=FC
+　　　　☹Attack Trigger{K29D}
+An ability that activates
+when a creature attacks,
+after the target is chosen.
+It lets you attack and use
+a special ability at once.
+#### 14B858:061 @14A06C term=FC
+　　　　 ☹Crew Breaker{K29D}
+{K27B} icon
+When this creature breaks a
+shield, for each of your other
+creatures of the given race
+in the battle zone,
+break one more shield.
+#### 14B858:062 @14A0ED term=FC
+　　　　　　☹Combo{K29D}
+Cards that work together
+for a stronger effect.
+A high-power creature + Miele,
+Unicorn Fish + Saucer-Head
+Shark, a ↺ creature + Toel...
+The possibilities are endless!
+Find a combo of your own!
+#### 14B858:063 @14A18B term=FC
+　　　　　  ☹Survivor{K29D}
+☺ icon
+Your Survivors in the
+battle zone share each
+other's ☺ icon abilities.
+#### 14B858:064 @14A1E3 term=FC
+　　　　  ☹Shield Break{K29D}
+When a creature's attack puts
+a shield into the hand, that's
+called a shield break.
+If a spell or creature ability
+destroys a shield, that's not
+a break, so you can't use
+its Shield Trigger!
+#### 14B858:065 @14A273 term=FC
+　　 ☹Nature/Light Slayer{K29D}
+{K27C} icon
+A Nature or Light creature
+that battles this creature
+goes to the graveyard after
+the battle, win or lose.
+A Slayer limited by civilization.
+#### 14B858:066 @14A2F1 term=FC
+　　  ☹Summoning Sickness{K29D}
+A creature has summoning
+sickness the turn it's summoned,
+so it can't attack or
+use ↺ abilities.
+But even with summoning
+sickness, it can still block!
+#### 14B858:067 @14A371 term=FC
+　　  ☹Evolution Creature{K29D}
+Summoned on top of one of your
+creatures of the given race.
+It doesn't get summoning
+sickness, so it can attack or use
+↺ abilities the turn it's summoned.
+#### 14B858:068 @14A3F2 term=FC
+　　　  ☹Speed Attacker{K29D}
+ヽ icon
+A creature with this ability
+doesn't get summoning sickness,
+so it can attack or use ↺
+abilities the turn it's summoned.
+#### 14B858:069 @14A45A term=FC
+　　　　　　☹Slayer{K29D}
+{K27C} icon
+An opponent's creature that
+battles this creature goes to
+the graveyard after the battle,
+win or lose.
+#### 14B858:070 @14A4BB term=FC
+　　　　　　 ☹Saver{K29D}
+When one of your creatures of
+the given race would be put
+into the graveyard from the
+battle zone, you may put this
+creature into the graveyard
+instead, saving that creature.
+#### 14B858:071 @14A53B term=FC
+　　　　  ☹Tap Trigger{K29D}
+↺ icon
+Tap this creature instead of
+attacking to use a special
+ability. You can't use it with
+summoning sickness, when it's
+already tapped, or whenever
+the creature can't attack.
+#### 14B858:072 @14A5CD term=FC
+　　　　 ☹Deck Balance{K29D}
+Put a good balance of cheap
+and expensive cards in your deck.
+With only expensive cards,
+you'll be overrun early
+before you can do anything.
+With only cheap cards,
+you'll run out of steam late.
+#### 14B858:073 @14A65D term=FC
+　　　  ☹Power Attacker{K29D}
+This creature gets stronger
+by the given amount
+while it's attacking.
+After the attack, its power
+returns to normal.
+#### 14B858:074 @14A6C6 term=FC
+　　　　　　☹Hunter{K29D}
+GBA original ability
+If this creature loses a battle
+to a creature of the given race,
+it doesn't go to the graveyard,
+and the creature of that race
+goes to the graveyard instead.
+#### 14B858:075 @14A757 term=FC
+　　　　 ☹Light Blocker{K29D}
+{K278} icon
+When an opponent's Light creature
+attacks you or your creatures,
+tap this creature to make the
+attacker battle this blocker.
+A Blocker limited by civilization.
+#### 14B858:076 @14A7F9 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 14B858:077 @14A85A term=FC
+The blocking creature is also
+tapped as a sign it blocked.<wait>
+Now, it's a battle
+between creatures!<F6>
+#### 14B858:078 @14A895 term=FC
+On the battle screen, the attacking
+creature is at the upper left,<F6>
+#### 14B858:079 @14A8BD term=FC
+and the creature being attacked
+is at the lower right.<F6>
+#### 14B858:080 @14A8E1 term=FF
+A battle between creatures
+is a contest of power!<wait>
+The bigger power wins.
+Same power: both are destroyed.
+#### 14B858:081 @14A927 term=FC
+The creature that loses
+goes to the graveyard.<wait>
+If they tie, both creatures
+go to the graveyard.<F6>
+#### 14B858:082 @14A970 term=FC
+As long as you have creatures that
+can attack, you can keep attacking.<F6>
+#### 14B858:083 @14A999 term=FC
+Now let's try attacking
+your opponent's shields.<F6>
+#### 14B858:084 @14A9B5 term=FC
+First, declare an attack on
+your opponent's shields.<wait>
+After your opponent decides
+not to block,<wait>
+choose which shield
+to break.<F6>
+#### 14B858:085 @14AA18 term=FF
+A broken shield goes into
+its owner's hand.<wait>
+So being attacked gives you more
+cards: a chance to strike back!<wait>
+And if a broken shield
+that goes to the hand<wait>
+is a Shield Trigger card,
+without paying its mana cost<wait>
+you can use it
+right then and there.
+#### 14B858:086 @14AAB0 term=FC
+Cards you'd normally only use
+in your main step<wait>
+can be used for free. Shield
+Triggers can turn the duel around!<wait>
+Think carefully about which
+shield to break!<F6>
+#### 14B858:087 @14AB1A term=FC
+After breaking all
+of your opponent's shields,<F6>
+#### 14B858:088 @14AB32 term=FC
+
+#### 14B858:089 @14AB33 term=FC
+the player who hits the opponent
+directly wins!<F6>
+#### 14B858:090 @14AB56 term=FC
+About Attack Trigger.
+A: Select  B: Back
+#### 14B858:091 @14AB74 term=FC
+About Crew Breaker.
+A: Select  B: Back
+#### 14B858:092 @14AB93 term=FC
+About combos.
+A: Select  B: Back
+#### 14B858:093 @14ABB1 term=FC
+About Survivor.
+A: Select  B: Back
+#### 14B858:094 @14ABCE term=FC
+About shield breaks.
+A: Select  B: Back
+#### 14B858:095 @14ABEE term=FC
+About Nature/Light Slayer.
+A: Select  B: Back
+#### 14B858:096 @14AC10 term=FC
+About summoning sickness.
+A: Select  B: Back
+#### 14B858:097 @14AC2C term=FC
+About evolution creatures.
+A: Select  B: Back
+#### 14B858:098 @14AC4E term=FC
+About Speed Attacker.
+A: Select  B: Back
+#### 14B858:099 @14AC6F term=FC
+About Slayer.
+A: Select  B: Back
+#### 14B858:100 @14AC8A term=FC
+About Saver.
+A: Select  B: Back
+#### 14B858:101 @14ACA5 term=FC
+About Tap Trigger.
+A: Select  B: Back
+#### 14B858:102 @14ACC3 term=FC
+Tips on deck balance.
+A: Select  B: Back
+#### 14B858:103 @14ACE4 term=FC
+About Power Attacker.
+A: Select  B: Back
+#### 14B858:104 @14AD03 term=FC
+About Hunter.
+A: Select  B: Back
+#### 14B858:105 @14AD1D term=FC
+About Light Blocker.
+A: Select  B: Back
+#### 14B858:106 @14AD3B term=FC
+About Fire/Nature Blocker.
+A: Select  B: Back
+#### 14B858:107 @14AD5E term=FC
+About Blocker.
+A: Select  B: Back
+#### 14B858:108 @14AD7A term=FC
+About Darkness Blocker.
+A: Select  B: Back
+#### 14B858:109 @14AD98 term=FC
+About Shield Trigger.
+A: Select  B: Back
+#### 14B858:110 @14ADB3 term=FC
+About Triple Breaker.
+A: Select  B: Back
+#### 14B858:111 @14ADD0 term=FC
+About Double Breaker.
+A: Select  B: Back
+#### 14B858:112 @14ADED term=FC
+　　 ☹Fire/Nature Blocker{K29D}
+{K278} icon
+When an opponent's Fire or Nature
+creature attacks you or your
+creatures, tap this creature to
+make the attacker battle it.
+A Blocker limited by civilization.
+#### 14B858:113 @14AE97 term=FC
+　　　　　　☹Blocker{K29D}
+{K278} icon
+When an opponent's creature
+attacks you or your creatures,
+tap this creature to make the
+attacker battle this blocker.
+Only blockers can stop
+your opponent's attacks!
+#### 14B858:114 @14AF49 term=FC
+　　　 ☹Darkness Blocker{K29D}
+{K278} icon
+When an opponent's Darkness
+creature attacks you or your
+creatures, tap this creature to
+make the attacker battle it.
+A Blocker limited by civilization.
+#### 14B858:115 @14AFEB term=FC
+　　　　☹Shield Trigger{K29D}
+{K27F} icon
+If a broken shield is a card
+with Shield Trigger, you can
+play it at once without
+paying its mana cost.
+Shield Triggers are your
+chance for a big comeback!
+#### 14B858:116 @14B05F term=FC
+　　　　☹Triple Breaker{K29D}
+{K27A} icon
+An ability that breaks 3 shields
+with a single attack!
+But just like Double Breaker,
+when the opponent has 2 or fewer
+shields, you can't break them
+and finish them in one attack.
+#### 14B858:117 @14B0E5 term=FC
+　　　  ☹Double Breaker{K29D}
+{K279} icon
+An ability that breaks 2 shields
+with a single attack!
+But when the opponent has only
+1 shield, you can't break it
+and finish them in one attack.
+#### 14B858:118 @14B15C term=FC
+Connect to Duel Masters GC
+and press the A Button.
+B Button: Back to the title
+#### 14B858:119 @14B195 term=FC
+Linked with Duel Masters GC.
+Don't unplug the GBA cable
+or turn off the power.
+#### 14B858:120 @14B1CA term=F8
+Link successful!
+Got the secret card <CMD 0A>
+and Deck Recipe 100!
+#### 14B858:121 @14B1F5 term=F8
+Link successful!
+You already have the secret card.
+#### 14B858:122 @14B213 term=F8
+Data saved.
+#### 14B858:123 @14B222 term=FC
+Turn off the power and
+unplug the GBA cable.
+#### 14B858:124 @14B23D term=FC
+Link error!
+Turn the power off and on again.
+#### 14B858:125 @14B257 term=FC
+Use a link cable
+to trade cards.
+#### 14B858:126 @14B277 term=FC
+Use a link cable to
+trade entire decks.
+#### 14B858:127 @14B29C term=F8
+Your deck case has
+no empty space!
+#### 14B858:128 @14B2B5 term=FC
+Returning to the DM Center.
+#### 14B858:129 @14B2C2 term=FD
+Is this OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:130 @14B2E0 term=FD
+Cancel the trade?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:131 @14B305 term=FD
+Is this deck OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:132 @14B327 term=FD
+Trade without giving a deck.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:133 @14B34E term=FC
+Waiting for the other player...
+B Button: Cancel
+#### 14B858:134 @14B36D term=FD
+Giving this card away will leave
+a deck with 39 cards or fewer!<wait>
+Trade anyway?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 14B858:135 @14B3B5 term=FD
+Giving this card away will leave
+you unable to build a deck!<wait>
+Trade anyway?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 14B858:136 @14B3FC term=F8
+The trade was cancelled.
+Please press the A Button.
+#### 14B858:137 @14B41D term=F8
+Data saved.<wait>
+Trade complete!
+Got Deck Recipe 99!
+#### 14B858:138 @14B44D term=F8
+Data saved.<wait>
+Trade complete!
+#### 14B858:139 @14B469 term=F8
+No trade was made.
+#### 14B858:140 @14B478 term=F8
+Some decks can't be used anymore
+because cards were removed.<wait>
+Please check the decks
+that can't be used.
+#### 14B858:141 @14B4B0 term=FD
+Done checking decks?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:142 @14B4D5 term=FD
+If you start a new game, when
+your data is saved,<wait>
+your old save data
+will be erased.<wait>
+Start a new game?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 14B858:143 @14B535 term=FC
+The basics of Duel Masters.
+A: Select  B: Back
+#### 14B858:144 @14B554 term=FC
+How to read a card.
+A: Select  B: Back
+#### 14B858:145 @14B576 term=FC
+About untapping and drawing.
+A: Select  B: Back
+#### 14B858:146 @14B597 term=FC
+About the mana charge step.
+A: Select  B: Back
+#### 14B858:147 @14B5B9 term=FC
+About the main step.
+A: Select  B: Back
+#### 14B858:148 @14B5D7 term=FC
+About attacking and blocking.
+A: Select  B: Back
+#### 14B858:149 @14B5F7 term=FC
+Your deck can contain
+any card.
+#### 14B858:150 @14B612 term=FC
+Decks with GBA original cards
+can't be used.
+#### 14B858:151 @14B634 term=F8
+You have no 40-card deck.
+#### 14B858:152 @14B645 term=F8
+You have no 40-card deck
+without GBA original cards.
+#### 14B858:153 @14B66A term=FD
+Is this deck OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:154 @14B68C term=FC
+Waiting for the other player...
+B Button: Cancel
+#### 14B858:155 @14B6A6 term=FC
+Decks with GBA original cards
+can't be used.
+#### 14B858:156 @14B6C8 term=FC
+<CMD 0A> VS
+<CMD 0B>  Duel start!
+#### 14B858:157 @14B6DC term=FC
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!<wait>
+#### 14B858:158 @14B71E term=FC
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!<wait>
+#### 14B858:159 @14B744 term=FC
+Too bad!
+<CMD 0A> wins.<wait>
+<CMD 0B>
+got 200 DP!<wait>
+And <CMD 0B> also
+got Deck Recipe 98!<wait>
+#### 14B858:160 @14B783 term=FC
+Too bad!
+<CMD 0A> wins.<wait>
+<CMD 0B>
+got 200 DP!<wait>
+#### 14B858:161 @14B7A6 term=FD
+Duel the same opponent again?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:162 @14B7D1 term=FC
+Waiting for the other player...
+#### 14B858:163 @14B7DE term=F8
+The link was canceled.
+A Button: Back to DM Center
+#### 14B858:164 @14B7FD term=FC
+Returning to the DM Center.
+#### 14B858:165 @14B80B term=FC
+Back to the main menu.
+#### 14B858:166 @14B819 term=FD
+Cancel the trade?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14B858:167 @14B83E term=F8
+You already have
+that deck recipe.
+#### 14B858:168 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:169 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:170 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:171 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:172 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:173 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:174 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:175 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:176 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:177 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:178 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:179 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:180 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:181 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:182 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:183 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:184 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:185 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:186 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:187 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:188 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:189 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:190 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:191 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:192 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:193 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:194 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:195 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:196 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:197 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:198 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:199 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:200 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:201 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:202 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:203 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:204 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:205 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:206 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:207 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:208 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:209 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:210 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:211 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:212 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:213 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:214 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:215 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:216 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:217 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:218 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:219 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:220 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:221 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:222 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:223 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:224 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:225 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:226 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:227 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:228 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:229 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:230 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:231 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:232 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:233 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:234 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:235 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:236 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:237 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:238 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:239 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:240 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:241 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:242 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:243 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:244 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:245 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:246 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:247 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:248 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:249 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:250 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:251 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:252 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:253 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:254 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず
+#### 14B858:255 @14B855 term=FC
+　　　[94]」ぼずガ」ぼずォ[90]ぼず[1F][91]ぼずM[91]ぼず[94][91]ぼず[E1][91]ぼずS[92]ぼずイ[92]ぼずレ[92]ぼず<wait>
+[92]ぼずわ[93]ぼずモ[93]ぼずで[94]ぼず0[94]ぼずH[94]ぼずせ[94]ぼずゆ[94]ぼずォ[94]ぼず[E7][94]ぼずぶ[95]ぼずN[95]ぼずと[95]ぼずイ[95]ぼず[5F]をぼず[A2]をぼずトをぼず[EB]をぼず8ぁぼずレぁぼず♡ぃぼず「ぃぼずぺぅぼずCぅぼずマぅぼずばぇぼずむぇぼず[EF]ぇぼずーぉぼずKぉぼずすぉぼずぁぉぼずキぉぼず[E2]ぉぼず"ゃぼず▼ゃぼずァゃぼず[EF]ゃぼずづゅぼず8ゅぼずいゅぼずヒゅぼず[EF]ゅぼず"ょぼずょょぼずどっぼず.っぼず‥っぼずナっぼず[E7]っぼずぎ[A0]ぼずし[A0]ぼず[ED][A0]ぼずろ[A1]ぼず[E3][A1]ぼずて[A2]ぼず{K1A2}ぼずち[A3]ぼず石ぼずZ‥ぼずサ‥ぼず▶・ぼずヘ・ぼずγヲぼずニヲぼずWァぼず<nl2>ァぼずZィぼず[95]ィぼずスィぼず[E1]ィぼず'ゥぼずたゥぼずぅゥぼずオゥぼずぺェぼず[B0]ェぼずゔォぼず2ォぼず3ォぼずVォぼずとォぼず[93]ォぼずアォぼずホォぼず[EE]ォぼずばャぼず、ャぼずNャぼずそャぼずれャぼず・ャぼずテャぼず[E4]ャぼずぐュぼず‾ュぼず▶ュぼずδュぼずはュぼずぃュぼずウュぼずミュぼず[ED]ュぼずぁョぼずIッぼず[EB]ッぼず[5F][B0]ぼず[E5][B0]ぼずβアぼず[95]アぼずハアぼず[F5]アぼずべイぼず"イぼず=イぼずWイぼずぬイぼずゃイぼずオイぼずツイぼず<CMD B2>ぼずごウぼず'ウぼずNウぼずすウぼずオウぼず

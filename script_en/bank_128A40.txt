@@ -1,0 +1,512 @@
+#### 128A40:000 @127C78 term=FC
+
+#### 128A40:001 @127C79 term=FC
+Hanusa<nl2>Radiance Elemental
+#### 128A40:002 @127C9D term=FC
+Urth<nl2>Purifying Elemental
+#### 128A40:003 @127CAB term=FC
+Gran Gure<nl2>Space Guardian
+#### 128A40:004 @127CC1 term=FC
+Rayla<nl2>Truth Enforcer
+#### 128A40:005 @127CD2 term=FC
+Szubs Kin<nl2>Twilight Guardian
+#### 128A40:006 @127CE8 term=FC
+Lah<nl2>Purification Enforcer
+#### 128A40:007 @127CF7 term=FC
+Dia Nork<nl2>Moonlight Guardian
+#### 128A40:008 @127D0C term=FC
+Chilias<nl2>the Oracle
+#### 128A40:009 @127D18 term=FC
+Holy Awe
+#### 128A40:010 @127D23 term=FC
+Laser Wing
+#### 128A40:011 @127D2F term=FC
+Toel<nl2>Vizier of Hope
+#### 128A40:012 @127D3D term=FC
+Lok<nl2>Vizier of Hunting
+#### 128A40:013 @127D4B term=FC
+Frei<nl2>Vizier of Air
+#### 128A40:014 @127D59 term=FC
+Ruby Grass
+#### 128A40:015 @127D6A term=FC
+Iocant<nl2>the Oracle
+#### 128A40:016 @127D76 term=FC
+Moonlight Flash
+#### 128A40:017 @127D83 term=FC
+Senatine Jade Tree
+#### 128A40:018 @127D95 term=FC
+Iere<nl2>Vizier of Bullets
+#### 128A40:019 @127DA3 term=FC
+Miele<nl2>Vizier of Lightning
+#### 128A40:020 @127DB1 term=FC
+Emerald Grass
+#### 128A40:021 @127DC4 term=FC
+Reusol<nl2>the Oracle
+#### 128A40:022 @127DD1 term=FC
+La Ura Giga<nl2>Sky Guardian
+#### 128A40:023 @127DE5 term=FC
+Sonic Wing
+#### 128A40:024 @127DF0 term=FC
+Solar Ray
+#### 128A40:025 @127DF8 term=FC
+Aqua Sniper
+#### 128A40:026 @127E03 term=FC
+King Depthcon
+#### 128A40:027 @127E0D term=FC
+King Ripped-Hide
+#### 128A40:028 @127E1A term=FC
+Seamine
+#### 128A40:029 @127E20 term=FC
+Aqua Knight
+#### 128A40:030 @127E28 term=FC
+Saucer-Head Shark
+#### 128A40:031 @127E36 term=FC
+Tropico
+#### 128A40:032 @127E3C term=FC
+Unicorn Fish
+#### 128A40:033 @127E4F term=FC
+Teleportation
+#### 128A40:034 @127E5A term=FC
+Crystal Memory
+#### 128A40:035 @127E65 term=FC
+Illusionary Merfolk
+#### 128A40:036 @127E73 term=FC
+Revolver Fish
+#### 128A40:037 @127E81 term=FC
+Faerie Child
+#### 128A40:038 @127E8E term=FC
+Aqua Soldier
+#### 128A40:039 @127E99 term=FC
+King Coral
+#### 128A40:040 @127EA4 term=FC
+Cyber Brain
+#### 128A40:041 @127EB0 term=FC
+Phantom Fish
+#### 128A40:042 @127EBC term=FC
+Aqua Hulcus
+#### 128A40:043 @127EC5 term=FC
+Candy Drop
+#### 128A40:044 @127ED3 term=FC
+Hunter Fish
+#### 128A40:045 @127EE5 term=FC
+Aqua Vehicle
+#### 128A40:046 @127EEF term=FC
+Aqua Guard
+#### 128A40:047 @127EF8 term=FC
+Virtual Tripwire
+#### 128A40:048 @127F05 term=FC
+Spiral Gate
+#### 128A40:049 @127F11 term=FC
+Deathliger<nl2>Lion of Chaos
+#### 128A40:050 @127F23 term=FC
+Zagaan<nl2>Knight of Darkness
+#### 128A40:051 @127F33 term=FC
+Vampire Silphy
+#### 128A40:052 @127F3D term=FC
+Gigargon
+#### 128A40:053 @127F44 term=FC
+Night Master<nl2>Shadow of Decay
+#### 128A40:054 @127F54 term=FC
+Gigaberos
+#### 128A40:055 @127F5B term=FC
+Gigagiele
+#### 128A40:056 @127F62 term=FC
+Dark Clown
+#### 128A40:057 @127F6C term=FC
+Terror Pit
+#### 128A40:058 @127F77 term=FC
+Creeping Plague
+#### 128A40:059 @127F83 term=FC
+Swamp Worm
+#### 128A40:060 @127F93 term=FC
+Masked Horror<nl2>Shadow of Scorn
+#### 128A40:061 @127FA4 term=FC
+Dark Raven<nl2>Shadow of Grief
+#### 128A40:062 @127FB6 term=FC
+Bone Spider
+#### 128A40:063 @127FCB term=FC
+Stinger Worm
+#### 128A40:064 @127FDC term=FC
+Dark Reversal
+#### 128A40:065 @127FE7 term=FC
+Skeleton Soldier<nl2>the Defiled
+#### 128A40:066 @127FFA term=FC
+Bone Assassin<nl2>the Ripper
+#### 128A40:067 @12800D term=FC
+Bloody Squito
+#### 128A40:068 @12801C term=FC
+Writhing Bone Ghoul
+#### 128A40:069 @12802D term=FC
+Wandering Braineater
+#### 128A40:070 @12803F term=FC
+Black Feather<nl2>Shadow of Rage
+#### 128A40:071 @128052 term=FC
+Death Smoke
+#### 128A40:072 @12805B term=FC
+Ghost Touch
+#### 128A40:073 @128065 term=FC
+Scarlet Skyterror
+#### 128A40:074 @128073 term=FC
+Astrocomet Dragon
+#### 128A40:075 @12807E term=FC
+Gatling Skyterror
+#### 128A40:076 @12808C term=FC
+Bolshack Dragon
+#### 128A40:077 @12809B term=FC
+Explosive Fighter Ucarn
+#### 128A40:078 @1280A8 term=FC
+Draglide
+#### 128A40:079 @1280B2 term=FC
+Nomad Hero Gigio
+#### 128A40:080 @1280C3 term=FC
+Rothus<nl2>the Traveler
+#### 128A40:081 @1280D3 term=FC
+Magma Gazer
+#### 128A40:082 @1280DF term=FC
+Chaos Strike
+#### 128A40:083 @1280E9 term=FC
+Stonesaur
+#### 128A40:084 @1280F3 term=FC
+Meteosaur
+#### 128A40:085 @1280FC term=FC
+Armored Walker Urherion
+#### 128A40:086 @12810A term=FC
+Super Explosive Volcanodon
+#### 128A40:087 @12811A term=FC
+Onslaughter Triceps
+#### 128A40:088 @128127 term=FC
+Tornado Flame
+#### 128A40:089 @128133 term=FC
+Fire Sweeper Burning Hellion
+#### 128A40:090 @128145 term=FC
+Fatal Attacker Horvath
+#### 128A40:091 @128154 term=FC
+Immortal Baron<nl2>Vorg
+#### 128A40:092 @128165 term=FC
+Brawler Zyler
+#### 128A40:093 @128171 term=FC
+Artisan Picora
+#### 128A40:094 @12817B term=FC
+Deadly Fighter Braid Claw
+#### 128A40:095 @12818D term=FC
+Crimson Hammer
+#### 128A40:096 @128199 term=FC
+Burning Power
+#### 128A40:097 @1281A6 term=FC
+Roaring Great-Horn
+#### 128A40:098 @1281B6 term=FC
+Deathblade Beetle
+#### 128A40:099 @1281C6 term=FC
+Tower Shell
+#### 128A40:100 @1281CE term=FC
+Thorny Mandra
+#### 128A40:101 @1281DA term=FC
+Storm Shell
+#### 128A40:102 @1281E3 term=FC
+Tri-horn Shepherd
+#### 128A40:103 @1281F2 term=FC
+Red-Eye Scorpion
+#### 128A40:104 @128201 term=FC
+Stampeding Longhorn
+#### 128A40:105 @128210 term=FC
+Natural Snare
+#### 128A40:106 @12821C term=FC
+Aura Blast
+#### 128A40:107 @128227 term=FC
+Poisonous Dahlia
+#### 128A40:108 @128231 term=FC
+Forest Hornet
+#### 128A40:109 @12823D term=FC
+Coiling Vines
+#### 128A40:110 @128245 term=FC
+Dome Shell
+#### 128A40:111 @12824E term=FC
+Poisonous Mushroom
+#### 128A40:112 @128258 term=FC
+Pangaea's Song
+#### 128A40:113 @128263 term=FC
+Fear Fang
+#### 128A40:114 @128277 term=FC
+Golden Wing Striker
+#### 128A40:115 @12828D term=FC
+Mighty Shouter
+#### 128A40:116 @1282A2 term=FC
+Bronze-Arm Tribe
+#### 128A40:117 @1282BB term=FC
+Steel Smasher
+#### 128A40:118 @1282CD term=FC
+Burning Mane
+#### 128A40:119 @1282E1 term=FC
+Ultimate Force
+#### 128A40:120 @1282EE term=FC
+Dimension Gate
+#### 128A40:121 @1282FD term=FC
+Ladia Bale<nl2>the Inspirational
+#### 128A40:122 @128311 term=FC
+Ethel<nl2>Star Sea Elemental
+#### 128A40:123 @128320 term=FC
+Phal Eega<nl2>Dawn Guardian
+#### 128A40:124 @128332 term=FC
+Laguna<nl2>Lightning Enforcer
+#### 128A40:125 @128343 term=FC
+Spiral Grass
+#### 128A40:126 @128356 term=FC
+Larba Geer<nl2>the Immaculate
+#### 128A40:127 @128367 term=FC
+Wyn<nl2>the Oracle
+#### 128A40:128 @128372 term=FC
+Diamond Cutter
+#### 128A40:129 @128380 term=FC
+Magris<nl2>Vizier of Magnetism
+#### 128A40:130 @128390 term=FC
+Fonch<nl2>the Oracle
+#### 128A40:131 @12839C term=FC
+Reso Pacos<nl2>Clear Sky Guardian
+#### 128A40:132 @1283B1 term=FC
+Logic Cube
+#### 128A40:133 @1283BD term=FC
+Crystal Paladin
+#### 128A40:134 @1283CB term=FC
+Plasma Chaser
+#### 128A40:135 @1283D8 term=FC
+King Nautilus
+#### 128A40:136 @1283E3 term=FC
+Aqua Bouncer
+#### 128A40:137 @1283EE term=FC
+Hypersquid Walter
+#### 128A40:138 @1283F3 term=FC
+Crystal Lancer
+#### 128A40:139 @1283FE term=FC
+Stained Glass
+#### 128A40:140 @128408 term=FC
+Deep Operation
+#### 128A40:141 @128418 term=FC
+Corile
+#### 128A40:142 @12841E term=FC
+Scissor Eye
+#### 128A40:143 @128426 term=FC
+Aqua Shooter
+#### 128A40:144 @128430 term=FC
+Recon Operation
+#### 128A40:145 @12843A term=FC
+Ultracide Worm
+#### 128A40:146 @12844E term=FC
+Dark Titan Maginn
+#### 128A40:147 @12845B term=FC
+General Dark Fiend
+#### 128A40:148 @12846B term=FC
+Poison Worm
+#### 128A40:149 @12847D term=FC
+Amber Piercer
+#### 128A40:150 @128488 term=FC
+Chaos Worm
+#### 128A40:151 @128497 term=FC
+Gray Balloon<nl2>Shadow of Greed
+#### 128A40:152 @1284AA term=FC
+Lost Soul
+#### 128A40:153 @1284B2 term=FC
+Gigastand
+#### 128A40:154 @1284BA term=FC
+Horrid Worm
+#### 128A40:155 @1284CA term=FC
+Marrow Ooze<nl2>the Twister
+#### 128A40:156 @1284DB term=FC
+Critical Blade
+#### 128A40:157 @1284E9 term=FC
+Armored Blaster Valdios
+#### 128A40:158 @1284FC term=FC
+Bolzard Dragon
+#### 128A40:159 @12850C term=FC
+Metalwing Skyterror
+#### 128A40:160 @12851C term=FC
+Bombersaur
+#### 128A40:161 @128526 term=FC
+Dogarn<nl2>the Marauder
+#### 128A40:162 @128533 term=FC
+Armored Cannon Balbaro
+#### 128A40:163 @128545 term=FC
+Cavalry General Curatops
+#### 128A40:164 @128556 term=FC
+Burst Shot
+#### 128A40:165 @128561 term=FC
+Galsaur
+#### 128A40:166 @128569 term=FC
+Mini Titan Gett
+#### 128A40:167 @128577 term=FC
+Engineer Kipo
+#### 128A40:168 @128582 term=FC
+Rumble Gate
+#### 128A40:169 @12858C term=FC
+Fighter Dual Fang
+#### 128A40:170 @1285A6 term=FC
+Xeno Mantis
+#### 128A40:171 @1285B0 term=FC
+Fortress Shell
+#### 128A40:172 @1285BB term=FC
+Rumbling Terahorn
+#### 128A40:173 @1285C8 term=FC
+Elf-X
+#### 128A40:174 @1285D2 term=FC
+Barkwhip<nl2>the Smasher
+#### 128A40:175 @1285EF term=FC
+Silver Fist
+#### 128A40:176 @128600 term=FC
+Mana Crisis
+#### 128A40:177 @128609 term=FC
+Leaping Tornado Horn
+#### 128A40:178 @12861A term=FC
+Silver Axe
+#### 128A40:179 @12862D term=FC
+Essence Elf
+#### 128A40:180 @128637 term=FC
+Rainbow Stone
+#### 128A40:181 @128643 term=FC
+Miar<nl2>Comet Elemental
+#### 128A40:182 @128651 term=FC
+Sieg Balicula<nl2>the Intense
+#### 128A40:183 @128665 term=FC
+Raza Vega<nl2>Thunder Guardian
+#### 128A40:184 @12867A term=FC
+Alek<nl2>Solidity Enforcer
+#### 128A40:185 @12868B term=FC
+Logic Sphere
+#### 128A40:186 @128698 term=FC
+Ra Vu<nl2>Seeker of Lightning
+#### 128A40:187 @1286AB term=FC
+Sparkle Flower
+#### 128A40:188 @1286BE term=FC
+Boomerang Comet
+#### 128A40:189 @1286C9 term=FC
+Aless<nl2>the Oracle
+#### 128A40:190 @1286D4 term=FC
+Ur Pale<nl2>Seeker of Sunlight
+#### 128A40:191 @1286E7 term=FC
+Lena<nl2>Vizier of Brilliance
+#### 128A40:192 @1286F5 term=FC
+Sundrop Armor
+#### 128A40:193 @1286FE term=FC
+Chaos Fish
+#### 128A40:194 @12870F term=FC
+Legendary Bynor
+#### 128A40:195 @12871F term=FC
+Aqua Deformer
+#### 128A40:196 @12872B term=FC
+King Neptas
+#### 128A40:197 @128736 term=FC
+Streaming Shaper
+#### 128A40:198 @128746 term=FC
+King Ponitas
+#### 128A40:199 @128752 term=FC
+Stinger Ball
+#### 128A40:200 @12875E term=FC
+Flood Valve
+#### 128A40:201 @12876A term=FC
+Shtra
+#### 128A40:202 @12876F term=FC
+Angler Cluster
+#### 128A40:203 @12877C term=FC
+Emeral
+#### 128A40:204 @128781 term=FC
+Liquid Scope
+#### 128A40:205 @12878D term=FC
+Giriel<nl2>Ghastly Warrior
+#### 128A40:206 @12879C term=FC
+Jack Viper<nl2>Shadow of Doom
+#### 128A40:207 @1287B2 term=FC
+Gamil<nl2>Knight of Hatred
+#### 128A40:208 @1287C0 term=FC
+Scratchclaw
+#### 128A40:209 @1287C5 term=FC
+Ghastly Drain
+#### 128A40:210 @1287D1 term=FC
+Hang Worm<nl2>Fetid Larva
+#### 128A40:211 @1287E0 term=FC
+Baraga<nl2>Blade of Gloom
+#### 128A40:212 @1287EA term=FC
+Eldritch Poison
+#### 128A40:213 @1287F1 term=FC
+Mudman
+#### 128A40:214 @1287F6 term=FC
+Wailing Shadow Belbetphlo
+#### 128A40:215 @128808 term=FC
+Bone Piercer
+#### 128A40:216 @128813 term=FC
+Snake Attack
+#### 128A40:217 @12881C term=FC
+Garkago Dragon
+#### 128A40:218 @12882A term=FC
+Überdragon Jabaha
+#### 128A40:219 @128836 term=FC
+Boltail Dragon
+#### 128A40:220 @128844 term=FC
+Flametropus
+#### 128A40:221 @12884D term=FC
+Blaze Cannon
+#### 128A40:222 @128859 term=FC
+Muramasa<nl2>Duke of Blades
+#### 128A40:223 @128867 term=FC
+Armored Warrior Quelos
+#### 128A40:224 @128873 term=FC
+Searing Wave
+#### 128A40:225 @12887A term=FC
+Explosive Dude Joe
+#### 128A40:226 @128888 term=FC
+Baby Zoppe
+#### 128A40:227 @128892 term=FC
+Snip Striker Bullraizer
+#### 128A40:228 @1288A2 term=FC
+Volcanic Arrows
+#### 128A40:229 @1288AE term=FC
+Earthstomp Giant
+#### 128A40:230 @1288C6 term=FC
+Gigamantis
+#### 128A40:231 @1288D5 term=FC
+Dawn Giant
+#### 128A40:232 @1288ED term=FC
+Psyshroom
+#### 128A40:233 @1288F8 term=FC
+Aurora of Reversal
+#### 128A40:234 @128902 term=FC
+Masked Pomegranate
+#### 128A40:235 @12890A term=FC
+Pouch Shell
+#### 128A40:236 @128913 term=FC
+Mana Nexus
+#### 128A40:237 @12891F term=FC
+Raging Dash-Horn
+#### 128A40:238 @12892F term=FC
+Sword Butterfly
+#### 128A40:239 @12893B term=FC
+Sniper Mosquito
+#### 128A40:240 @128947 term=FC
+Roar of the Earth
+#### 128A40:241 @128951 term=FC
+Rimuel<nl2>Cloudbreak Elemental
+#### 128A40:242 @128960 term=FC
+Alcadeias<nl2>Lord of Spirits
+#### 128A40:243 @128970 term=FC
+Aeris<nl2>Flight Elemental
+#### 128A40:244 @12897F term=FC
+Ouks<nl2>Vizier of Restoration
+#### 128A40:245 @12898E term=FC
+Full Defensor
+#### 128A40:246 @12899A term=FC
+Re Bil<nl2>Seeker of Archery
+#### 128A40:247 @1289AD term=FC
+Fu Reil<nl2>Seeker of Storms
+#### 128A40:248 @1289BF term=FC
+Milieus<nl2>the Daystretcher
+#### 128A40:249 @1289D0 term=FC
+Mist Rias<nl2>Sonic Guardian
+#### 128A40:250 @1289E4 term=FC
+Screaming Sunburst
+#### 128A40:251 @1289F0 term=FC
+Amber Grass
+#### 128A40:252 @128A02 term=FC
+Kolon<nl2>the Oracle
+#### 128A40:253 @128A0D term=FC
+Gulan Rias<nl2>Speed Guardian
+#### 128A40:254 @128A22 term=FC
+Sarius<nl2>Vizier of Suppression
+#### 128A40:255 @128A31 term=FC
+Whisking Whirlwind

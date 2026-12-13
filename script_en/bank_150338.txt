@@ -1,0 +1,649 @@
+#### 150338:000 @14F460 term=FC
+　　　　　☹Hydro Zald{K29D}
+A Set 6 deck.
+A Hydro Hurricane and Gigazald
+combo deck! Line up darkness
+creatures, bounce enemy creatures
+with Hydro, then use Gigazald's
+ability to wreck your foe's
+battle zone and hand!
+#### 150338:001 @14F503 term=FC
+　　　　  ☹NAC Speed{K29D}
+A deck by NAC, No. 1.
+Pry open a path with light spells
+and attack with fire speed
+attackers! Speed decks run out of
+cards, but Mist Rias covers that.
+#### 150338:002 @14F57B term=FC
+　　　　☹NAC Survivor{K29D}
+A deck by NAC, No. 2.
+Attack all at once with
+unblockable Double Breakers!
+The key card is Split-Head
+Hydroturtle Q. Grow your hand,
+then line up a Survivor army!
+#### 150338:003 @14F5FC term=FC
+　　　　 ☹NAC Undead{K29D}
+A deck by NAC, No. 3.
+Darkness creatures fall fast,
+but in this deck, going to the
+graveyard is a good thing!
+Mongrel Man draws you cards, and
+Olgate gets to attack again!
+#### 150338:004 @14F68A term=FC
+　　　　 ☹NAC Tapper{K29D}
+A deck by NAC, No. 4.
+A fun deck packed with combos!
+Tap your foe's creatures with
+Miele or Craze Valkyrie, then
+attack with high-power creatures!
+With Mist Rias in the battle zone,
+you draw a card each time
+you summon Magnus!
+#### 150338:005 @14F742 term=FC
+　　　　 ☹NAC Surv 2{K29D}
+A deck by NAC, No. 5.
+Build mana and line up
+Survivors like crazy!
+Once your Survivors are out,
+just summoning and attacking
+grows your hand big-time.
+Then just attack while adding
+shields with spells!
+#### 150338:006 @14F7DF term=FC
+　　　　　☹NAC Beat{K29D}
+A deck by NAC, No. 6.
+Grow your hand with water spells
+and rush with fire creatures!
+Use Cocco Lupia to summon
+Bolmeteus fast!
+#### 150338:007 @14F857 term=FC
+　　　　 ☹NAC Trigger{K29D}
+A deck by NAC, No. 7.
+Lock down your defense with
+Shield Triggers and Aeropica's
+↺ability! Hold on until your foe
+runs out of steam, then finish
+with Ultra Mantis!
+#### 150338:008 @14F8CD term=FC
+　　　　☹NAC Darkness{K29D}
+A deck by NAC, No. 8.
+Evolve Ghosts into Jack Viper
+for an undying army!
+Now Daidalos can attack
+every single turn!
+If enemy creatures line up,
+wipe them out with Ballom.
+#### 150338:009 @14F966 term=FC
+　　　　　☹Totem Veil{K29D}
+A Set 6 deck.
+It hinders your foe's attacks
+with Slime Veil and
+Forbidding Totem!
+Use blockers well to wipe
+out enemy creatures!
+#### 150338:010 @14F9DC term=FC
+　　　　 ☹Aqua Hopper{K29D}
+A Set 6 deck.
+A water and nature speed deck.
+Summon small creatures like
+crazy from your overflowing hand!
+Plant Holy Awe in your shields,
+and your defense is solid too!
+#### 150338:011 @14FA55 term=FC
+　　　　　  ☹Chopper{K29D}
+A Set 6 deck.
+It wins when your foe's deck runs
+out. Grow mana and hand, and use
+Hell Slash aggressively!
+The Bliss Totem and Mystic
+Dreamscape combo lets you reuse
+the same cards again and again!
+#### 150338:012 @14FAE7 term=FC
+　　　　　☹Gaia Gear{K29D}
+A Set 5 deck.
+A nature and light speed deck.
+Draw cards with Mist Rias and
+summon Beast Folk fast!
+Blockers your foe summons get
+tapped by Larba Geer!
+#### 150338:013 @14FB67 term=FC
+　　　　　  ☹Red Hot{K29D}
+A Set 6 deck.
+The manly pure fire deck!
+From a turn-1 Braid Claw on,
+beat down nonstop with creatures!
+Beat your foe before
+your hand runs dry!
+#### 150338:014 @14FBE9 term=FC
+Booster pack Set 1.
+The basic set!
+#### 150338:015 @14FC02 term=FC
+Booster pack Set 2.
+Evolution creatures arrive!
+#### 150338:016 @14FC25 term=FC
+Booster pack Set 3.
+Mono-color decks power up!
+#### 150338:017 @14FC4A term=FC
+Booster pack Set 4.
+Light and darkness clash!
+#### 150338:018 @14FC6A term=FC
+Booster pack Set 5.
+New race: Survivors arrive!
+#### 150338:019 @14FC8F term=FC
+Booster pack Set 6.
+New ability: Tap Triggers arrive!
+#### 150338:020 @14FCB5 term=FC
+　 Sho
+#### 150338:021 @14FCBC term=FC
+　Hakuoh
+#### 150338:022 @14FCC5 term=FC
+　Kokujo
+#### 150338:023 @14FCCE term=FC
+　  Mimi
+#### 150338:024 @14FCD5 term=FC
+　　Gyujiro
+#### 150338:025 @14FCDF term=FC
+　 Mikuni
+#### 150338:026 @14FCE8 term=FC
+　 Aizen
+#### 150338:027 @14FCF1 term=FC
+　　Jamira
+#### 150338:028 @14FCFB term=FC
+　　  Toru
+#### 150338:029 @14FD02 term=FC
+Kabutomaru
+#### 150338:030 @14FD0B term=FC
+　　Rekuta
+#### 150338:031 @14FD13 term=FC
+　Sayuki
+#### 150338:032 @14FD1C term=FC
+　 Fuayu
+#### 150338:033 @14FD26 term=FC
+　　P-chan
+#### 150338:034 @14FD2D term=FC
+　Ota Q
+#### 150338:035 @14FD36 term=FC
+　　  Root
+#### 150338:036 @14FD3D term=FC
+　  Angel Command
+#### 150338:037 @14FD4C term=FC
+　　Starlight Tree
+#### 150338:038 @14FD59 term=FC
+　　　　Initiate
+#### 150338:039 @14FD66 term=FC
+　　　 Berserker
+#### 150338:040 @14FD74 term=FC
+　　　  Guardian
+#### 150338:041 @14FD82 term=FC
+　　 Light Bringer
+#### 150338:042 @14FD90 term=FC
+　　Mecha Thunder
+#### 150338:043 @14FD9E term=FC
+　　　 Leviathan
+#### 150338:044 @14FDAC term=FC
+　　  Cyber Virus　　  
+#### 150338:045 @14FDBA term=FC
+　　 Liquid People
+#### 150338:046 @14FDCA term=FC
+　　　  Gel Fish
+#### 150338:047 @14FDD8 term=FC
+　　　　  Fish
+#### 150338:048 @14FDE5 term=FC
+　　　Cyber Lord　　　
+#### 150338:049 @14FDF4 term=FC
+　　Cyber Cluster
+#### 150338:050 @14FE02 term=FC
+　  Demon Command
+#### 150338:051 @14FE11 term=FC
+　　  Living Dead
+#### 150338:052 @14FE22 term=FC
+　　　　 Ghost
+#### 150338:053 @14FE30 term=FC
+　　Parasite Worm
+#### 150338:054 @14FE3E term=FC
+　　　 Dark Lord
+#### 150338:055 @14FE4D term=FC
+　　　  Chimera
+#### 150338:056 @14FE5A term=FC
+　　 Brain Jacker　　 
+#### 150338:057 @14FE69 term=FC
+　　　　Hedrian
+#### 150338:058 @14FE77 term=FC
+　  Armored Dragon
+#### 150338:059 @14FE87 term=FC
+　 Armored Wyvern
+#### 150338:060 @14FE96 term=FC
+　　　 Dragonoid
+#### 150338:061 @14FEA6 term=FC
+　　　　Human
+#### 150338:062 @14FEB4 term=FC
+　　　 Armorloid
+#### 150338:063 @14FEC2 term=FC
+　　  Rock Beast
+#### 150338:064 @14FED0 term=FC
+　　Machine Eater
+#### 150338:065 @14FEDD term=FC
+　　　 Fire Bird
+#### 150338:066 @14FEEC term=FC
+　　 Horned Beast
+#### 150338:067 @14FEFA term=FC
+Giant Insect
+#### 150338:068 @14FF08 term=FC
+　　　Beast Folk　　　
+#### 150338:069 @14FF15 term=FC
+　　Colony Beetle
+#### 150338:070 @14FF23 term=FC
+Balloon Mushroom
+#### 150338:071 @14FF31 term=FC
+　　　 Tree Folk
+#### 150338:072 @14FF3E term=FC
+　　　　 Giant
+#### 150338:073 @14FF4C term=FC
+　 Rainbow Phantom
+#### 150338:074 @14FF5A term=FC
+　　　 Gladiator
+#### 150338:075 @14FF69 term=FC
+　　  Sea Hacker
+#### 150338:076 @14FF76 term=FC
+　　  Earth Eater
+#### 150338:077 @14FF83 term=FC
+　　　Devil Mask
+#### 150338:078 @14FF92 term=FC
+　　 Death Puppet
+#### 150338:079 @14FFA2 term=FC
+　　  Dune Gecko
+#### 150338:080 @14FFB1 term=FC
+　　　Xenoparts
+#### 150338:081 @14FFC0 term=FC
+　　Mystery Totem
+#### 150338:082 @14FFCD term=FC
+　　  Snow Faerie
+#### 150338:083 @14FFDA term=FC
+　　　  Survivor
+#### 150338:084 @14FFE9 term=FC
+Build a deck in this case?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 150338:085 @15000F term=F8
+Case <CMD 0A>:
+built <CMD 0B>.
+#### 150338:086 @150020 term=FC
+Clear the current deck and
+build <CMD 0A>.<wait>
+Warning! A cleared deck
+can't be restored.<wait>
+Clear this deck?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 150338:087 @15007A term=F8
+Cleared case <CMD 0A>
+and built <CMD 0B>.
+#### 150338:088 @150096 term=F8
+Hi there, welcome to the arena!<wait>
+Unlike free duels, in the arena
+the first to score 2 points wins.<wait>
+And it's a 6-round
+knockout tournament.<wait>
+You can't change your deck
+partway through, so be careful!<wait>
+You're taking on the arena,
+so here's a present for you!
+#### 150338:089 @150131 term=F8
+<CMD 0A>
+got 2000 DP!
+#### 150338:090 @150144 term=F8
+Lots of rivals are
+waiting for you!<wait>
+Well then, go for the arena title.
+Good luck!
+#### 150338:091 @15017A term=F8
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Start!
+#### 150338:092 @150195 term=F8
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Won!
+#### 150338:093 @1501B1 term=F8
+Temple <CMD 0A> Battle
+Defeated in round <CMD 0B>!
+#### 150338:094 @1501CD term=F8
+Temple <CMD 0A> Battle
+Won all 3 duels!
+#### 150338:095 @1501E2 term=F8
+Hmm, beating the Temple members...
+You're quite something, it seems.<wait>
+As a reward, I'll give you this.
+Choose any pack you like.
+#### 150338:096 @150221 term=FC
+Highlander
+#### 150338:097 @150229 term=FC
+Full Common
+#### 150338:098 @15022F term=FC
+Set 6
+#### 150338:099 @150235 term=F8
+I'm Sayuki!
+Shobu's told me about you.<wait>
+Let's have a duel
+sometime.<wait>
+Pick me for a free duel
+at the card shop!
+#### 150338:100 @150283 term=FC
+1
+#### 150338:101 @150285 term=FC
+2
+#### 150338:102 @150287 term=FC
+3
+#### 150338:103 @150289 term=F8
+Hey, you. Dueling's fine, but
+make sure you study too!<wait>
+If there's anything you don't get,
+ask your teacher.<wait>
+I'll be waiting in free duels
+at the card shop.
+#### 150338:104 @1502E1 term=FC
+Oh my... If you had just stayed
+quiet and kept a low profile,<wait>
+our organization would never
+have taken notice of you.<wait>
+Next time we meet somewhere,
+I'll be hunting you. Fufufu...
+#### 150338:105 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:106 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:107 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:108 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:109 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:110 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:111 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:112 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:113 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:114 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:115 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:116 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:117 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:118 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:119 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:120 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:121 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:122 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:123 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:124 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:125 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:126 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:127 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:128 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:129 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:130 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:131 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:132 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:133 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:134 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:135 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:136 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:137 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:138 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:139 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:140 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:141 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:142 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:143 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:144 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:145 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:146 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:147 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:148 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:149 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:150 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:151 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:152 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:153 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:154 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:155 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:156 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:157 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:158 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:159 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:160 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:161 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:162 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:163 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:164 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:165 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:166 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:167 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:168 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:169 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:170 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:171 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:172 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:173 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:174 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:175 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:176 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:177 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:178 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:179 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:180 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:181 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:182 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:183 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:184 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:185 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:186 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:187 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:188 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:189 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:190 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:191 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:192 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:193 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:194 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:195 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:196 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:197 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:198 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:199 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:200 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:201 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:202 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:203 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:204 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:205 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:206 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:207 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:208 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:209 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:210 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:211 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:212 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:213 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:214 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:215 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:216 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:217 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:218 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:219 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:220 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:221 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:222 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:223 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:224 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:225 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:226 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:227 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:228 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:229 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:230 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:231 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:232 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:233 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:234 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:235 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:236 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:237 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:238 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:239 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:240 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:241 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:242 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:243 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:244 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:245 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:246 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:247 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:248 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:249 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:250 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:251 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:252 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:253 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:254 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず
+#### 150338:255 @150337 term=FC
+　[60][F4]ぼずぐ[F5]ぼずひ[F5]ぼず

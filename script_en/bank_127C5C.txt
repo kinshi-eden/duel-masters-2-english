@@ -1,0 +1,15 @@
+#### 127C5C:000 @127BE8 term=FD
+Is <CMD 0A> OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 127C5C:001 @127C06 term=FF
+
+#### 127C5C:002 @127C07 term=FF
+<CMD 09> and <CMD 0A>: battle start!
+#### 127C5C:003 @127C16 term=FF
+<CMD 09> took <CMD 07> damage.
+#### 127C5C:004 @127C27 term=FF
+Transfer done. Checking...
+#### 127C5C:005 @127C3D term=FC
+Rules Guide
+#### 127C5C:006 @127C46 term=FF
+　　  Getting ready to send...

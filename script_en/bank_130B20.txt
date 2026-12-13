@@ -1,0 +1,512 @@
+#### 130B20:000 @1300BC term=FC
+
+#### 130B20:001 @1300BD term=FC
+　　　Hanusa
+#### 130B20:002 @1300C5 term=FC
+　　　Urth
+#### 130B20:003 @1300CC term=FC
+　　Gran Gure
+#### 130B20:004 @1300D7 term=FC
+　　　 Rayla
+#### 130B20:005 @1300DF term=FC
+　　Szubs Kin
+#### 130B20:006 @1300EA term=FC
+　　　　Lah
+#### 130B20:007 @1300F1 term=FC
+　　Dia Nork
+#### 130B20:008 @1300FB term=FC
+　　　Chilias
+#### 130B20:009 @130103 term=FC
+　  Holy Awe
+#### 130B20:010 @13010E term=FC
+　 Laser Wing
+#### 130B20:011 @13011A term=FC
+　　　Toel
+#### 130B20:012 @130121 term=FC
+　　　 Lok
+#### 130B20:013 @130128 term=FC
+　　　 Frei
+#### 130B20:014 @13012F term=FC
+　 Ruby Grass
+#### 130B20:015 @13013A term=FC
+　　　 Iocant
+#### 130B20:016 @130142 term=FC
+ Moonlight Flash
+#### 130B20:017 @13014B term=FC
+ Senatine J. Tree
+#### 130B20:018 @130157 term=FC
+　　　 Iere
+#### 130B20:019 @13015E term=FC
+　　　Miele
+#### 130B20:020 @130165 term=FC
+ Emerald Grass
+#### 130B20:021 @130171 term=FC
+　　　Reusol
+#### 130B20:022 @13017A term=FC
+　La Ura Giga
+#### 130B20:023 @130183 term=FC
+　 Sonic Wing
+#### 130B20:024 @13018E term=FC
+　  Solar Ray
+#### 130B20:025 @130197 term=FC
+　Aqua Sniper
+#### 130B20:026 @1301A2 term=FC
+　King Depthcon
+#### 130B20:027 @1301AD term=FC
+King Ripped-Hide
+#### 130B20:028 @1301BA term=FC
+　　 Seamine
+#### 130B20:029 @1301C2 term=FC
+　Aqua Knight
+#### 130B20:030 @1301CB term=FC
+Saucer-H. Shark
+#### 130B20:031 @1301D6 term=FC
+　　　Tropico
+#### 130B20:032 @1301DF term=FC
+　  Unicorn Fish
+#### 130B20:033 @1301EA term=FC
+  Teleportation
+#### 130B20:034 @1301F5 term=FC
+  Crystal Memory
+#### 130B20:035 @130200 term=FC
+Illusionary Merfolk
+#### 130B20:036 @13020D term=FC
+　 Revolver Fish
+#### 130B20:037 @13021A term=FC
+　  Faerie Child
+#### 130B20:038 @130226 term=FC
+　Aqua Soldier
+#### 130B20:039 @130231 term=FC
+　 King Coral
+#### 130B20:040 @13023C term=FC
+　Cyber Brain
+#### 130B20:041 @130248 term=FC
+　 Phantom Fish
+#### 130B20:042 @130253 term=FC
+　  Aqua Hulcus
+#### 130B20:043 @13025D term=FC
+　  Candy Drop
+#### 130B20:044 @13026B term=FC
+　  Hunter Fish
+#### 130B20:045 @130276 term=FC
+　 Aqua Vehicle
+#### 130B20:046 @130281 term=FC
+　 Aqua Guard
+#### 130B20:047 @13028B term=FC
+  Virtual Tripwire
+#### 130B20:048 @130297 term=FC
+　 Spiral Gate
+#### 130B20:049 @1302A3 term=FC
+　　Deathliger
+#### 130B20:050 @1302AD term=FC
+　　　Zagaan
+#### 130B20:051 @1302B6 term=FC
+　Vampire Silphy
+#### 130B20:052 @1302BE term=FC
+　　Gigargon
+#### 130B20:053 @1302C7 term=FC
+　 Night Master
+#### 130B20:054 @1302D1 term=FC
+　  Gigaberos
+#### 130B20:055 @1302DA term=FC
+　　Gigagiele
+#### 130B20:056 @1302E3 term=FC
+　  Dark Clown
+#### 130B20:057 @1302EE term=FC
+　　Terror Pit
+#### 130B20:058 @1302FA term=FC
+  Creeping Plague
+#### 130B20:059 @130306 term=FC
+　Swamp Worm
+#### 130B20:060 @130310 term=FC
+　Masked Horror
+#### 130B20:061 @13031B term=FC
+　  Dark Raven
+#### 130B20:062 @130327 term=FC
+　Bone Spider
+#### 130B20:063 @130334 term=FC
+  Stinger Worm
+#### 130B20:064 @13033E term=FC
+　Dark Reversal
+#### 130B20:065 @13034A term=FC
+  Skeleton Soldier
+#### 130B20:066 @130356 term=FC
+　Bone Assassin
+#### 130B20:067 @130361 term=FC
+　 Bloody Squito
+#### 130B20:068 @13036F term=FC
+　 Bone Ghoul
+#### 130B20:069 @13037A term=FC
+　  Braineater
+#### 130B20:070 @130385 term=FC
+  Black Feather
+#### 130B20:071 @130391 term=FC
+　Death Smoke
+#### 130B20:072 @13039B term=FC
+　 Ghost Touch
+#### 130B20:073 @1303A6 term=FC
+Scarlet Skyterror
+#### 130B20:074 @1303B0 term=FC
+ Astrocomet Drgn
+#### 130B20:075 @1303BC term=FC
+Gatling Skyterror
+#### 130B20:076 @1303C6 term=FC
+ Bolshack Dragon
+#### 130B20:077 @1303D4 term=FC
+　　  Ucarn
+#### 130B20:078 @1303DC term=FC
+　　  Draglide
+#### 130B20:079 @1303E8 term=FC
+　　　  Gigio
+#### 130B20:080 @1303F2 term=FC
+　　 Rothus
+#### 130B20:081 @1303FC term=FC
+　 Magma Gazer
+#### 130B20:082 @130409 term=FC
+　Chaos Strike
+#### 130B20:083 @130413 term=FC
+　　Stonesaur
+#### 130B20:084 @13041E term=FC
+　  Meteosaur
+#### 130B20:085 @130428 term=FC
+　　  Urherion
+#### 130B20:086 @130431 term=FC
+　　Volcanodon
+#### 130B20:087 @13043C term=FC
+Onslaught. Triceps
+#### 130B20:088 @130444 term=FC
+　Tornado Flame
+#### 130B20:089 @130450 term=FC
+　Burning Hellion
+#### 130B20:090 @13045C term=FC
+　　  Horvath
+#### 130B20:091 @130465 term=FC
+　　　Vorg
+#### 130B20:092 @13046E term=FC
+　　　 Zyler
+#### 130B20:093 @130476 term=FC
+　　  Picora
+#### 130B20:094 @13047E term=FC
+　　Braid Claw
+#### 130B20:095 @13048A term=FC
+  Crimson Hammer
+#### 130B20:096 @130496 term=FC
+  Burning Power
+#### 130B20:097 @1304A3 term=FC
+　  Great-Horn
+#### 130B20:098 @1304AE term=FC
+Deathblade Beetle
+#### 130B20:099 @1304BD term=FC
+　Tower Shell
+#### 130B20:100 @1304C6 term=FC
+　Thorny Mandra
+#### 130B20:101 @1304D2 term=FC
+　  Storm Shell
+#### 130B20:102 @1304DC term=FC
+Tri-horn Shepherd
+#### 130B20:103 @1304E5 term=FC
+Red-Eye Scorpion
+#### 130B20:104 @1304EF term=FC
+　　Longhorn
+#### 130B20:105 @1304F9 term=FC
+　Natural Snare
+#### 130B20:106 @130505 term=FC
+　 Aura Blast
+#### 130B20:107 @130510 term=FC
+Poisonous Dahlia
+#### 130B20:108 @13051A term=FC
+　Forest Hornet
+#### 130B20:109 @130525 term=FC
+　 Coiling Vines
+#### 130B20:110 @13052F term=FC
+　 Dome Shell
+#### 130B20:111 @130539 term=FC
+Poison. Mushroom
+#### 130B20:112 @130544 term=FC
+  Pangaea's Song
+#### 130B20:113 @130550 term=FC
+　  Fear Fang
+#### 130B20:114 @13055C term=FC
+Golden W. Striker
+#### 130B20:115 @13056A term=FC
+  Mighty Shouter
+#### 130B20:116 @130575 term=FC
+Bronze-Arm Tribe
+#### 130B20:117 @130581 term=FC
+ Steel Smasher
+#### 130B20:118 @13058B term=FC
+  Burning Mane
+#### 130B20:119 @130597 term=FC
+ Ultimate Force
+#### 130B20:120 @1305A1 term=FC
+  Dimension Gate
+#### 130B20:121 @1305AF term=FC
+　　Ladia Bale
+#### 130B20:122 @1305BB term=FC
+　　　 Ethel
+#### 130B20:123 @1305C3 term=FC
+　  Phal Eega
+#### 130B20:124 @1305CC term=FC
+　　 Laguna
+#### 130B20:125 @1305D4 term=FC
+　Spiral Grass
+#### 130B20:126 @1305E0 term=FC
+　  Larba Geer
+#### 130B20:127 @1305EA term=FC
+　　　 Wyn
+#### 130B20:128 @1305F1 term=FC
+  Diamond Cutter
+#### 130B20:129 @1305FE term=FC
+　　　Magris
+#### 130B20:130 @130607 term=FC
+　　　 Fonch
+#### 130B20:131 @13060F term=FC
+　  Reso Pacos
+#### 130B20:132 @13061A term=FC
+　 Logic Cube
+#### 130B20:133 @130626 term=FC
+  Crystal Paladin
+#### 130B20:134 @130633 term=FC
+　Plasma Chaser
+#### 130B20:135 @130640 term=FC
+　King Nautilus
+#### 130B20:136 @13064B term=FC
+  Aqua Bouncer
+#### 130B20:137 @130656 term=FC
+　　　Walter
+#### 130B20:138 @13065E term=FC
+  Crystal Lancer
+#### 130B20:139 @130669 term=FC
+  Stained Glass
+#### 130B20:140 @130674 term=FC
+ Deep Operation
+#### 130B20:141 @13067F term=FC
+　　  Corile
+#### 130B20:142 @130687 term=FC
+　  Scissor Eye
+#### 130B20:143 @130691 term=FC
+  Aqua Shooter
+#### 130B20:144 @13069B term=FC
+ Recon Operation
+#### 130B20:145 @1306A6 term=FC
+  Ultracide Worm
+#### 130B20:146 @1306B3 term=FC
+　　  Maginn
+#### 130B20:147 @1306BA term=FC
+　　Dark Fiend
+#### 130B20:148 @1306C6 term=FC
+　 Poison Worm
+#### 130B20:149 @1306D2 term=FC
+　Amber Piercer
+#### 130B20:150 @1306DE term=FC
+　Chaos Worm
+#### 130B20:151 @1306E7 term=FC
+　 Gray Balloon
+#### 130B20:152 @1306F3 term=FC
+　  Lost Soul
+#### 130B20:153 @1306FC term=FC
+　　 Gigastand
+#### 130B20:154 @130706 term=FC
+　Horrid Worm
+#### 130B20:155 @130710 term=FC
+　 Marrow Ooze
+#### 130B20:156 @13071B term=FC
+　 Critical Blade
+#### 130B20:157 @130728 term=FC
+　　 Valdios
+#### 130B20:158 @130733 term=FC
+  Bolzard Dragon
+#### 130B20:159 @130743 term=FC
+ Metalwing Skyt.
+#### 130B20:160 @13074E term=FC
+　 Bombersaur
+#### 130B20:161 @130759 term=FC
+　　　Dogarn
+#### 130B20:162 @130762 term=FC
+　　  Balbaro
+#### 130B20:163 @13076D term=FC
+　　 Curatops
+#### 130B20:164 @130777 term=FC
+　 Burst Shot
+#### 130B20:165 @130782 term=FC
+　　  Galsaur
+#### 130B20:166 @13078C term=FC
+　　　Gett
+#### 130B20:167 @130794 term=FC
+　　　Kipo
+#### 130B20:168 @13079D term=FC
+　 Rumble Gate
+#### 130B20:169 @1307A8 term=FC
+　  Dual Fang
+#### 130B20:170 @1307B4 term=FC
+　  Xeno Mantis
+#### 130B20:171 @1307BF term=FC
+　Fortress Shell
+#### 130B20:172 @1307CA term=FC
+Rumbling Terahorn
+#### 130B20:173 @1307D3 term=FC
+　　  Elf-X
+#### 130B20:174 @1307DD term=FC
+　　  Barkwhip
+#### 130B20:175 @1307E8 term=FC
+　  Silver Fist
+#### 130B20:176 @1307F3 term=FC
+　  Mana Crisis
+#### 130B20:177 @1307FD term=FC
+  Tornado Horn
+#### 130B20:178 @130808 term=FC
+　  Silver Axe
+#### 130B20:179 @130813 term=FC
+　  Essence Elf
+#### 130B20:180 @13081E term=FC
+　Rainbow Stone
+#### 130B20:181 @13082A term=FC
+　　　 Miar
+#### 130B20:182 @130831 term=FC
+　 Sieg Balicula
+#### 130B20:183 @13083E term=FC
+　　Raza Vega
+#### 130B20:184 @130849 term=FC
+　　　  Alek
+#### 130B20:185 @130851 term=FC
+　 Logic Sphere
+#### 130B20:186 @13085E term=FC
+　　  Ra Vu
+#### 130B20:187 @130867 term=FC
+　Sparkle Flower
+#### 130B20:188 @130873 term=FC
+Boomerang Comet
+#### 130B20:189 @13087E term=FC
+　　  Aless
+#### 130B20:190 @130885 term=FC
+　　 Ur Pale
+#### 130B20:191 @13088E term=FC
+　　　Lena
+#### 130B20:192 @130895 term=FC
+　Sundrop Armor
+#### 130B20:193 @13089F term=FC
+　 Chaos Fish
+#### 130B20:194 @1308A9 term=FC
+ Legendary Bynor
+#### 130B20:195 @1308B3 term=FC
+　Aqua Deformer
+#### 130B20:196 @1308BF term=FC
+　  King Neptas
+#### 130B20:197 @1308CB term=FC
+Streaming Shaper
+#### 130B20:198 @1308D5 term=FC
+　King Ponitas
+#### 130B20:199 @1308E1 term=FC
+　  Stinger Ball
+#### 130B20:200 @1308ED term=FC
+　 Flood Valve
+#### 130B20:201 @1308F9 term=FC
+　　　 Shtra
+#### 130B20:202 @130901 term=FC
+　Angler Cluster
+#### 130B20:203 @13090D term=FC
+　　　Emeral
+#### 130B20:204 @130915 term=FC
+　Liquid Scope
+#### 130B20:205 @130921 term=FC
+　　　 Giriel
+#### 130B20:206 @130929 term=FC
+　　Jack Viper
+#### 130B20:207 @130936 term=FC
+　　　Gamil
+#### 130B20:208 @13093D term=FC
+　Scratchclaw
+#### 130B20:209 @130945 term=FC
+　 Ghastly Drain
+#### 130B20:210 @130952 term=FC
+　　Hang Worm
+#### 130B20:211 @13095C term=FC
+　　 Baraga
+#### 130B20:212 @130964 term=FC
+  Eldritch Poison
+#### 130B20:213 @13096D term=FC
+　　 Mudman
+#### 130B20:214 @130975 term=FC
+　　Belbetphlo
+#### 130B20:215 @130981 term=FC
+　 Bone Piercer
+#### 130B20:216 @13098D term=FC
+　 Snake Attack
+#### 130B20:217 @130997 term=FC
+  Garkago Dragon
+#### 130B20:218 @1309A5 term=FC
+　　　Jabaha
+#### 130B20:219 @1309AF term=FC
+　Boltail Dragon
+#### 130B20:220 @1309BD term=FC
+　Flametropus
+#### 130B20:221 @1309C7 term=FC
+  Blaze Cannon
+#### 130B20:222 @1309D3 term=FC
+　　 Muramasa
+#### 130B20:223 @1309DB term=FC
+　　　Quelos
+#### 130B20:224 @1309E3 term=FC
+　 Searing Wave
+#### 130B20:225 @1309EC term=FC
+　　　 Joe
+#### 130B20:226 @1309F4 term=FC
+　  Baby Zoppe
+#### 130B20:227 @1309FF term=FC
+　　 Bullraizer
+#### 130B20:228 @130A0A term=FC
+  Volcanic Arrows
+#### 130B20:229 @130A16 term=FC
+Earthstomp Giant
+#### 130B20:230 @130A1F term=FC
+　  Gigamantis
+#### 130B20:231 @130A28 term=FC
+　 Dawn Giant
+#### 130B20:232 @130A31 term=FC
+　　Psyshroom
+#### 130B20:233 @130A3D term=FC
+Aurora of Reversal
+#### 130B20:234 @130A48 term=FC
+　 Pomegranate
+#### 130B20:235 @130A51 term=FC
+　 Pouch Shell
+#### 130B20:236 @130A5B term=FC
+　 Mana Nexus
+#### 130B20:237 @130A65 term=FC
+　　Dash-Horn
+#### 130B20:238 @130A70 term=FC
+Sword Butterfly
+#### 130B20:239 @130A7C term=FC
+  Sniper Mosquito
+#### 130B20:240 @130A88 term=FC
+Roar of the Earth
+#### 130B20:241 @130A92 term=FC
+　　　Rimuel
+#### 130B20:242 @130A9A term=FC
+　  Alcadeias
+#### 130B20:243 @130AA4 term=FC
+　　　 Aeris
+#### 130B20:244 @130AAC term=FC
+　　　  Ouks
+#### 130B20:245 @130AB4 term=FC
+　 Full Defensor
+#### 130B20:246 @130AC0 term=FC
+　　  Re Bil
+#### 130B20:247 @130AC9 term=FC
+　　 Fu Reil
+#### 130B20:248 @130AD1 term=FC
+　　　Milieus
+#### 130B20:249 @130AD9 term=FC
+　　Mist Rias
+#### 130B20:250 @130AE2 term=FC
+Scream. Sunburst
+#### 130B20:251 @130AEE term=FC
+　 Amber Grass
+#### 130B20:252 @130AFA term=FC
+　　  Kolon
+#### 130B20:253 @130B01 term=FC
+　 Gulan Rias
+#### 130B20:254 @130B0B term=FC
+　　　Sarius
+#### 130B20:255 @130B13 term=FC
+Whisking Whirlwind

@@ -1,0 +1,639 @@
+#### 1321A4:000 @1311EC term=FC
+What kind of game is Duel Masters?
+The basics of the game.
+#### 1321A4:001 @131218 term=FC
+The basic controls
+during a duel.
+#### 1321A4:002 @131239 term=FC
+Untap and draw:
+the start-of-turn step.
+#### 1321A4:003 @13125A term=FC
+About the charge step.
+#### 1321A4:004 @131272 term=FC
+Creatures and spells:
+the main step.
+#### 1321A4:005 @131290 term=FC
+About battles between
+creatures.
+#### 1321A4:006 @1312AA term=FC
+About Double Breaker.
+#### 1321A4:007 @1312BF term=FC
+About Blocker.
+#### 1321A4:008 @1312D3 term=FC
+About Power Attacker.
+#### 1321A4:009 @1312EA term=FC
+About Shield Trigger.
+#### 1321A4:010 @1312FD term=FC
+About Slayer.
+#### 1321A4:011 @131310 term=FC
+About evolution creatures.
+#### 1321A4:012 @131327 term=FF
+Duel Masters is a card game for
+two players, each bringing<wait>
+a 40-card deck to battle.<wait>
+You summon monsters
+called creatures,<wait>
+attack your opponent,
+destroy all their shields,<wait>
+and the player who lands a
+direct attack on them wins!
+#### 1321A4:013 @1313CB term=FF
+Move the cursor with the +Pad
+and choose cards with A.<wait>
+To choose several cards, mark
+each one you want with A,<wait>
+then press START
+to confirm.<wait>
+To advance steps and turns,
+press START.<wait>
+Press L to see the details
+of the card under the cursor.<wait>
+Press R to see an explanation
+of what's happening now.<wait>
+Cards left in your deck and your
+graveyard are on the sub-screen.<wait>
+Press SELECT to show
+the sub-screen.
+#### 1321A4:014 @1314ED term=FF
+When this creature
+attacks your opponent's shields,<wait>
+it can break 2 shields
+at once.<wait>
+If your opponent has only 1 shield,
+only that last shield breaks,<wait>
+so you can't break shields and
+finish them in the same attack.
+#### 1321A4:015 @13157F term=FF
+When an enemy creature attacks,
+tap a creature with Blocker<wait>
+to stop that attack.
+Then those creatures battle.<wait>
+Even with summoning sickness,
+a creature can block.
+#### 1321A4:016 @131600 term=FF
+While attacking, this creature
+gets stronger by the given amount.<wait>
+After the attack, its power
+returns to normal.
+#### 1321A4:017 @131645 term=FF
+If a broken shield is
+a Shield Trigger card,<wait>
+you can use it at once
+without paying its mana cost.<wait>
+Spells you normally can only use
+on your turn work on theirs,<wait>
+so you can aim for a big comeback!<wait>
+You can also put it into your
+hand instead of using it.
+#### 1321A4:018 @1316EF term=FF
+An opponent that battles this
+creature goes to the graveyard,<wait>
+even if it wins. An ability that
+always takes its foe down with it.
+#### 1321A4:019 @13173A term=FF
+Put an evolution creature on top
+of a creature of the given race.<wait>
+Without a creature to use
+as its base, you can't summon it.<wait>
+Evolution creatures also don't
+get summoning sickness,<wait>
+so they can attack the turn
+they come into play.
+#### 1321A4:020 @1317CD term=F8
+At the start of your turn,
+untap all your cards.
+#### 1321A4:021 @1317EF term=F8
+In the draw step, draw
+1 card from your deck.
+#### 1321A4:022 @131811 term=F8
+If your deck runs out, you lose
+right then, so be careful.<wait>
+These steps happen automatically,
+so you don't need to do anything.
+#### 1321A4:023 @13185C term=F8
+In this step, you can put 1 card
+from your hand in your mana zone.
+#### 1321A4:024 @131889 term=F8
+Cards in your mana zone pay
+the mana when you use cards.<wait>
+You can charge up to 1 card a turn.
+You don't have to if you don't want.
+#### 1321A4:025 @1318E6 term=F8
+In this step, you can
+use cards from your hand.<wait>
+Cards are creatures or spells.
+Pay their mana to use them.<wait>
+Creatures go into the battle zone
+and fight as long as they stay.<wait>
+Spells go to the graveyard
+after their effect. One use only.<wait>
+As long as you have mana and cards,
+you can use as many as you like.
+#### 1321A4:026 @1319B9 term=F8
+Choose 1 card you want
+to use from your hand.
+#### 1321A4:027 @1319DA term=F8
+Once you've chosen a card,
+pay its mana cost.
+#### 1321A4:028 @1319FB term=F8
+In this step, your creatures
+attack your opponent.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 1321A4:029 @131A58 term=F8
+First, choose 1 creature
+to take part in the attack.
+#### 1321A4:030 @131AD6 term=F8
+Next, choose the target
+of the attack.<wait>
+You can attack the opponent
+or their tapped creatures.
+#### 1321A4:031 @131B2C term=F8
+Destroyed shields go into
+their owner's hand.
+#### 1321A4:032 @131B4A term=F8
+As long as you have creatures that
+can attack, you can keep attacking.
+#### 1321A4:033 @131B6C term=F8
+When you're attacked, if you have
+a creature with Blocker,<wait>
+you can use that creature
+to block the attack.
+#### 1321A4:034 @131BB6 term=F8
+In a battle between creatures,
+the one with more power wins.<wait>
+If their power is equal, both lose
+and go to the graveyard.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 1321A4:035 @131C35 term=F8
+<CMD 0A>
+summoned Forest Hornet!
+#### 1321A4:036 @131C4E term=FC
+Once you've chosen a card,
+pay its mana cost.
+#### 1321A4:037 @131C6F term=F8
+Here's how to play
+Duel Masters.<wait>
+Press START to skip.<wait>
+At the start of your turn,
+untap all your cards.
+#### 1321A4:038 @131CC6 term=FF
+Save failed.
+#### 1321A4:039 @131CD6 term=FF
+Load failed.
+#### 1321A4:040 @131CE6 term=FF
+Data saved.
+#### 1321A4:041 @131CF5 term=FC
+Bolshack Go
+#### 1321A4:042 @131D00 term=FC
+Red Guided
+#### 1321A4:043 @131D0C term=FC
+ Mono Red
+#### 1321A4:044 @131D14 term=FC
+ Shobu SP
+#### 1321A4:045 @131D1C term=FC
+White Out
+#### 1321A4:046 @131D25 term=FC
+ Diamond
+#### 1321A4:047 @131D2F term=FC
+Beat Melon
+#### 1321A4:048 @131D38 term=FC
+Turbo Melon
+#### 1321A4:049 @131D41 term=FC
+Dark Clan
+#### 1321A4:050 @131D4A term=FC
+Amber Prison
+#### 1321A4:051 @131D56 term=FC
+Black Out
+#### 1321A4:052 @131D60 term=FC
+ The Abyss
+#### 1321A4:053 @131D69 term=FC
+Super Pretty
+#### 1321A4:054 @131D74 term=FC
+Hyper Pretty
+#### 1321A4:055 @131D7F term=FC
+Mega Pretty
+#### 1321A4:056 @131D88 term=FC
+Giga Pretty
+#### 1321A4:057 @131D91 term=FC
+Ion Surge
+#### 1321A4:058 @131D9A term=FC
+Spell Chaser
+#### 1321A4:059 @131DA4 term=FC
+White Fire
+#### 1321A4:060 @131DAD term=FC
+ Psion G
+#### 1321A4:061 @131DB5 term=FC
+Monkey Mountain
+#### 1321A4:062 @131DBE term=FC
+Gorilla Mountain
+#### 1321A4:063 @131DC7 term=FC
+Baboon Mountain
+#### 1321A4:064 @131DD2 term=FC
+Humbaba Mountain
+#### 1321A4:065 @131DDD term=FC
+Magma Drop
+#### 1321A4:066 @131DE9 term=FC
+The Bouncer
+#### 1321A4:067 @131DF3 term=FC
+Shaper Blue
+#### 1321A4:068 @131DFE term=FC
+Bounce Beat
+#### 1321A4:069 @131E09 term=FC
+Jamila Poison
+#### 1321A4:070 @131E15 term=FC
+Jamila Viper
+#### 1321A4:071 @131E21 term=FC
+Jamila Venom
+#### 1321A4:072 @131E2C term=FC
+Jamila Nox
+#### 1321A4:073 @131E36 term=FC
+  Black Dot
+#### 1321A4:074 @131E3D term=FC
+  Diamond
+#### 1321A4:075 @131E44 term=FC
+  Sparkle
+#### 1321A4:076 @131E4B term=FC
+  Gomoku
+#### 1321A4:077 @131E51 term=FC
+Aqua Borg
+#### 1321A4:078 @131E5B term=FC
+ Darkness
+#### 1321A4:079 @131E63 term=FC
+ Draw Beat
+#### 1321A4:080 @131E6D term=FC
+ The Deck
+#### 1321A4:081 @131E76 term=FC
+Save the current state?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1321A4:082 @131E9F term=FF
+Slot <CMD 0B> already has a deck.
+Please choose an empty deck slot.
+#### 1321A4:083 @131ED0 term=FC
+<CMD 0A> vs <CMD 0B>
+Duel start!
+#### 1321A4:084 @131EE4 term=FC
+<CMD 0A> gets 1 point!
+#### 1321A4:085 @131EF5 term=FC
+<CMD 0A> wins!
+#### 1321A4:086 @131EFF term=FC
+Duel again?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1321A4:087 @131F24 term=FC
+Press A to return to DM Center.
+#### 1321A4:088 @131F3D term=FC
+Sending deck data...
+#### 1321A4:089 @131F4F term=FC
+Is this OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1321A4:090 @131F4F term=FC
+Is this OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1321A4:091 @131F6E term=FC
+Continuing will overwrite your save.
+　　　 Yes　  No<CMD 18 03 02 09 02>
+#### 1321A4:092 @131FA1 term=FC
+How many <CMD 0A> will you give?
+　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 1321A4:093 @131FCE term=FC
+How many <CMD 0A> will you give?
+　　0　1　  2　3　 4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 1321A4:094 @131FFB term=FC
+How many <CMD 0A> will you give?
+　　0　1　  2　3　 4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 1321A4:095 @132028 term=FC
+How many <CMD 0A> will you give?
+　　0　1　  2　3　 4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 1321A4:096 @132055 term=FC
+How many <CMD 0A> will you give?
+　　0　1　  2　3　 4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 1321A4:097 @132082 term=F8
+Set 4, Challenge of Black Shadow,
+is now in the card shops!<wait>
+The fated clash of ゔ and _
+draws everyone in... It begins now!!
+#### 1321A4:098 @1320D6 term=FC
+Returning to the DM Center.
+#### 1321A4:099 @1320E4 term=FC
+Choose your opponent.
+L/R Buttons change their deck.
+#### 1321A4:100 @132112 term=FC
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 1321A4:101 @13214A term=FC
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 1321A4:102 @132182 term=FC
+<CMD 0A> won a free duel
+and got 500 DP!
+#### 1321A4:103 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:104 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:105 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:106 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:107 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:108 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:109 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:110 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:111 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:112 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:113 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:114 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:115 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:116 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:117 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:118 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:119 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:120 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:121 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:122 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:123 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:124 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:125 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:126 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:127 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:128 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:129 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:130 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:131 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:132 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:133 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:134 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:135 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:136 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:137 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:138 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:139 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:140 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:141 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:142 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:143 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:144 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:145 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:146 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:147 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:148 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:149 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:150 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:151 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:152 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:153 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:154 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:155 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:156 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:157 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:158 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:159 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:160 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:161 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:162 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:163 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:164 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:165 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:166 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:167 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:168 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:169 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:170 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:171 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:172 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:173 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:174 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:175 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:176 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:177 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:178 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:179 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:180 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:181 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:182 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:183 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:184 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:185 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:186 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:187 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:188 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:189 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:190 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:191 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:192 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:193 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:194 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:195 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:196 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:197 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:198 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:199 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:200 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:201 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:202 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:203 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:204 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:205 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:206 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:207 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:208 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:209 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:210 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:211 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:212 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:213 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:214 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:215 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:216 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:217 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:218 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:219 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:220 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:221 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:222 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:223 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:224 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:225 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:226 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:227 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:228 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:229 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:230 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:231 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:232 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:233 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:234 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:235 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:236 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:237 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:238 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:239 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:240 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:241 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:242 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:243 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:244 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:245 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:246 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:247 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:248 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:249 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:250 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:251 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:252 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:253 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:254 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず
+#### 1321A4:255 @1321A2 term=FD
+　　[EC]びべずぺぶべず9ぶべずZぶべずつぶべず[90]ぶべずェぶべずソぶべずモぶべず[EA]ぶべず

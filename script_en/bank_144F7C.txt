@@ -1,0 +1,747 @@
+#### 144F7C:000 @142D0C term=F8
+Choose 1 card from your hand
+to charge as mana.
+#### 144F7C:001 @142D2F term=FD
+Is this card OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:002 @142D51 term=FC
+Put <CMD 0A> into mana.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:003 @142D6F term=F8
+Choose 1 card from your hand
+that you want to use.
+#### 144F7C:004 @142D8B term=FD
+Use <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:005 @142DA8 term=FC
+<CMD 0A>
+summoned <CMD 0B>!
+#### 144F7C:006 @142DB8 term=FC
+<CMD 0A>
+used <CMD 0B>!
+#### 144F7C:007 @142DC6 term=F8
+Choose 1 creature in the
+battle zone to attack with.
+#### 144F7C:008 @142DEE term=FD
+Attack with <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:009 @142E0D term=F8
+Choose the target
+for <CMD 0A>'s attack.
+#### 144F7C:010 @142E26 term=FD
+Attack this shield.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:011 @142E4A term=FD
+Attack <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:012 @142E69 term=F8
+<CMD 0A> attacked a shield.
+Choose a blocker.
+#### 144F7C:013 @142E8B term=F8
+<CMD 0A> is under attack.
+Choose a blocker.
+#### 144F7C:014 @142EA6 term=FD
+Block with <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:015 @142EC3 term=F8
+<CMD 0A> went from
+the shields to the hand.
+#### 144F7C:016 @142EDC term=FD
+<CMD 0A> went from
+the shields to the hand.<wait>
+<CMD 0A>'s Shield Trigger
+　　　 Use　　　  Don't use<CMD 2C 03 02 0C 02>
+#### 144F7C:017 @142F14 term=FC
+<CMD 0A>
+Shield Trigger activated!
+#### 144F7C:018 @142F23 term=FD
+End the mana charge.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:019 @142F49 term=FD
+End the main step.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:020 @142F70 term=FD
+End your turn.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:021 @142F92 term=FD
+Concede this duel?
+　　　 Yes　  No<CMD 18 03 02 09 02>
+#### 144F7C:022 @142FB7 term=F8
+Rock-paper-scissors decides
+who goes first.
+#### 144F7C:023 @142FCF term=FC
+
+#### 144F7C:024 @142FD0 term=F8
+<CMD 0A> goes first.
+#### 144F7C:025 @142FDB term=F8
+Attack on <CMD 0A>!
+<CMD 0B> wins!
+#### 144F7C:026 @142FF0 term=F8
+<CMD 0A>'s deck ran out!
+<CMD 0B> wins!
+#### 144F7C:027 @143006 term=FC
+Waiting for your opponent.
+#### 144F7C:028 @143017 term=FF
+Put <CMD 0A> into mana.
+B Button: cancel<F7>Choose mana for the cost.
+A: choose  START: confirm
+#### 144F7C:029 @14302F term=FF
+Choose mana to pay the cost.
+A: choose  START: confirm
+#### 144F7C:030 @143053 term=FD
+Is this mana OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:031 @143073 term=F8
+Choose the <CMD 0A>
+to evolve from.
+#### 144F7C:032 @143088 term=FD
+Don't block. Is that OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:033 @1430AC term=FD
+Untap <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:034 @1430CA term=FD
+Untap creatures?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:035 @1430F3 term=FC
+<CMD 0A>'s ability
+　　　 Use　　　  Don't use<CMD 2C 03 02 0C 02>
+#### 144F7C:036 @143111 term=F8
+<CMD 0A> returned from
+the graveyard to the hand.
+#### 144F7C:037 @143129 term=F8
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:038 @143144 term=F8
+Put <CMD 0A> from the
+graveyard into the shields.
+#### 144F7C:039 @14315C term=F8
+Discard 1 card from your hand to
+return Gigastand to your hand.
+#### 144F7C:040 @143186 term=F8
+Discarded <CMD 0A> and returned
+Gigastand to your hand.
+#### 144F7C:041 @1431A4 term=F8
+Each player puts 2 cards from their
+mana zone into the graveyard.
+#### 144F7C:042 @1431D4 term=F8
+Each player puts 1 card from their
+mana zone into the graveyard.
+#### 144F7C:043 @143204 term=FD
+Return <CMD 0A> to the hand?
+　　　 Return　　 Don't<CMD 2C 03 02 0C 02>
+#### 144F7C:044 @143223 term=F8
+<CMD 0A> returned from
+the graveyard to the hand.
+#### 144F7C:045 @14323B term=F8
+Return a creature from your
+mana zone to your hand.
+#### 144F7C:046 @143261 term=F8
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:047 @14327D term=FD
+Draw a card? Deck: <CMD 07>
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:048 @1432A7 term=FF
+How many will <CMD 0A> draw?
+Cards left in deck: <CMD 07>
+#### 144F7C:049 @1432C4 term=FD
+Is <CMD 07> OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:050 @1432E4 term=F8
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:051 @1432FF term=F8
+There are creatures
+that must attack.
+#### 144F7C:052 @14331D term=F8
+Choose up to <CMD 07> of your creatures
+that can't be blocked this turn.
+#### 144F7C:053 @14334F term=F8
+Choose up to <CMD 07> opposing creatures
+in the battle zone and tap them.
+#### 144F7C:054 @14337C term=F8
+Choose 1 of your creatures
+that can't be blocked this turn.
+#### 144F7C:055 @1433AB term=F8
+Choose 1 opposing creature in
+the battle zone and tap it.
+#### 144F7C:056 @1433D5 term=F8
+Choose up to <CMD 07> creatures in the
+battle zone; return them to hand.
+#### 144F7C:057 @143400 term=F8
+Choose a card from your deck
+and put it into your hand.
+#### 144F7C:058 @14341B term=F8
+Put a card from your deck
+into your hand.
+#### 144F7C:059 @143434 term=F8
+Draw up to 3 cards.
+#### 144F7C:060 @143446 term=F8
+Choose how many cards to draw.
+Cards left in deck: <CMD 07>
+#### 144F7C:061 @143468 term=F8
+Drew <CMD 07> card(s).
+#### 144F7C:062 @14347A term=F8
+Choose 1 creature in the battle
+zone and return it to the hand.
+#### 144F7C:063 @1434A2 term=F8
+Choose 1 opposing creature in the
+battle zone; destroy it.
+#### 144F7C:064 @1434CE term=F8
+Choose 1 creature in your
+graveyard; return it to your hand.
+#### 144F7C:065 @1434F8 term=F8
+You can check the cards.
+START: go back
+#### 144F7C:066 @143518 term=FD
+Finish checking?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:067 @143539 term=F8
+Returned <CMD 0A> from
+the graveyard to the hand.
+#### 144F7C:068 @143551 term=F8
+Choose 1 untapped opposing
+creature and destroy it.
+#### 144F7C:069 @14357C term=F8
+Choose 1 card face down from your
+opponent's hand; discard it.
+#### 144F7C:070 @1435A2 term=F8
+<CMD 0A> went from the hand
+to the graveyard.
+#### 144F7C:071 @1435B9 term=F8
+Choose 1 of your creatures in
+the battle zone to power up.
+#### 144F7C:072 @1435E8 term=F8
+Choose 1 opposing creature
+in the battle zone.
+#### 144F7C:073 @14360D term=F8
+Choose 1 opposing creature with
+power 4000 or less.
+#### 144F7C:074 @14363D term=F8
+Choose 1 opposing creature with
+power 2000 or less.
+#### 144F7C:075 @14366D term=FF
+
+#### 144F7C:076 @14366E term=F8
+Choose 1 opposing creature and
+put it into the mana zone.
+#### 144F7C:077 @14369E term=F8
+Choose 1 of your creatures and
+put it into the mana zone.
+#### 144F7C:078 @1436CE term=F8
+Put <CMD 0A> from the battle
+zone into the mana zone.
+#### 144F7C:079 @1436ED term=F8
+Put the top 2 cards of the deck
+into the mana zone.
+#### 144F7C:080 @143714 term=F8
+Choose a creature from your
+deck and put it into your hand.
+#### 144F7C:081 @143733 term=F8
+Put <CMD 0A> from the deck
+into the hand.
+#### 144F7C:082 @14374A term=F8
+Search your deck for 1 spell
+and put it into your hand.
+#### 144F7C:083 @143771 term=F8
+No card was put
+into the hand.
+#### 144F7C:084 @143786 term=F8
+Choose and look at up to <CMD 07>
+of your opponent's shields.
+#### 144F7C:085 @1437A4 term=F8
+Discarded the whole hand.
+#### 144F7C:086 @1437BA term=F8
+Choose 1 opposing creature that
+has Blocker; destroy it.
+#### 144F7C:087 @1437E4 term=F8
+Destroyed all creatures
+with power 2000 or less.
+#### 144F7C:088 @143815 term=F8
+Choose a card in your opponent's
+mana zone; put it in the graveyard.
+#### 144F7C:089 @14383A term=F8
+Choose 1 card from your deck and
+put it into your mana zone.
+#### 144F7C:090 @143863 term=F8
+Put <CMD 0A> from the deck
+into the mana zone.
+#### 144F7C:091 @14387E term=F8
+Choose 1 spell in your mana zone
+and return it to your hand.
+#### 144F7C:092 @1438A8 term=F8
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:093 @1438C4 term=F8
+Choose 1 card in your mana zone
+and return it to your hand.
+#### 144F7C:094 @1438EE term=F8
+Choose 1 card from your hand
+and add it to your shields.
+#### 144F7C:095 @143914 term=F8
+Added a card from the hand
+to the shields.
+#### 144F7C:096 @14392E term=F8
+Reveal the top 4 cards of the deck;
+put all Water cards into your hand.
+#### 144F7C:097 @14395C term=F8
+Put the Water cards into the hand.
+#### 144F7C:098 @143972 term=FC
+Waiting for your opponent.
+#### 144F7C:099 @14397E term=F8
+Choose any number of your shields
+and put them into your hand.
+#### 144F7C:100 @1439A8 term=FD
+Is <CMD 07> OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:101 @1439C7 term=F8
+Put <CMD 07> card(s) from
+the shields into the hand.
+#### 144F7C:102 @1439E6 term=F8
+Choose 1 of your Darkness
+creatures to destroy.
+#### 144F7C:103 @143A14 term=F8
+Choose 1 creature in your mana zone
+to return to your hand.
+#### 144F7C:104 @143A3B term=F8
+Put <CMD 0A> from the battle
+zone into the graveyard.
+#### 144F7C:105 @143A56 term=F8
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:106 @143A72 term=F8
+Choose 1 of your shields
+and put it into the graveyard.
+#### 144F7C:107 @143A91 term=F8
+Put the shield <CMD 0A>
+into the graveyard.
+#### 144F7C:108 @143AA8 term=F8
+Destroyed creatures in the battle
+zone with power 3000 or less.
+#### 144F7C:109 @143AD6 term=F8
+Choose 1 creature with power 6000
+or less in the battle zone; destroy it.
+#### 144F7C:110 @143B09 term=F8
+Put <CMD 07> card(s) from the
+shields into the mana zone.
+#### 144F7C:111 @143B2C term=F8
+Choose 1 card in your mana zone
+and add it to your shields.
+#### 144F7C:112 @143B57 term=F8
+Moved <CMD 0A> from the
+mana zone to the shields.
+#### 144F7C:113 @143B73 term=F8
+Choose 1 creature of cost 6 or more
+in your mana zone; return it to hand.
+#### 144F7C:114 @143BA7 term=F8
+Choose up to <CMD 07> opposing
+creatures in the battle zone.
+#### 144F7C:115 @143BD0 term=F8
+Choose up to <CMD 07> cards in
+your opponent's mana zone.
+#### 144F7C:116 @143BF5 term=F8
+Returned the opponent's creatures
+and mana cards to the hand.
+#### 144F7C:117 @143C20 term=F8
+Choose up to <CMD 07> cards in your
+mana zone; return them to hand.
+#### 144F7C:118 @143C4C term=F8
+Choose up to <CMD 07> opposing
+creatures in the battle zone.
+#### 144F7C:119 @143C74 term=F8
+Choose 1 of your creatures
+in the battle zone.
+#### 144F7C:120 @143C99 term=F8
+Your opponent discards
+their whole hand.
+#### 144F7C:121 @143CB4 term=F8
+Your opponent chooses and
+discards <CMD 07> card(s).
+#### 144F7C:122 @143CDD term=F8
+Choose <CMD 07> card(s) from
+your hand to discard.
+#### 144F7C:123 @143CFC term=F8
+Choose any number of cards in your
+mana zone to put in the graveyard.
+#### 144F7C:124 @143D28 term=F8
+Put <CMD 07> mana card(s) in the
+graveyard and drew <CMD 07> card(s).
+#### 144F7C:125 @143D56 term=F8
+Choose cards from your hand
+to discard.
+#### 144F7C:126 @143D75 term=F8
+Choose one of your creatures
+to give Double Breaker.
+#### 144F7C:127 @143DA4 term=F8
+Added the top <CMD 07> card(s)
+of the deck to the shields.
+#### 144F7C:128 @143DCB term=F8
+Put the card into the graveyard.
+#### 144F7C:129 @143DDD term=F8
+Put the card on top
+of the deck.
+#### 144F7C:130 @143DF7 term=F8
+Choose a card.
+#### 144F7C:131 @143E03 term=F8
+Choose a creature.
+#### 144F7C:132 @143E13 term=F8
+Choose a spell.
+#### 144F7C:133 @143E1F term=F8
+Choose a Light spell.
+#### 144F7C:134 @143E2E term=F8
+Choose a Water card.
+#### 144F7C:135 @143E3E term=F8
+Choose a Darkness creature.
+#### 144F7C:136 @143E50 term=F8
+Choose a Nature card.
+#### 144F7C:137 @143E62 term=F8
+Choose a Nature creature.
+#### 144F7C:138 @143E76 term=F8
+Choose a Living Dead.
+#### 144F7C:139 @143E8A term=F8
+Choose a spell from your deck
+and put it into your hand.
+#### 144F7C:140 @143EAA term=F8
+Tap opposing creatures
+in the battle zone.
+#### 144F7C:141 @143ECE term=F8
+Choose up to <CMD 07> cards in the
+mana zone; return them to hand.
+#### 144F7C:142 @143EF4 term=F8
+You can draw <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 144F7C:143 @143F12 term=F8
+Return all creatures with power
+2000 or less to their hands.
+#### 144F7C:144 @143F38 term=F8
+Choose 1 creature in the battle
+zone and return it to the hand.
+#### 144F7C:145 @143F61 term=F8
+Destroy all creatures with
+power 3000 or less.
+#### 144F7C:146 @143F87 term=F8
+Choose up to <CMD 07> creatures in
+your graveyard; return them to hand.
+#### 144F7C:147 @143FB4 term=F8
+Returned the creatures from
+the graveyard to the hand.
+#### 144F7C:148 @143FD2 term=F8
+Destroy <CMD 07> of your other
+creatures, or <CMD 0A>.
+#### 144F7C:149 @143FF8 term=FD
+Destroy <CMD 0A>.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:150 @144019 term=F8
+Your opponent chooses 1 of
+their creatures to destroy.
+#### 144F7C:151 @14404E term=F8
+Choose 1 of your creatures in
+the battle zone to destroy.
+#### 144F7C:152 @14407B term=F8
+Choose 1 card face down from your
+opponent's hand; discard it.
+#### 144F7C:153 @1440A2 term=F8
+Destroy all creatures
+that have Blocker.
+#### 144F7C:154 @1440C5 term=F8
+Choose <CMD 07> card(s) in your mana
+zone; put them in the graveyard.
+#### 144F7C:155 @1440EE term=F8
+Each player chooses 1 of their
+own creatures to destroy.
+#### 144F7C:156 @14411F term=F8
+Choose 1 opposing creature with
+power 2000 or less; destroy it.
+#### 144F7C:157 @14414A term=F8
+Choose 1 creature in your graveyard
+and put it into your mana zone.
+#### 144F7C:158 @144177 term=F8
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:159 @144193 term=F8
+Your opponent puts 1 of their
+creatures into the mana zone.
+#### 144F7C:160 @1441C9 term=F8
+Choose 1 of your creatures in the
+battle zone; put it into mana.
+#### 144F7C:161 @1441FA term=F8
+Choose 1 card from your hand
+and put it into your mana zone.
+#### 144F7C:162 @14421D term=F8
+Put the top card of the deck
+into the mana zone.
+#### 144F7C:163 @144244 term=F8
+Choose 1 spell in your graveyard
+and return it to your hand.
+#### 144F7C:164 @144269 term=F8
+Tap all opposing creatures
+that have Blocker.
+#### 144F7C:165 @14428F term=F8
+Return all creatures that have
+Blocker to their owners' hands.
+#### 144F7C:166 @1442B3 term=F8
+Choose 1 opposing creature and put
+it on top of its owner's deck.
+#### 144F7C:167 @1442DE term=F8
+Choose 1 of your creatures with
+power 3000 or less; destroy it.
+#### 144F7C:168 @14430C term=F8
+Choose 1 opposing creature in the
+battle zone; destroy it.
+#### 144F7C:169 @14433A term=F8
+Put the top 2 cards of the deck
+into the mana zone.
+#### 144F7C:170 @144361 term=F8
+Put up to <CMD 07> cards from your
+opponent's mana in the graveyard.
+#### 144F7C:171 @14438D term=F8
+Search your deck for 1 creature
+and put it into your hand.
+#### 144F7C:172 @1443B2 term=F8
+Choose 1 spell in your mana zone
+and return it to your hand.
+#### 144F7C:173 @1443DB term=F8
+Each player chooses <CMD 07> of their
+mana cards; return them to hand.
+#### 144F7C:174 @144409 term=F8
+Add 1 card from your hand to your
+shields; put 1 shield into your hand.
+#### 144F7C:175 @144433 term=F8
+Choose 1 card from your hand
+and add it to your shields.
+#### 144F7C:176 @144459 term=F8
+Choose 1 of your shields
+and put it into your hand.
+#### 144F7C:177 @14447D term=F8
+Put the top card of 1 opposing
+evolution creature in the graveyard.
+#### 144F7C:178 @1444AC term=F8
+Choose up to <CMD 07> opposing creatures
+in the battle zone and tap them.
+#### 144F7C:179 @1444DB term=F8
+Return Angel C. and Demon C.
+from your graveyard to your hand.
+#### 144F7C:180 @144506 term=F8
+Returned Angel C. and Demon C.
+from the graveyard to the hand.
+#### 144F7C:181 @14452C term=F8
+Reveal the top 5 cards; put the
+Light and Darkness cards into hand.
+#### 144F7C:182 @144559 term=F8
+Put the Light and Darkness cards
+into the hand.
+#### 144F7C:183 @144571 term=F8
+Destroy all creatures
+except Darkness creatures.
+#### 144F7C:184 @144592 term=F8
+Choose <CMD 07> card(s) from your
+opponent's hand; discard them.
+#### 144F7C:185 @1445B7 term=F8
+Choose 1 Living Dead in your
+graveyard; return it to your hand.
+#### 144F7C:186 @1445E5 term=F8
+Destroy all Light creatures
+with power 4000 or less.
+#### 144F7C:187 @14460C term=F8
+Choose 1 opposing creature with
+power 3000 or less; destroy it.
+#### 144F7C:188 @144639 term=F8
+Destroy all creatures
+with power 1000.
+#### 144F7C:189 @14465C term=F8
+Search your deck for 1 Nature
+creature; put it into your hand.
+#### 144F7C:190 @144684 term=F8
+No card was chosen.
+#### 144F7C:191 @144694 term=F8
+<CMD 0A> conceded.
+<CMD 0B> wins!
+#### 144F7C:192 @1446AB term=F8
+Look at 1 of your opponent's shields.
+#### 144F7C:193 @1446C4 term=F8
+Return 1 Fire or Nature creature
+in the battle zone to the hand.
+#### 144F7C:194 @1446F5 term=F8
+Choose 1 of your shields
+and put it into the graveyard.
+#### 144F7C:195 @144714 term=F8
+Put <CMD 0A> from the
+shields into the graveyard.
+#### 144F7C:196 @14472C term=F8
+Choose 1 creature in your graveyard
+and return it to your hand.
+#### 144F7C:197 @144756 term=F8
+Put the top card of the deck
+into the mana zone.
+#### 144F7C:198 @14477D term=F8
+Choose 1 Light spell in your
+graveyard; return it to your hand.
+#### 144F7C:199 @1447A5 term=F8
+Draw up to <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 144F7C:200 @1447C5 term=F8
+Choose 1 creature with power 2000
+or less; return it to the hand.
+#### 144F7C:201 @1447EE term=F8
+Search your deck for 1 Water
+card and put it into your hand.
+#### 144F7C:202 @144811 term=F8
+Choose 1 Darkness creature in your
+graveyard; return it to your hand.
+#### 144F7C:203 @14483D term=F8
+Put 1 of your mana cards in the
+graveyard to power up.
+#### 144F7C:204 @14486A term=F8
+Flametropus gained Double Breaker
+and Power Attacker +3000.
+#### 144F7C:205 @144891 term=F8
+Choose 1 non-Fire card in your
+mana zone; put it in the graveyard.
+#### 144F7C:206 @1448C0 term=F8
+Return all creatures in your
+mana zone to your hand.
+#### 144F7C:207 @1448EC term=F8
+Put 1 Nature card from your
+graveyard into your mana zone.
+#### 144F7C:208 @14491A term=F8
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:209 @144935 term=F8
+Choose 1 card in your opponent's
+mana zone; return it to their hand.
+#### 144F7C:210 @14495E term=F8
+Destroy 1 of your creatures
+to power up.
+#### 144F7C:211 @144986 term=F8
+Three-Eyed DF gained Double
+Breaker and power +2000.
+#### 144F7C:212 @1449AB term=F8
+No card was drawn.
+#### 144F7C:213 @1449BB term=FD
+Draw a card with <CMD 0A>?
+　 Yes　  No   Deck: <CMD 07><CMD 17 00 02 06 02>
+#### 144F7C:214 @1449E4 term=F8
+Check the cards in the graveyard.
+#### 144F7C:215 @1449F8 term=F8
+Check the evolution creatures.
+#### 144F7C:216 @144A0E term=F8
+Check the cards that
+were turned face up.
+#### 144F7C:217 @144A26 term=F8
+Decide the order in which the
+creatures go to the graveyard.
+#### 144F7C:218 @144A44 term=F8
+Decide the order in which the
+creatures go on top of the deck.
+#### 144F7C:219 @144A67 term=FD
+Attack the player.
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:220 @144A8A term=FC
+Nothing is chosen. Is that OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:221 @144AB1 term=F8
+<CMD 0A> attacked the player.
+Choose a blocker.
+#### 144F7C:222 @144AD4 term=F8
+The destroyed Daba Torre
+came into the battle zone.
+#### 144F7C:223 @144AF7 term=F8
+Choose 1 Obsidian B. in your mana
+zone to put into the battle zone.
+#### 144F7C:224 @144B2A term=F8
+Put Obsidian B. from the mana
+zone into the battle zone.
+#### 144F7C:225 @144B52 term=FC
+Return <CMD 0A>?
+　　　 Yes　　　  No<CMD 2C 03 02 0C 02>
+#### 144F7C:226 @144B6F term=F8
+<CMD 0A> returned from the
+graveyard to the mana zone.
+#### 144F7C:227 @144B89 term=F8
+Choose 1 Ambush S. in your mana
+zone to put into the battle zone.
+#### 144F7C:228 @144BBA term=F8
+Put Ambush S. from the mana
+zone into the battle zone.
+#### 144F7C:229 @144BE0 term=F8
+Damudo's ability destroys all
+creatures with power 3000 or less.
+#### 144F7C:230 @144C10 term=F8
+Damudo's ability destroyed all
+creatures with power 3000 or less.
+#### 144F7C:231 @144C41 term=F8
+Hauks's ability discards
+both players' hands.
+#### 144F7C:232 @144C62 term=F8
+Choose a Poppo Chappy
+to destroy instead.
+#### 144F7C:233 @144C83 term=FC
+Save <CMD 0A>?
+　　　 Yes　　　  No<CMD 2C 03 02 0C 02>
+#### 144F7C:234 @144CA1 term=F8
+Destroyed Poppo Chappy
+instead of <CMD 0A>.
+#### 144F7C:235 @144CC2 term=F8
+Choose the shield
+for <CMD 0A> to attack.
+#### 144F7C:236 @144CDA term=F8
+Choose the player
+for <CMD 0A> to attack.
+#### 144F7C:237 @144CF3 term=F8
+<CMD 0A>'s ability breaks
+1 shield.
+#### 144F7C:238 @144D11 term=F8
+Put a creature from the
+deck into the hand.
+#### 144F7C:239 @144D2C term=FC
+Choose the Survivor ability
+you want to use.
+#### 144F7C:240 @144D45 term=FC
+Is this ability OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:241 @144D67 term=F8
+Please choose a Survivor
+ability in red text.
+#### 144F7C:242 @144D84 term=FC
+End Survivor abilities?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 144F7C:243 @144DAC term=F8
+Put a spell from the
+deck into the hand.
+#### 144F7C:244 @144DC5 term=F8
+Returned a Survivor creature
+from the graveyard to the hand.
+#### 144F7C:245 @144DE9 term=F8
+Put a Survivor creature
+from the deck into the hand.
+#### 144F7C:246 @144E0D term=F8
+Choose a Survivor creature to
+return from graveyard to hand.
+#### 144F7C:247 @144E34 term=F8
+Choose a Survivor creature to
+put from your deck into your hand.
+#### 144F7C:248 @144E5B term=F8
+Reveal the top card of the deck; if
+it's a Survivor, put it into hand.
+#### 144F7C:249 @144E8C term=F8
+Put <CMD 0A> from the
+mana zone into the graveyard.
+#### 144F7C:250 @144EA6 term=F8
+Put <CMD 0A> from the
+deck into the graveyard.
+#### 144F7C:251 @144EBC term=F8
+Choose 1 Darkness or Fire creature
+in the battle zone and tap it.
+#### 144F7C:252 @144EE7 term=F8
+Return all other creatures
+to their owners' hands.
+#### 144F7C:253 @144F07 term=F8
+Destroy all of your creatures
+in the battle zone.
+#### 144F7C:254 @144F30 term=F8
+Look at your opponent's hand,
+choose 1 card and discard it.
+#### 144F7C:255 @144F50 term=F8
+Both players shuffled their hands
+into their decks and drew that many.

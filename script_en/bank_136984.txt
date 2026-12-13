@@ -1,0 +1,512 @@
+#### 136984:000 @135C38 term=FC
+King Aquakamui
+#### 136984:001 @135C44 term=FC
+Astral Reef
+#### 136984:002 @135C4E term=FC
+Smile Angler
+#### 136984:003 @135C5A term=FC
+Aquan
+#### 136984:004 @135C5F term=FC
+Hydro Hurricane
+#### 136984:005 @135C6B term=FC
+Hunter Cluster
+#### 136984:006 @135C76 term=FC
+Keeper of the Sunlit Abyss
+#### 136984:007 @135C80 term=FC
+Aqua Jolter
+#### 136984:008 @135C8C term=FC
+Marine Flower
+#### 136984:009 @135C95 term=FC
+Clone Factory
+#### 136984:010 @135CA1 term=FC
+Ballom<nl2>Master of Death
+#### 136984:011 @135CAD term=FC
+Trox<nl2>General of Destruction
+#### 136984:012 @135CBD term=FC
+Gregoria<nl2>Princess of War
+#### 136984:013 @135CCA term=FC
+Photocide<nl2>Lord of the Wastes
+#### 136984:014 @135CDD term=FC
+Chains of Sacrifice
+#### 136984:015 @135CE5 term=FC
+Volcano Smog<nl2>Deceptive Shade
+#### 136984:016 @135CF4 term=FC
+Mongrel Man
+#### 136984:017 @135CF9 term=FC
+Locomotiver
+#### 136984:018 @135D00 term=FC
+Gigabolver
+#### 136984:019 @135D08 term=FC
+Soul Gulp
+#### 136984:020 @135D11 term=FC
+Gregorian Worm
+#### 136984:021 @135D24 term=FC
+Shadow Moon<nl2>Cursed Shade
+#### 136984:022 @135D35 term=FC
+Skeleton Thief<nl2>the Revealer
+#### 136984:023 @135D48 term=FC
+Purple Piercer
+#### 136984:024 @135D54 term=FC
+Darkpact
+#### 136984:025 @135D5E term=FC
+Galklife Dragon
+#### 136984:026 @135D6C term=FC
+Doboulgyser<nl2>Giant Rock Beast
+#### 136984:027 @135D80 term=FC
+Chaotic Skyterror
+#### 136984:028 @135D8E term=FC
+Magmarex
+#### 136984:029 @135D98 term=FC
+Mega Detonator
+#### 136984:030 @135DA2 term=FC
+Missile Boy
+#### 136984:031 @135DB4 term=FC
+Sword of Malevolent Death
+#### 136984:032 @135DBF term=FC
+Pippie Kuppie
+#### 136984:033 @135DCB term=FC
+Blasto<nl2>Explosive Soldier
+#### 136984:034 @135DDE term=FC
+Kamikaze<nl2>Chainsaw Warrior
+#### 136984:035 @135DEB term=FC
+Niofa<nl2>Horned Protector
+#### 136984:036 @135DF7 term=FC
+Supporting Tulip
+#### 136984:037 @135E03 term=FC
+Ancient Giant
+#### 136984:038 @135E1C term=FC
+Mystic Inscription
+#### 136984:039 @135E27 term=FC
+Sword of Benevolent Life
+#### 136984:040 @135E31 term=FC
+Three-Eyed Dragonfly
+#### 136984:041 @135E43 term=FC
+Dew Mushroom
+#### 136984:042 @135E4A term=FC
+Cannon Shell
+#### 136984:043 @135E53 term=FC
+Exploding Cactus
+#### 136984:044 @135E5D term=FC
+Torcon
+#### 136984:045 @135E70 term=FC
+Syrius<nl2>Firmament Elemental
+#### 136984:046 @135E7F term=FC
+La Byle<nl2>Seeker of the Winds
+#### 136984:047 @135E92 term=FC
+Syforce<nl2>Aurora Elemental
+#### 136984:048 @135EA2 term=FC
+Snork La<nl2>Shrine Guardian
+#### 136984:049 @135EB7 term=FC
+Glory Snow
+#### 136984:050 @135EC2 term=FC
+La Guile<nl2>Seeker of Skyfire
+#### 136984:051 @135ED4 term=FC
+Ballus<nl2>Dogfight Enforcer Q
+#### 136984:052 @135EE6 term=FC
+Thunder Net
+#### 136984:053 @135EF0 term=FC
+Gallia Zohl<nl2>Iron Guardian Q
+#### 136984:054 @135F06 term=FC
+Kulus<nl2>Soulshine Enforcer
+#### 136984:055 @135F16 term=FC
+Calgo<nl2>Vizier of Rainclouds
+#### 136984:056 @135F25 term=FC
+Le Quist<nl2>the Oracle
+#### 136984:057 @135F31 term=FC
+King Tsunami
+#### 136984:058 @135F3E term=FC
+King Mazelan
+#### 136984:059 @135F49 term=FC
+Sea Slug
+#### 136984:060 @135F52 term=FC
+Pokolul
+#### 136984:061 @135F58 term=FC
+Divine Riptide
+#### 136984:062 @135F62 term=FC
+Aqua Surfer
+#### 136984:063 @135F6C term=FC
+Split-Head Hydroturtle Q
+#### 136984:064 @135F7A term=FC
+Miracle Quest
+#### 136984:065 @135F85 term=FC
+Lurking Eel
+#### 136984:066 @135F90 term=FC
+Spikestrike Ichthys Q
+#### 136984:067 @135FA6 term=FC
+Steel-Turret Cluster
+#### 136984:068 @135FB4 term=FC
+Solidskin Fish
+#### 136984:069 @135FCA term=FC
+Death Cruzer<nl2>the Annihilator
+#### 136984:070 @135FDF term=FC
+Sinister General Damudo
+#### 136984:071 @135FEA term=FC
+Vashuna<nl2>Sword Dancer
+#### 136984:072 @135FFB term=FC
+Skullsweeper Q
+#### 136984:073 @136006 term=FC
+Slime Veil
+#### 136984:074 @136011 term=FC
+Gigakail
+#### 136984:075 @136018 term=FC
+Horned Mutant
+#### 136984:076 @13601D term=FC
+Scheming Hands
+#### 136984:077 @136025 term=FC
+Gigaling Q
+#### 136984:078 @13602D term=FC
+Gigazoul
+#### 136984:079 @136034 term=FC
+Wisp Howler<nl2>Shadow of Tears
+#### 136984:080 @136046 term=FC
+Jewel Spider
+#### 136984:081 @136054 term=FC
+Billion-Degree Dragon
+#### 136984:082 @136069 term=FC
+Bladerush Skyterror Q
+#### 136984:083 @13607C term=FC
+Twin-Cannon Skyterror
+#### 136984:084 @13608B term=FC
+Cannoneer Bargon
+#### 136984:085 @136099 term=FC
+Cataclysmic Eruption
+#### 136984:086 @1360A2 term=FC
+Bolgash Dragon
+#### 136984:087 @1360B1 term=FC
+Bombat<nl2>General of Speed
+#### 136984:088 @1360C2 term=FC
+Cyclone Panic
+#### 136984:089 @1360CE term=FC
+Storm Javelin Wyvern
+#### 136984:090 @1360E1 term=FC
+Rikabu<nl2>the Dismantler
+#### 136984:091 @1360EF term=FC
+Kip Chippotto
+#### 136984:092 @1360FC term=FC
+Blazosaur Q
+#### 136984:093 @136109 term=FC
+Avalanche Giant
+#### 136984:094 @136123 term=FC
+Obsidian Scarab
+#### 136984:095 @136133 term=FC
+Nocturnal Giant
+#### 136984:096 @13614B term=FC
+Bloodwing Mantis
+#### 136984:097 @13615D term=FC
+Brutal Charge
+#### 136984:098 @136169 term=FC
+Moon Horn
+#### 136984:099 @136178 term=FC
+Balloonshroom Q
+#### 136984:100 @136183 term=FC
+Enchanted Soil
+#### 136984:101 @13618B term=FC
+Scissor Scarab
+#### 136984:102 @136198 term=FC
+Ambush Scorpion
+#### 136984:103 @1361A8 term=FC
+Smash Horn Q
+#### 136984:104 @1361BA term=FC
+Crow Winger
+#### 136984:105 @1361CC term=FC
+Craze Valkyrie<nl2>the Drastic
+#### 136984:106 @1361E1 term=FC
+Laveil<nl2>Seeker of Catastrophe
+#### 136984:107 @1361F4 term=FC
+Lu Gila<nl2>Silver Rift Guardian
+#### 136984:108 @13620A term=FC
+Invincible Aura
+#### 136984:109 @136218 term=FC
+Arc Bine<nl2>the Astounding
+#### 136984:110 @13622A term=FC
+Forbos<nl2>Sanctum Guardian Q
+#### 136984:111 @136242 term=FC
+Gariel<nl2>Elemental of Sunbeams
+#### 136984:112 @136253 term=FC
+Cosmogold<nl2>Spectral Knight
+#### 136984:113 @136264 term=FC
+Telitol<nl2>the Explorer
+#### 136984:114 @136272 term=FC
+Bonds of Justice
+#### 136984:115 @136281 term=FC
+Dava Torey<nl2>Seeker of Clouds
+#### 136984:116 @136296 term=FC
+Razorpine Tree
+#### 136984:117 @1362AA term=FC
+Adomis<nl2>the Oracle
+#### 136984:118 @1362B7 term=FC
+Moontear<nl2>Spectral Knight
+#### 136984:119 @1362C6 term=FC
+Rain of Arrows
+#### 136984:120 @1362CE term=FC
+Protective Force
+#### 136984:121 @1362DA term=FC
+Chen Treg<nl2>Vizier of Blades
+#### 136984:122 @1362EE term=FC
+Chekicul<nl2>Vizier of Endurance
+#### 136984:123 @136300 term=FC
+Kanesill<nl2>the Explorer
+#### 136984:124 @13630D term=FC
+Lightning Grass
+#### 136984:125 @136314 term=FC
+Ballas<nl2>Vizier of Electrons
+#### 136984:126 @136324 term=FC
+Yuluk<nl2>the Oracle
+#### 136984:127 @13632F term=FC
+Vess<nl2>the Oracle
+#### 136984:128 @13633B term=FC
+Sphere of Wonder
+#### 136984:129 @136348 term=FC
+Q-tronic Hypermind
+#### 136984:130 @136353 term=FC
+Crystal Jouster
+#### 136984:131 @136361 term=FC
+Aeropica
+#### 136984:132 @136368 term=FC
+Invincible Technology
+#### 136984:133 @13637A term=FC
+Fort Megacluster
+#### 136984:134 @136387 term=FC
+King Triumphant
+#### 136984:135 @136394 term=FC
+Midnight Crawler
+#### 136984:136 @13639E term=FC
+Raptor Fish
+#### 136984:137 @1363AA term=FC
+Kyuroro
+#### 136984:138 @1363AF term=FC
+Ripple Lotus Q
+#### 136984:139 @1363B9 term=FC
+Neon Cluster
+#### 136984:140 @1363C7 term=FC
+Hazard Crawler
+#### 136984:141 @1363D4 term=FC
+Overload Cluster
+#### 136984:142 @1363DE term=FC
+Thrash Crawler
+#### 136984:143 @1363E9 term=FC
+Shock Hurricane
+#### 136984:144 @1363F4 term=FC
+Mystic Dreamscape
+#### 136984:145 @136403 term=FC
+Sopian
+#### 136984:146 @136409 term=FC
+Aqua Rider
+#### 136984:147 @136413 term=FC
+Promephius Q
+#### 136984:148 @13641D term=FC
+Madrillon Fish
+#### 136984:149 @13642A term=FC
+Steam Star
+#### 136984:150 @136435 term=FC
+Zepimeteus
+#### 136984:151 @13643E term=FC
+Energy Stream
+#### 136984:152 @136448 term=FC
+Spiral Gate
+#### 136984:153 @136454 term=FC
+Phantasmal Horror Gigazald
+#### 136984:154 @136464 term=FC
+Daidalos<nl2>General of Fury
+#### 136984:155 @136476 term=FC
+Tank Mutant
+#### 136984:156 @13647D term=FC
+Invincible Abyss
+#### 136984:157 @13648C term=FC
+Frost Specter<nl2>Shadow of Age
+#### 136984:158 @1364A1 term=FC
+Gnarvash<nl2>Merchant of Blood
+#### 136984:159 @1364B1 term=FC
+Schuka<nl2>Duke of Amnesia
+#### 136984:160 @1364BD term=FC
+Grave Worm Q
+#### 136984:161 @1364D0 term=FC
+Vile Mulder<nl2>Wing of the Void
+#### 136984:162 @1364E2 term=FC
+Wicked Soul Reincarnation
+#### 136984:163 @1364EB term=FC
+Gigagriff
+#### 136984:164 @1364F2 term=FC
+Bazooka Mutant
+#### 136984:165 @1364F7 term=FC
+Skullcutter<nl2>Swarm Leader
+#### 136984:166 @136508 term=FC
+Lupa<nl2>Poison-Tipped Doll
+#### 136984:167 @136516 term=FC
+Hell Slash
+#### 136984:168 @13651F term=FC
+Proclamation of Death
+#### 136984:169 @136527 term=FC
+Zorvaz<nl2>the Bonecrusher
+#### 136984:170 @136538 term=FC
+Grim Soul<nl2>Shadow of Reversal
+#### 136984:171 @13654A term=FC
+Tentacle Worm
+#### 136984:172 @13655B term=FC
+Cursed Pincher
+#### 136984:173 @136567 term=FC
+Grinning Axe<nl2>the Monstrosity
+#### 136984:174 @136576 term=FC
+Junkatz<nl2>Rabid Doll
+#### 136984:175 @136586 term=FC
+Lone Tear<nl2>Shadow of Solitude
+#### 136984:176 @136599 term=FC
+Death Smoke
+#### 136984:177 @1365A2 term=FC
+Lava Walker Executo
+#### 136984:178 @1365B6 term=FC
+Bolmeteus Steel Dragon
+#### 136984:179 @1365CB term=FC
+Valiant Warrior Exorious
+#### 136984:180 @1365DB term=FC
+Invincible Cataclysm
+#### 136984:181 @1365EC term=FC
+Q-tronic Gargantua
+#### 136984:182 @1365F7 term=FC
+Armored Decimator Valkaizer
+#### 136984:183 @13660A term=FC
+Bazagazeal Dragon
+#### 136984:184 @13661B term=FC
+Badlands Lizard
+#### 136984:185 @136629 term=FC
+Rikabu's Screwdriver
+#### 136984:186 @136638 term=FC
+Crisis Boulder
+#### 136984:187 @136644 term=FC
+Rumblesaur Q
+#### 136984:188 @13664F term=FC
+Cutthroat Skyterror
+#### 136984:189 @13665E term=FC
+Migasa<nl2>Adept of Chaos
+#### 136984:190 @136669 term=FC
+Cocco Lupia
+#### 136984:191 @136672 term=FC
+Spastic Missile
+#### 136984:192 @13667D term=FC
+Comet Missile
+#### 136984:193 @136688 term=FC
+Legionnaire Lizard
+#### 136984:194 @136694 term=FC
+Armored Scout Gestuchar
+#### 136984:195 @1366A4 term=FC
+Automated Weaponmaster Machai
+#### 136984:196 @1366B1 term=FC
+Pyrofighter Magnus
+#### 136984:197 @1366C4 term=FC
+Torchclencher
+#### 136984:198 @1366D7 term=FC
+Picora's Wrench
+#### 136984:199 @1366E1 term=FC
+Choya<nl2>the Unheeding
+#### 136984:200 @1366EF term=FC
+Phantom Dragon's Flame
+#### 136984:201 @1366F6 term=FC
+Ultra Mantis<nl2>Scourge of Fate
+#### 136984:202 @136706 term=FC
+Cliffcrush Giant
+#### 136984:203 @13671E term=FC
+Splinterclaw Wasp
+#### 136984:204 @13672A term=FC
+Invincible Unity
+#### 136984:205 @136739 term=FC
+Living Citadel Vosh
+#### 136984:206 @136749 term=FC
+Clobber Totem
+#### 136984:207 @13675E term=FC
+Factory Shell Q
+#### 136984:208 @13676A term=FC
+Forbidding Totem
+#### 136984:209 @13677D term=FC
+Charmilia<nl2>the Enticer
+#### 136984:210 @13678C term=FC
+Mystic Treasure Chest
+#### 136984:211 @136796 term=FC
+Cantankerous Giant
+#### 136984:212 @1367AF term=FC
+Bliss Totem<nl2>Avatar of Luck
+#### 136984:213 @1367C6 term=FC
+Feather Horn<nl2>the Tracker
+#### 136984:214 @1367D7 term=FC
+Paradise Horn
+#### 136984:215 @1367EC term=FC
+Innocent Hunter<nl2>Blade of All
+#### 136984:216 @136801 term=FC
+Pangaea's Will
+#### 136984:217 @13680D term=FC
+Trench Scarab
+#### 136984:218 @13681D term=FC
+Illusory Berry
+#### 136984:219 @136826 term=FC
+Carrier Shell
+#### 136984:220 @136830 term=FC
+Mighty Bandit<nl2>Ace of Thieves
+#### 136984:221 @136847 term=FC
+Slumber Shell
+#### 136984:222 @13684F term=FC
+Garabon<nl2>the Glider
+#### 136984:223 @13685E term=FC
+Dimension Gate
+#### 136984:224 @13686D term=FC
+Faerie Life
+#### 136984:225 @136877 term=FC
+Divine Machine Armor Valborg
+#### 136984:226 @13688A term=FC
+Überdragon Zaschack
+#### 136984:227 @136896 term=FC
+Giliam<nl2>the Tormentor
+#### 136984:228 @1368A0 term=FC
+Amnis<nl2>Holy Elemental
+#### 136984:229 @1368AF term=FC
+Olgate<nl2>Nightmare Samurai
+#### 136984:230 @1368C0 term=FC
+Velyrika Dragon
+#### 136984:231 @1368CE term=FC
+Brigade Shell Q
+#### 136984:232 @1368DC term=FC
+Pearl Carras<nl2>Barrier Guardian
+#### 136984:233 @1368F2 term=FC
+Kazamira<nl2>Vizier of Silence
+#### 136984:234 @136902 term=FC
+Aqua Hunter
+#### 136984:235 @13690B term=FC
+Emperor Aloera
+#### 136984:236 @136917 term=FC
+Twilight Terror<nl2>Shadow of Purgatory
+#### 136984:237 @13692A term=FC
+Millstone Man
+#### 136984:238 @136931 term=FC
+Ganzo<nl2>Flame Fisherman
+#### 136984:239 @13693F term=FC
+Galberius Dragon
+#### 136984:240 @13694E term=FC
+Verdant Hammer
+#### 136984:241 @136965 term=FC
+Parthia<nl2>Dancing Faerie
+#### 136984:242 @136975 term=FC
+
+#### 136984:243 @136976 term=FC
+
+#### 136984:244 @136977 term=FC
+
+#### 136984:245 @136978 term=FC
+
+#### 136984:246 @136979 term=FC
+
+#### 136984:247 @13697A term=FC
+
+#### 136984:248 @13697B term=FC
+
+#### 136984:249 @13697C term=FC
+
+#### 136984:250 @13697D term=FC
+
+#### 136984:251 @13697E term=FC
+
+#### 136984:252 @13697F term=FC
+
+#### 136984:253 @136980 term=FC
+
+#### 136984:254 @136981 term=FC
+
+#### 136984:255 @136982 term=FC
+

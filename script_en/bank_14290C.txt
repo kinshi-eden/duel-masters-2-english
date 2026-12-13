@@ -1,0 +1,830 @@
+#### 14290C:000 @140844 term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 14290C:001 @140860 term=FC
+The place to buy packs!
+You can also pick opponents to duel.
+#### 14290C:002 @140883 term=FC
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 14290C:003 @1408AB term=FC
+Duel the Temple members
+under 3 special rules!
+#### 14290C:004 @1408CB term=FC
+Link battles, link trades
+and option settings.
+#### 14290C:005 @1408F0 term=FC
+Build new decks
+or tune your decks.
+#### 14290C:006 @140911 term=FC
+See information on
+all kinds of decks.
+#### 14290C:007 @14092E term=FC
+<CMD 0A>'s
+battle record so far!
+#### 14290C:008 @140943 term=FC
+Overwrite your save
+with the current data.
+#### 14290C:009 @14095B term=FC
+Back to the main menu.
+#### 14290C:010 @140969 term=FC
+Save your current data?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:011 @14098F term=F8
+Data saved!
+#### 14290C:012 @14099F term=F8
+Save failed.
+#### 14290C:013 @1409AE term=FC
+Battle Arena now open!
+Enter for 300 DP!
+#### 14290C:014 @1409CF term=FC
+Taking on the arena?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:015 @1409F5 term=F8
+Okay! Then choose the
+deck you'll duel with.
+#### 14290C:016 @140A16 term=F8
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 14290C:017 @140A3A term=F8
+Whoops, to enter the arena
+you need a 40-card deck.
+#### 14290C:018 @140A5B term=FC
+Welcome! Booster pack
+Set 1 just came in!
+#### 14290C:019 @140A7F term=FC
+Welcome! Booster pack
+Set 2 just came in!
+#### 14290C:020 @140AA3 term=FC
+Welcome! Booster pack
+Set 3 just came in!
+#### 14290C:021 @140AC7 term=FC
+Welcome! Booster pack
+Set 4 just came in!
+#### 14290C:022 @140AEB term=FC
+Welcome! Booster pack
+Set 5 just came in!
+#### 14290C:023 @140B0F term=FC
+Welcome! Booster pack
+Set 6 just came in!
+#### 14290C:024 @140B33 term=FC
+Pick any opponent you like
+and duel as often as you want.
+#### 14290C:025 @140B50 term=FC
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 14290C:026 @140B77 term=FC
+Entering the Highlander Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:027 @140B9E term=FC
+Very well. Choose the
+Highlander deck to duel with.
+#### 14290C:028 @140BC2 term=F8
+Prepare a Highlander deck,
+then come again.
+#### 14290C:029 @140BE0 term=FC
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 14290C:030 @140C05 term=FC
+Entering the Full Common Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:031 @140C2B term=FC
+Very well. Choose the
+Full Common deck to duel with.
+#### 14290C:032 @140C4D term=F8
+Prepare a Full Common deck,
+then come again.
+#### 14290C:033 @140C69 term=FC
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 14290C:034 @140C92 term=FC
+Entering the Set 6 Limited Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:035 @140CBA term=FC
+Very well. Choose the
+Set 6 deck to duel with.
+#### 14290C:036 @140CDC term=F8
+Prepare a Set 6 deck,
+then come again.
+#### 14290C:037 @140CF8 term=FC
+About this Duel Temple.
+#### 14290C:038 @140D0D term=F8
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 14290C:039 @140DAC term=FC
+Use a link cable
+to duel with friends!
+#### 14290C:040 @140DCD term=FC
+Use a link cable
+to trade cards!
+#### 14290C:041 @140DF0 term=FC
+Is it OK to save your data?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:042 @140E17 term=FC
+Change options or check
+how to play.
+#### 14290C:043 @140E37 term=FC
+Enter passwords
+to get secret cards!
+#### 14290C:044 @140E58 term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 14290C:045 @140E7F term=FC
+Read deck-building hints
+and keyword explanations.
+#### 14290C:046 @140EA0 term=FC
+Choose the controls
+used during duels.
+#### 14290C:047 @140EBE term=FC
+R Button: show explanation
+START: advance step
+#### 14290C:048 @140EE2 term=FC
+START: show explanation
+R Button: advance step
+#### 14290C:049 @140F06 term=F8
+Duel controls set
+to Type A.
+#### 14290C:050 @140F24 term=F8
+Duel controls set
+to Type B.
+#### 14290C:051 @140F42 term=FC
+Change the player's
+name.
+#### 14290C:052 @140F58 term=FC
+Copy deck <CMD 0A>.
+Choose an empty deck case.
+#### 14290C:053 @140F7A term=FC
+Copy deck <CMD 0A> here?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:054 @140FA2 term=F8
+Deck <CMD 0A> copied.
+#### 14290C:055 @140FB3 term=FC
+Warning! A cleared deck
+can't be restored.<wait>
+Clear deck <CMD 0A>?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 14290C:056 @140FF8 term=F8
+Deck <CMD 0A> cleared.
+#### 14290C:057 @141008 term=FC
+Undo your deck tuning and
+restore the deck as it was.<wait>
+Restore the deck?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:058 @141050 term=F8
+The deck has been
+restored.
+#### 14290C:059 @141067 term=FC
+Is this OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:060 @141085 term=FC
+Cancel and go back?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:061 @1410A8 term=FC
+Duel Masters Set 1.
+Full of the basic cards!
+#### 14290C:062 @1410CE term=FC
+Booster pack Set 2.
+Evolution creatures arrive!
+#### 14290C:063 @1410F2 term=FC
+Booster pack Set 3.
+Mono-color decks power up!
+#### 14290C:064 @141117 term=FC
+Booster pack Set 4.
+Shield Trigger creatures arrive!
+#### 14290C:065 @14113C term=FC
+Booster pack Set 5.
+Survivors arrive!
+#### 14290C:066 @14115A term=FC
+Booster pack Set 6.
+Tap Triggers arrive!
+#### 14290C:067 @14117A term=FC
+Buy this pack?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:068 @14119B term=F8
+Whoops, not enough DP.
+Save up some DP and come back.
+#### 14290C:069 @1411B7 term=FC
+Duel with <CMD 0B>?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:070 @1411D9 term=FC
+Underestimate me, you'll get hurt!
+#### 14290C:071 @1411E9 term=FC
+I still can't win...
+#### 14290C:072 @1411F6 term=FC
+Alright!
+I win!
+#### 14290C:073 @141207 term=FC
+It's just practice,
+but... I won't lose!
+#### 14290C:074 @14121D term=FC
+Ugh, that's frustrating.
+But next time, I won't lose!
+#### 14290C:075 @14123A term=FC
+Phew... that was close,
+but this time I win.
+#### 14290C:076 @141258 term=FC
+You...
+I hope you're ready for this!
+#### 14290C:077 @14126F term=FC
+You got lucky.
+Next time, I'll show you hell.
+#### 14290C:078 @141286 term=FC
+Way too weak!
+Don't ever show your face again!
+#### 14290C:079 @14129D term=FC
+Nice to meet you, <CMD 0A>♡
+Mimi won't lose!
+#### 14290C:080 @1412B5 term=FC
+Impressive, <CMD 0A>!
+I won't lose next time!
+#### 14290C:081 @1412CE term=FC
+Yaaay!
+Mimi wins this time!
+#### 14290C:082 @1412E3 term=FC
+You think you can beat lil' me?
+Pfft! What an idiot~
+#### 14290C:083 @141305 term=FC
+I-I let you win on purpose!
+Be grateful! Dummy, dummy!
+#### 14290C:084 @14132A term=FC
+Pfffft! Feewing fwustwated~?
+Gyahahaha! Toot toot!
+#### 14290C:085 @141352 term=FC
+Very well. I, Mikuni,
+will be your opponent!
+#### 14290C:086 @14136B term=FC
+Ngh! To defeat me, Mikuni...
+Impressive.
+#### 14290C:087 @141385 term=FC
+Trying to beat Mikuni with that?
+Don't underestimate me.
+#### 14290C:088 @1413A8 term=FC
+Now, show me
+your love!
+#### 14290C:089 @1413BD term=FC
+Ngh!
+A total defeat...
+#### 14290C:090 @1413C9 term=FC
+Heh heh. Only Lord Hakuoh
+can beat me.
+#### 14290C:091 @1413E6 term=FC
+Nyoro! Some tasty-looking
+prey just showed up!
+#### 14290C:092 @1413FF term=FC
+I lost after all...
+#### 14290C:093 @14140D term=FC
+Yahoo! Did you see that?
+The power of the great Jamira!
+#### 14290C:094 @14142F term=FC
+Alright! Let's have a little
+sparring before the arena!
+#### 14290C:095 @14144F term=FC
+This deck's no good...
+Back to square one...
+#### 14290C:096 @14146E term=FC
+Hahaha! With this deck,
+the arena's mine too!
+#### 14290C:097 @14148A term=FC
+Even if it's just practice,
+I'm goin' all out, y'hear!
+#### 14290C:098 @1414A5 term=FC
+Ugh... my village's deck...
+I... I done lost!
+#### 14290C:099 @1414C7 term=FC
+This deck the whole village made
+ain't gonna lose, no way!
+#### 14290C:100 @1414EA term=FC
+I've been getting
+stronger lately too!
+#### 14290C:101 @141502 term=FC
+Waaah! I thought I could
+finally win today!
+#### 14290C:102 @141520 term=FC
+How about that! Even I
+can do it if I try!
+#### 14290C:103 @141538 term=FC
+Go easy on me
+when we duel, okay?
+#### 14290C:104 @14154E term=FC
+So mean! I told you
+to go easy on me!
+#### 14290C:105 @141566 term=FC
+Hee hee, I won!
+Hey, you went easy on me, right?
+#### 14290C:106 @141586 term=FC
+I'll crush you too...
+#### 14290C:107 @14159D term=FC
+................
+#### 14290C:108 @1415A6 term=FC
+So this is all you've got...
+#### 14290C:109 @1415B5 term=FC
+Any last words?
+Not that I'd listen anyway.
+#### 14290C:110 @1415D6 term=FC
+Not bad at all. Next time
+we meet, I'll show no mercy.
+#### 14290C:111 @1415F8 term=FC
+Honestly, you people
+are just so weak.
+#### 14290C:112 @141612 term=FC
+Hurry up and start already, ota!
+#### 14290C:113 @141622 term=FC
+Hmph, that time I wasn't
+even trying, ota.
+#### 14290C:114 @14163B term=FC
+Beating you doesn't make me
+happy or anything, ota.
+#### 14290C:115 @14165C term=FC
+Now, let me test
+how far you can go.
+#### 14290C:116 @141676 term=FC
+Wh... You b-beat ME...?
+I was going way too easy on you!
+#### 14290C:117 @14169C term=FC
+I suppose I should celebrate.
+Yay, yay! ...There.
+#### 14290C:118 @1416B8 term=F8
+Won a free duel vs <CMD 0A>!
+Got 100 DP!
+#### 14290C:119 @1416D8 term=F8
+Won a free duel vs <CMD 0A>!
+Got 200 DP!
+#### 14290C:120 @1416F8 term=F8
+Won a free duel vs <CMD 0A>!
+Got 400 DP!
+#### 14290C:121 @141718 term=FC
+Arena Round 1
+VS <CMD 0A> - Start!
+#### 14290C:122 @141731 term=FC
+Arena Round 2
+VS <CMD 0A> - Start!
+#### 14290C:123 @14174A term=FC
+Arena Round 3
+VS <CMD 0A> - Start!
+#### 14290C:124 @141763 term=FC
+Arena Round 4
+VS <CMD 0A> - Start!
+#### 14290C:125 @14177C term=FC
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 14290C:126 @141794 term=FC
+Arena Final
+VS <CMD 0A> - Start!
+#### 14290C:127 @1417AC term=FC
+Knocked out in arena round 1!<wait>
+<CMD 0A> got 200 DP
+in prize money!
+#### 14290C:128 @1417DA term=FC
+Knocked out in arena round 2!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 14290C:129 @141808 term=FC
+Knocked out in arena round 3!<wait>
+<CMD 0A> got 700 DP
+in prize money!
+#### 14290C:130 @141836 term=FC
+Knocked out in arena round 4!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 14290C:131 @141865 term=FC
+Knocked out in the semifinal!<wait>
+<CMD 0A> got 1500 DP
+in prize money!
+#### 14290C:132 @141895 term=FC
+Knocked out in the final!<wait>
+<CMD 0A> got 2000 DP
+in prize money!
+#### 14290C:133 @1418C5 term=FC
+You won all 6 arena duels!
+You're the champion!
+#### 14290C:134 @1418E7 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 14290C:135 @141926 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 14290C:136 @141965 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4500 DP
+in prize money!
+#### 14290C:137 @1419A4 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 5000 DP
+in prize money!
+#### 14290C:138 @1419E3 term=FC
+Today I'm gonna beat you!
+#### 14290C:139 @1419F6 term=FC
+Ngh! Not yet!
+#### 14290C:140 @141A01 term=FC
+No good......
+I still can't win......
+#### 14290C:141 @141A18 term=FC
+Alright! First point's mine!
+Let's finish this in one go!
+#### 14290C:142 @141A35 term=FC
+Yeaaah!
+I finally did it!
+#### 14290C:143 @141A46 term=FC
+I've been waiting.
+Let's begin!
+#### 14290C:144 @141A57 term=FC
+I guess you won't let me
+win that easily.
+#### 14290C:145 @141A71 term=FC
+I'm surprised.
+You've gotten really strong.
+#### 14290C:146 @141A83 term=FC
+Sorry, but I'll
+finish this now.
+#### 14290C:147 @141A98 term=FC
+That was a really good duel.
+Thank you!
+#### 14290C:148 @141AAE term=FC
+So you're next, huh?
+I'll drag you down! Deeper into hell!
+#### 14290C:149 @141ACB term=FC
+You're happy about that?
+What a simpleton.
+#### 14290C:150 @141ADE term=FC
+Tch!
+#### 14290C:151 @141AE2 term=FC
+Hyahahahaha!
+Frustrated? Love that face!
+#### 14290C:152 @141AF9 term=FC
+I've got no use for small fry.
+Get lost!
+#### 14290C:153 @141B0E term=FC
+Now, I'll squash you flat
+and Mimi will win it all!
+#### 14290C:154 @141B2F term=FC
+If you think you can just win,
+honestly, you're naive♡
+#### 14290C:155 @141B51 term=FC
+Nooo, so frustrating!
+I was soooo close!
+#### 14290C:156 @141B6B term=FC
+Hee hee...
+You've got nowhere left to go.
+#### 14290C:157 @141B7C term=FC
+Yay, Mimi wins!
+#### 14290C:158 @141B89 term=FC
+Nihihihi... You think you can
+beat the great Gyujiro?
+#### 14290C:159 @141BAB term=FC
+Heh heh heh... I've memorized
+your whole deck...
+#### 14290C:160 @141BCD term=FC
+Dang it! I hate
+you! Blehhh!
+#### 14290C:161 @141BE7 term=FC
+I've memorized your deck,
+so can I just end this now?
+#### 14290C:162 @141C08 term=FC
+That was an easy duel.
+You're kinda too weak!
+#### 14290C:163 @141C2B term=FC
+Impressive, making it this far.
+But can you beat Mikuni?
+#### 14290C:164 @141C4D term=FC
+Don't think the same trick
+will work on Mikuni twice!
+#### 14290C:165 @141C6F term=FC
+Ngh!
+This is the end!
+#### 14290C:166 @141C7E term=FC
+Now, it's about time
+you got serious!
+#### 14290C:167 @141C95 term=FC
+Looks like I win this time.
+No hard feelings.
+#### 14290C:168 @141CB2 term=FC
+I'd hoped not to face you...
+No choice. I'm going all out.
+#### 14290C:169 @141CD7 term=FC
+Don't underestimate me.
+The real show starts now!
+#### 14290C:170 @141CF5 term=FC
+Ngh! Impressive.
+I admit defeat.
+#### 14290C:171 @141D09 term=FC
+What's wrong? Your power
+should be greater than this!
+#### 14290C:172 @141D25 term=FC
+As expected, I'm the only one
+fit to duel Lord Hakuoh.
+#### 14290C:173 @141D48 term=FC
+I'll show you the true power
+of the great Jamira!
+#### 14290C:174 @141D68 term=FC
+Calm down... It's only 1 point.
+I can still win... I think!
+#### 14290C:175 @141D8A term=FC
+Dang it, I thought today
+I could win the whole thing...
+#### 14290C:176 @141DA8 term=FC
+Nyorororo!
+I've as good as won!
+#### 14290C:177 @141DC0 term=FC
+Relax! In your place,
+the great Jamira will win!
+#### 14290C:178 @141DE9 term=FC
+So you made it this far!
+Let's get started!
+#### 14290C:179 @141E01 term=FC
+Not bad at all!
+That's my rival for you!
+#### 14290C:180 @141E20 term=FC
+Ngh! Total defeat...
+Win for my sake too!
+#### 14290C:181 @141E3D term=FC
+Heh heh... Let your guard down
+and I'll end it right here!
+#### 14290C:182 @141E5C term=FC
+Alright, I win.
+And I'll take the title too!
+#### 14290C:183 @141E79 term=FC
+With my village's deck
+I'll win this whole thing!
+#### 14290C:184 @141E98 term=FC
+Everyone in the village! Give me...
+Give me your strength!
+#### 14290C:185 @141EB5 term=FC
+Sniff... sniff...
+I... I couldn't win...
+#### 14290C:186 @141ED1 term=FC
+Heh heh...
+Looks like I'm winnin' this!
+#### 14290C:187 @141EE6 term=FC
+You were mighty strong too!
+Let's duel again sometime!
+#### 14290C:188 @141F06 term=FC
+The arena sure
+makes me nervous!
+#### 14290C:189 @141F1D term=FC
+I-I-I-I'm not d-done yet!
+I'm j-just g-getting started!
+#### 14290C:190 @141F37 term=FC
+Eeeek!
+I lost after all!
+#### 14290C:191 @141F47 term=FC
+Alright! First point's mine!
+If I stay calm and keep this up...
+#### 14290C:192 @141F68 term=FC
+How's that!? Did you see!?
+I've gotten stronger, right?
+#### 14290C:193 @141F7E term=FC
+Doesn't enter the arena.
+Dummy data, just in case.
+#### 14290C:194 @141F98 term=FC
+Hey, listen to this. It doesn't
+really have to do with dueling...
+#### 14290C:195 @141FBD term=FC
+I went to the arena the other day,
+and there were so many people
+#### 14290C:196 @141FDD term=FC
+I couldn't even duel. Then I
+saw a "Rare Card Giveaway"
+#### 14290C:197 @142006 term=FC
+banner hanging up.
+I mean, seriously, come on.
+#### 14290C:198 @142026 term=FC
+I'll tear you to pieces.
+Right now!
+#### 14290C:199 @142039 term=FC
+Hmm.........
+......Not bad.
+#### 14290C:200 @14204C term=FC
+Ugh...
+#### 14290C:201 @14204F term=FC
+Almost there...
+I'll put you out of your misery soon.
+#### 14290C:202 @142065 term=FC
+So you're no better either.
+#### 14290C:203 @142073 term=FC
+Shall we begin?
+#### 14290C:204 @14207F term=FC
+Not bad at all.
+I'll get a little serious.
+#### 14290C:205 @14209D term=FC
+Oh ho, quite the skill.
+Next time, I won't hold back.
+#### 14290C:206 @1420BF term=FC
+First point's mine.
+I'll finish this right here.
+#### 14290C:207 @1420D9 term=FC
+Ku ku ku ku ku...
+You're not even worth talking to.
+#### 14290C:208 @1420F3 term=FC
+Dummy data
+#### 14290C:209 @1420FC term=FC
+Dummy data
+#### 14290C:210 @142105 term=FC
+Dummy data
+#### 14290C:211 @14210E term=FC
+Dummy data
+#### 14290C:212 @142117 term=FC
+Dummy data
+#### 14290C:213 @142120 term=FC
+Let me see the fruits
+of your training. Come at me!
+#### 14290C:214 @14213D term=FC
+You're pretty good.
+Shall I get a little serious?
+#### 14290C:215 @142159 term=FC
+Wha...!?
+I... I lost?
+#### 14290C:216 @14216B term=FC
+What, is this your best?
+How pathetic...
+#### 14290C:217 @142187 term=FC
+Honestly, when you get home,
+redo your training!
+#### 14290C:218 @1421A2 term=FC
+Fire and Water creatures that
+help you just by being summoned!
+#### 14290C:219 @1421CB term=FC
+Fast Light creatures
+backed up by Fire spells!
+#### 14290C:220 @1421F1 term=FC
+Boost mana with Nature, hand with
+Water, then attack with big guys!
+#### 14290C:221 @142221 term=FC
+Summon like crazy, attack like crazy!
+Crush pests with Darkness spells!
+#### 14290C:222 @14224D term=FC
+Tie up your opponent with Light
+and Darkness spells and blockers!
+#### 14290C:223 @142273 term=F8
+First, choose the deck you'll use
+from these 5 types.
+#### 14290C:224 @142294 term=FC
+Is this deck OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:225 @1422B6 term=FC
+<CMD 0A> got lots
+more cards!<wait>
+Check out your cards
+on the deck tuning screen!
+#### 14290C:226 @1422F1 term=F8
+<CMD 0A>
+got <CMD 0B>!
+#### 14290C:227 @142300 term=F8
+Too bad,
+<CMD 0A>.<wait>
+When you can't win at the arena,
+save up DP in free duels,<wait>
+buy booster packs
+and tune your deck.<wait>
+Free duels don't
+cost anything to enter,<wait>
+and they're 1-point matches,
+great for getting used to dueling.<wait>
+Good luck!
+#### 14290C:228 @142397 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Evolution creatures are super
+creatures with power and speed.<wait>
+If you can't beat your rival's
+evolution creatures,<wait>
+use evolution creatures too!
+Buy Set 2 booster packs<wait>
+and add evolution creatures!
+Also, it's important to keep<wait>
+taking out the creatures
+they evolve from.<wait>
+Come back to the arena!
+#### 14290C:229 @142477 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Watch your shields
+against Set 3 decks!<wait>
+After Deep Green Magic Circle
+or Emeral,<wait>
+there's a good chance a Shield
+Trigger has been hidden!<wait>
+Early in a duel, it can help
+to break that card on purpose<wait>
+to stop a big comeback
+later on!<wait>
+Good luck!
+#### 14290C:230 @142525 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Set 4 has cards that are
+strong against certain civilizations!<wait>
+When there's a rival
+you just can't beat,<wait>
+put cards that are strong
+against their civilization in your deck!<wait>
+Aries and Genocide have
+high power. I recommend them!<wait>
+Come back to the arena!
+#### 14290C:231 @1425CD term=F8
+Too bad,
+<CMD 0A>.<wait>
+In Set 5, watch out for Speed
+Attackers and Triple Breakers!<wait>
+Let your guard down against either,
+and it's game over in an instant!<wait>
+Make good use of blockers and
+spells that destroy creatures!<wait>
+Good luck!
+#### 14290C:232 @14265A term=F8
+Too bad,
+<CMD 0A>.<wait>
+The Tap Trigger creatures
+in Set 6<wait>
+can use spell-like effects
+over and over,<wait>
+so used well, they give you
+a big advantage!<wait>
+But after using an ability
+the creature gets tapped,<wait>
+so be careful not to
+get attacked by your opponent.<wait>
+Good luck!
+#### 14290C:233 @142711 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Sometimes it's important
+to ditch your old deck<wait>
+and try out a
+completely different one!<wait>
+By touching cards
+you don't usually use,<wait>
+you might discover
+new strategies!<wait>
+Come back to the arena!
+#### 14290C:234 @142799 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Just try building
+all kinds of decks!<wait>
+A deck built to the extreme
+is hard to balance,<wait>
+but when it works,
+it's the most fun ever!<wait>
+Try out all sorts
+of decks!<wait>
+Good luck!
+#### 14290C:235 @142821 term=FC
+Sho
+#### 14290C:236 @142824 term=FC
+Hakuoh
+#### 14290C:237 @142829 term=FC
+Kokujo
+#### 14290C:238 @14282E term=FC
+Mimi
+#### 14290C:239 @142831 term=FC
+Gyujiro
+#### 14290C:240 @142838 term=FC
+Mikuni
+#### 14290C:241 @14283D term=FC
+Aizen
+#### 14290C:242 @142842 term=FC
+Jamira
+#### 14290C:243 @142849 term=FC
+Toru
+#### 14290C:244 @14284C term=FC
+Kabutomaru
+#### 14290C:245 @142853 term=FC
+Rekuta
+#### 14290C:246 @142858 term=FC
+Sayuki
+#### 14290C:247 @14285D term=FC
+Fuayu
+#### 14290C:248 @142864 term=FC
+P-chan
+#### 14290C:249 @142869 term=FC
+Ota Q
+#### 14290C:250 @14286F term=FC
+Root
+#### 14290C:251 @142873 term=F8
+Please enter your name.
+#### 14290C:252 @142885 term=FC
+Change your name?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:253 @1428AC term=FC
+Is this pack OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 14290C:254 @1428CE term=F8
+Won a free duel vs <CMD 0A>!
+Got 600 DP!
+#### 14290C:255 @1428EE term=F8
+You've already entered
+that password.

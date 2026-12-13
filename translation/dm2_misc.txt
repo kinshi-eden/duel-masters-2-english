@@ -1,0 +1,152 @@
+# Duel Masters 2: small new entries (names, rival lines, deck panels, kana-mode leftovers)
+# [1E][1F], ‾ and ゔ in the kana bank 12FCBC are civilization glyphs of an older font (blank in DM2's fonts):
+# [1E][1F] = Nature, ‾ = Fire, ゔ = Light (from the DM3 versions of the same deck lines).
+#### 127C5C:000
+Is <CMD 0A> OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 12FCBC:075
+Ukikii!
+See how strong my Nature deck is!
+#### 12FCBC:117
+Nature & Fire Super Rush deck
+Attack fast and hard!
+#### 12FCBC:121
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
+#### 12FCBC:208
+Ukikikii! See the power of Nature!
+#### 1339DC:087
+Mimi
+#### 1339DC:088
+Gyujiro
+#### 1339DC:089
+Mikuni
+#### 1339DC:091
+Root
+#### 14290C:074
+Ugh, that's frustrating.
+But next time, I won't lose!
+#### 14290C:077
+You got lucky.
+Next time, I'll show you hell.
+#### 14290C:090
+Heh heh. Only Lord Hakuoh
+can beat me.
+#### 14290C:143
+I've been waiting.
+Let's begin!
+#### 14290C:145
+I'm surprised.
+You've gotten really strong.
+#### 14290C:147
+That was a really good duel.
+Thank you!
+#### 14290C:148
+So you're next, huh?
+I'll drag you down! Deeper into hell!
+#### 14290C:149
+You're happy about that?
+What a simpleton.
+#### 14290C:150
+Tch!
+#### 14290C:151
+Hyahahahaha!
+Frustrated? Love that face!
+#### 14290C:200
+Ugh...
+#### 14290C:215
+Wha...!?
+I... I lost?
+#### 14290C:235
+Sho
+#### 14290C:236
+Hakuoh
+#### 14290C:237
+Kokujo
+#### 14290C:238
+Mimi
+#### 14290C:239
+Gyujiro
+#### 14290C:240
+Mikuni
+#### 14290C:241
+Aizen
+#### 14290C:242
+Jamira
+#### 14290C:243
+Toru
+#### 14290C:245
+Rekuta
+#### 14290C:246
+Sayuki
+#### 14290C:247
+Fuayu
+#### 14290C:249
+Ota Q
+#### 14290C:250
+Root
+#### 148B94:079
+Hey, <CMD 0A>.
+How's it going?<wait>
+I've got a deck
+I want to try out.<wait>
+Got a minute?
+{@}Sure!{@}I'm busy<CMD 17 03 02 0C 02>
+#### 148B94:127
+Me!
+#### 148B94:129
+Wh-
+#### 148B94:130
+Wh-
+#### 14F060:083
+Melon
+#### 14F060:212
+{^216}☹Jamira Death{K29D}
+Jamira's Set 6 deck.
+This time the target is your
+foe's mana! Boost your mana
+on turn 2 with Essence Elf
+or Faerie Life, then wreck
+the foe's mana zone from turn 3!
+#### 14F060:223
+{^216}☹Bug Bug Horde{K29D}
+Kabutomaru's Set 5 deck.
+Creatures beaten early return
+as mana with Enchanted Soil!
+Stars: Ambush Scorpion and
+Obsidian Scarab, back from mana
+when they're destroyed!
+#### 150338:098
+Set 6
+#### 14F060:186
+{^216}☹Tapper Storm{K29D}
+Hakuoh's Set 6 deck.
+Stop your foe's moves with
+blockers. In a standoff, tap
+enemy creatures one by one with
+Screaming Sunburst or Miele
+and take them out one at a time!
+#### 14F060:188
+{^216}☹Mono Black{K29D}
+Kokujo's Set 2 deck.
+A darkness classic! Cheap
+creatures that die quickly come
+back from the graveyard again
+and again with Amber Piercer's
+attack trigger ability!
+#### 14F060:226
+{^216}☹Reku Trico{K29D}
+Rekuta's Set 2 deck.
+Use light creatures that fetch
+spells from your deck or grave
+when summoned or attacking,
+and reuse the same spell!
+#### 148B94:050
+Hey, <CMD 0A>,
+hold it right there!<wait>
+I hear you've been winning the
+Arena and getting all cocky.<wait>
+The great Gyu will show you who's
+stronger, so sit yourself down!<wait>
+C'mon, hurry up and get ready!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>

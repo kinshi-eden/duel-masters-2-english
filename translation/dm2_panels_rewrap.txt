@@ -1,0 +1,133 @@
+# made by tools/rewrap_panels.py (deck panels rewrapped at 216 px with DM2's font widths); do not edit
+#### 14F060:170
+{^216}☹Flicker{K29D}
+A fire and water control deck
+built from Set 1 cards! It's packed
+with creatures whose abilities work
+when summoned. Once you get used
+to it, add Saucer-Head Shark and
+Spiral Gate and try out some
+combos!
+#### 14F060:176
+{^216}☹Beat Sinker{K29D}
+Sho's Set 2 deck.
+A fire and nature super-offense
+evolution creature deck. Usually
+you can summon an evolution
+creature and attack by turn 3. If
+your foe summons big blockers,
+Rothus is your only hope. Pick
+your moment to summon it!
+#### 14F060:179
+{^216}☹Nitro{K29D}
+Sho's Set 5 deck.
+Speed attackers added to an
+evolution deck for more speed!
+Strike the instant your foe slips
+and slam in Twin-Cannon
+Skyterror!
+#### 14F060:189
+{^216}☹Dark Cycle{K29D}
+Kokujo's Set 3 deck.
+These weak creatures end up in
+the graveyard fast, but Jack
+Viper's ability brings them back
+again and again! Whatever it takes,
+protect your key card, Jack Viper!
+#### 14F060:197
+{^216}☹Lovely Soul{K29D}
+Mimi's Set 6 deck.
+It's loaded with Crystal Jouster,
+the Double Breaker that comes
+back again and again! Aqua Surfer,
+a Shield Trigger creature, buys
+you a precious turn!
+#### 14F060:203
+{^216}☹Lightning Flash{K29D}
+Mikuni's Set 5 deck.
+Speed attackers added in Set 5
+strike when your foe's guard is
+down! Against light and water
+blockers, Storm Javelin Wyvern
+works great!
+#### 14F060:205
+{^216}☹Surling Hug{K29D}
+Aizen's Set 5 deck.
+A light deck, but super offensive!
+It has few blockers. Tap your foe's
+creatures with Screaming
+Sunburst and attack all at once!
+Get rid of pesky creatures with
+fire spells!
+#### 14F060:206
+{^216}☹Heat Up{K29D}
+Aizen's Set 6 deck.
+Another aggressive light deck. Its
+main creatures are the Initiates,
+powered up in Set 6! Tap your
+foe's creatures with Miele or
+Craze Valkyrie and attack!
+#### 14F060:217
+{^216}☹Hand Hoser{K29D}
+Toru's Set 5 deck.
+A deck of draw, bounce, and making
+your foe discard! Keep bouncing
+your foe's creatures, then make
+them discard it all at once with
+Lost Soul!
+#### 14F060:221
+{^216}☹Bug Bug Minion{K29D}
+Kabutomaru's Set 3 deck.
+Set 3's theme is single-color
+decks! In this pure nature deck,
+Dash-Horn is always a
+7000-power Double Breaker!
+#### 14F060:228
+{^216}☹Shield Keeper{K29D}
+Rekuta's Set 4 deck.
+Your own shields come first! Fight
+while planting Shield Triggers.
+Plant all your Shield Trigger
+creatures in your shields if you
+can, and let your foe summon them!
+#### 14F060:237
+{^216}☹Eclipse{K29D}
+Aizen's Highlander deck.
+A mostly darkness Highlander
+deck. Every card is a single copy,
+so Crystal Memory is very
+powerful. You can always put the
+best card into your hand!
+#### 14F060:240
+{^216}☹Mark Out{K29D}
+Aizen's Full Common deck.
+A pure darkness Full Common
+deck. Shadow Moon was actually a
+common card all along! Power up
+your creatures and crush your foe
+all at once!
+#### 14F060:248
+{^216}☹Reef Blaster{K29D}
+A Set 4 deck.
+The classic fire/water speed
+deck. Line up small creatures, then
+discard the hand you grew with
+Astral Reef for Mega Detonator!
+#### 14F060:250
+{^216}☹Library Out{K29D}
+A Set 6 deck.
+Keep destroying enemy creatures
+and win when your foe's deck runs
+out! There are only 2 copies of the
+key card, Hell Slash, so if one
+goes to mana early on, use Mana
+Nexus to put it in your shields.
+#### 14F060:252
+{^216}☹Trickster{K29D}
+A Set 6 deck.
+A water and darkness trick deck.
+Grow your own hand with Astral
+Reef while making your foe discard
+with Ghost Touch! Once your
+foe's hand is empty, Horrid Worm
+and Spiral Gate make a combo!

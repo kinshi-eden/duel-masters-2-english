@@ -1,0 +1,512 @@
+#### 1376BC:000 @136D84 term=FC
+
+#### 1376BC:001 @136D85 term=FC
+Hanusa
+#### 1376BC:002 @136D8A term=FC
+Urth
+#### 1376BC:003 @136D8E term=FC
+Gran Gure
+#### 1376BC:004 @136D98 term=FC
+Rayla
+#### 1376BC:005 @136D9D term=FC
+Szubs Kin
+#### 1376BC:006 @136DA7 term=FC
+Lah
+#### 1376BC:007 @136DAA term=FC
+Dia Nork
+#### 1376BC:008 @136DB3 term=FC
+Chilias
+#### 1376BC:009 @136DB8 term=FC
+Holy Awe
+#### 1376BC:010 @136DC3 term=FC
+Laser Wing
+#### 1376BC:011 @136DCF term=FC
+Toel
+#### 1376BC:012 @136DD3 term=FC
+Lok
+#### 1376BC:013 @136DD7 term=FC
+Frei
+#### 1376BC:014 @136DDB term=FC
+Ruby Grass
+#### 1376BC:015 @136DE5 term=FC
+Iocant
+#### 1376BC:016 @136DEA term=FC
+Moonlight Flash
+#### 1376BC:017 @136DF2 term=FC
+Senatine J. Tree
+#### 1376BC:018 @136DFD term=FC
+Iere
+#### 1376BC:019 @136E01 term=FC
+Miele
+#### 1376BC:020 @136E05 term=FC
+Emerald Grass
+#### 1376BC:021 @136E11 term=FC
+Reusol
+#### 1376BC:022 @136E17 term=FC
+La Ura Giga
+#### 1376BC:023 @136E1F term=FC
+Sonic Wing
+#### 1376BC:024 @136E2A term=FC
+Solar Ray
+#### 1376BC:025 @136E32 term=FC
+Aqua Sniper
+#### 1376BC:026 @136E3D term=FC
+King Depthcon
+#### 1376BC:027 @136E47 term=FC
+King Ripped-Hide
+#### 1376BC:028 @136E54 term=FC
+Seamine
+#### 1376BC:029 @136E5A term=FC
+Aqua Knight
+#### 1376BC:030 @136E62 term=FC
+Saucer-H. Shark
+#### 1376BC:031 @136E6D term=FC
+Tropico
+#### 1376BC:032 @136E73 term=FC
+Unicorn Fish
+#### 1376BC:033 @136E7E term=FC
+Teleportation
+#### 1376BC:034 @136E89 term=FC
+Crystal Memory
+#### 1376BC:035 @136E94 term=FC
+Illusionary Merfolk
+#### 1376BC:036 @136EA1 term=FC
+Revolver Fish
+#### 1376BC:037 @136EAE term=FC
+Faerie Child
+#### 1376BC:038 @136EBA term=FC
+Aqua Soldier
+#### 1376BC:039 @136EC5 term=FC
+King Coral
+#### 1376BC:040 @136ED0 term=FC
+Cyber Brain
+#### 1376BC:041 @136EDC term=FC
+Phantom Fish
+#### 1376BC:042 @136EE7 term=FC
+Aqua Hulcus
+#### 1376BC:043 @136EF0 term=FC
+Candy Drop
+#### 1376BC:044 @136EFE term=FC
+Hunter Fish
+#### 1376BC:045 @136F09 term=FC
+Aqua Vehicle
+#### 1376BC:046 @136F13 term=FC
+Aqua Guard
+#### 1376BC:047 @136F1C term=FC
+Virtual Tripwire
+#### 1376BC:048 @136F28 term=FC
+Spiral Gate
+#### 1376BC:049 @136F34 term=FC
+Deathliger
+#### 1376BC:050 @136F3C term=FC
+Zagaan
+#### 1376BC:051 @136F42 term=FC
+Vampire Silphy
+#### 1376BC:052 @136F47 term=FC
+Gigargon
+#### 1376BC:053 @136F4E term=FC
+Night Master
+#### 1376BC:054 @136F57 term=FC
+Gigaberos
+#### 1376BC:055 @136F5E term=FC
+Gigagiele
+#### 1376BC:056 @136F65 term=FC
+Dark Clown
+#### 1376BC:057 @136F6F term=FC
+Terror Pit
+#### 1376BC:058 @136F7A term=FC
+Creeping Plague
+#### 1376BC:059 @136F86 term=FC
+Swamp Worm
+#### 1376BC:060 @136F8F term=FC
+Masked Horror
+#### 1376BC:061 @136F99 term=FC
+Dark Raven
+#### 1376BC:062 @136FA4 term=FC
+Bone Spider
+#### 1376BC:063 @136FB1 term=FC
+Stinger Worm
+#### 1376BC:064 @136FBB term=FC
+Dark Reversal
+#### 1376BC:065 @136FC6 term=FC
+Skeleton Soldier
+#### 1376BC:066 @136FD2 term=FC
+Bone Assassin
+#### 1376BC:067 @136FDC term=FC
+Bloody Squito
+#### 1376BC:068 @136FEA term=FC
+Bone Ghoul
+#### 1376BC:069 @136FF4 term=FC
+Braineater
+#### 1376BC:070 @136FFF term=FC
+Black Feather
+#### 1376BC:071 @13700B term=FC
+Death Smoke
+#### 1376BC:072 @137014 term=FC
+Ghost Touch
+#### 1376BC:073 @13701E term=FC
+Scarlet Skyterror
+#### 1376BC:074 @137027 term=FC
+Astrocomet Drgn
+#### 1376BC:075 @137032 term=FC
+Gatling Skyterror
+#### 1376BC:076 @13703B term=FC
+Bolshack Dragon
+#### 1376BC:077 @137049 term=FC
+Ucarn
+#### 1376BC:078 @13704F term=FC
+Draglide
+#### 1376BC:079 @137059 term=FC
+Gigio
+#### 1376BC:080 @137060 term=FC
+Rothus
+#### 1376BC:081 @137069 term=FC
+Magma Gazer
+#### 1376BC:082 @137075 term=FC
+Chaos Strike
+#### 1376BC:083 @13707F term=FC
+Stonesaur
+#### 1376BC:084 @137089 term=FC
+Meteosaur
+#### 1376BC:085 @137092 term=FC
+Urherion
+#### 1376BC:086 @137099 term=FC
+Volcanodon
+#### 1376BC:087 @1370A2 term=FC
+Onslaught. Triceps
+#### 1376BC:088 @1370A8 term=FC
+Tornado Flame
+#### 1376BC:089 @1370B4 term=FC
+Burning Hellion
+#### 1376BC:090 @1370BF term=FC
+Horvath
+#### 1376BC:091 @1370C5 term=FC
+Vorg
+#### 1376BC:092 @1370CB term=FC
+Zyler
+#### 1376BC:093 @1370D0 term=FC
+Picora
+#### 1376BC:094 @1370D5 term=FC
+Braid Claw
+#### 1376BC:095 @1370E0 term=FC
+Crimson Hammer
+#### 1376BC:096 @1370EC term=FC
+Burning Power
+#### 1376BC:097 @1370F9 term=FC
+Great-Horn
+#### 1376BC:098 @137103 term=FC
+Deathblade Beetle
+#### 1376BC:099 @137112 term=FC
+Tower Shell
+#### 1376BC:100 @13711A term=FC
+Thorny Mandra
+#### 1376BC:101 @137125 term=FC
+Storm Shell
+#### 1376BC:102 @13712E term=FC
+Tri-horn Shepherd
+#### 1376BC:103 @137136 term=FC
+Red-Eye Scorpion
+#### 1376BC:104 @13713F term=FC
+Longhorn
+#### 1376BC:105 @137148 term=FC
+Natural Snare
+#### 1376BC:106 @137154 term=FC
+Aura Blast
+#### 1376BC:107 @13715F term=FC
+Poisonous Dahlia
+#### 1376BC:108 @137168 term=FC
+Forest Hornet
+#### 1376BC:109 @137173 term=FC
+Coiling Vines
+#### 1376BC:110 @13717B term=FC
+Dome Shell
+#### 1376BC:111 @137184 term=FC
+Poison. Mushroom
+#### 1376BC:112 @13718E term=FC
+Pangaea's Song
+#### 1376BC:113 @137199 term=FC
+Fear Fang
+#### 1376BC:114 @1371A5 term=FC
+Golden W. Striker
+#### 1376BC:115 @1371B3 term=FC
+Mighty Shouter
+#### 1376BC:116 @1371BE term=FC
+Bronze-Arm Tribe
+#### 1376BC:117 @1371C9 term=FC
+Steel Smasher
+#### 1376BC:118 @1371D3 term=FC
+Burning Mane
+#### 1376BC:119 @1371DF term=FC
+Ultimate Force
+#### 1376BC:120 @1371E9 term=FC
+Dimension Gate
+#### 1376BC:121 @1371F7 term=FC
+Ladia Bale
+#### 1376BC:122 @137202 term=FC
+Ethel
+#### 1376BC:123 @137207 term=FC
+Phal Eega
+#### 1376BC:124 @13720F term=FC
+Laguna
+#### 1376BC:125 @137214 term=FC
+Spiral Grass
+#### 1376BC:126 @137220 term=FC
+Larba Geer
+#### 1376BC:127 @137228 term=FC
+Wyn
+#### 1376BC:128 @13722C term=FC
+Diamond Cutter
+#### 1376BC:129 @137239 term=FC
+Magris
+#### 1376BC:130 @13723F term=FC
+Fonch
+#### 1376BC:131 @137244 term=FC
+Reso Pacos
+#### 1376BC:132 @13724D term=FC
+Logic Cube
+#### 1376BC:133 @137259 term=FC
+Crystal Paladin
+#### 1376BC:134 @137266 term=FC
+Plasma Chaser
+#### 1376BC:135 @137273 term=FC
+King Nautilus
+#### 1376BC:136 @13727E term=FC
+Aqua Bouncer
+#### 1376BC:137 @137289 term=FC
+Walter
+#### 1376BC:138 @13728E term=FC
+Crystal Lancer
+#### 1376BC:139 @137299 term=FC
+Stained Glass
+#### 1376BC:140 @1372A3 term=FC
+Deep Operation
+#### 1376BC:141 @1372AE term=FC
+Corile
+#### 1376BC:142 @1372B4 term=FC
+Scissor Eye
+#### 1376BC:143 @1372BC term=FC
+Aqua Shooter
+#### 1376BC:144 @1372C6 term=FC
+Recon Operation
+#### 1376BC:145 @1372D0 term=FC
+Ultracide Worm
+#### 1376BC:146 @1372DD term=FC
+Maginn
+#### 1376BC:147 @1372E1 term=FC
+Dark Fiend
+#### 1376BC:148 @1372EC term=FC
+Poison Worm
+#### 1376BC:149 @1372F7 term=FC
+Amber Piercer
+#### 1376BC:150 @137302 term=FC
+Chaos Worm
+#### 1376BC:151 @13730A term=FC
+Gray Balloon
+#### 1376BC:152 @137315 term=FC
+Lost Soul
+#### 1376BC:153 @13731D term=FC
+Gigastand
+#### 1376BC:154 @137325 term=FC
+Horrid Worm
+#### 1376BC:155 @13732E term=FC
+Marrow Ooze
+#### 1376BC:156 @137338 term=FC
+Critical Blade
+#### 1376BC:157 @137345 term=FC
+Valdios
+#### 1376BC:158 @13734F term=FC
+Bolzard Dragon
+#### 1376BC:159 @13735F term=FC
+Metalwing Skyt.
+#### 1376BC:160 @13736A term=FC
+Bombersaur
+#### 1376BC:161 @137374 term=FC
+Dogarn
+#### 1376BC:162 @13737A term=FC
+Balbaro
+#### 1376BC:163 @137383 term=FC
+Curatops
+#### 1376BC:164 @13738B term=FC
+Burst Shot
+#### 1376BC:165 @137396 term=FC
+Galsaur
+#### 1376BC:166 @13739E term=FC
+Gett
+#### 1376BC:167 @1373A3 term=FC
+Kipo
+#### 1376BC:168 @1373A9 term=FC
+Rumble Gate
+#### 1376BC:169 @1373B3 term=FC
+Dual Fang
+#### 1376BC:170 @1373BF term=FC
+Xeno Mantis
+#### 1376BC:171 @1373C9 term=FC
+Fortress Shell
+#### 1376BC:172 @1373D4 term=FC
+Rumbling Terahorn
+#### 1376BC:173 @1373DB term=FC
+Elf-X
+#### 1376BC:174 @1373E5 term=FC
+Barkwhip
+#### 1376BC:175 @1373F0 term=FC
+Silver Fist
+#### 1376BC:176 @1373FB term=FC
+Mana Crisis
+#### 1376BC:177 @137404 term=FC
+Tornado Horn
+#### 1376BC:178 @13740F term=FC
+Silver Axe
+#### 1376BC:179 @13741A term=FC
+Essence Elf
+#### 1376BC:180 @137424 term=FC
+Rainbow Stone
+#### 1376BC:181 @137430 term=FC
+Miar
+#### 1376BC:182 @137434 term=FC
+Sieg Balicula
+#### 1376BC:183 @137441 term=FC
+Raza Vega
+#### 1376BC:184 @13744A term=FC
+Alek
+#### 1376BC:185 @13744F term=FC
+Logic Sphere
+#### 1376BC:186 @13745C term=FC
+Ra Vu
+#### 1376BC:187 @137463 term=FC
+Sparkle Flower
+#### 1376BC:188 @13746F term=FC
+Boomerang Comet
+#### 1376BC:189 @13747A term=FC
+Aless
+#### 1376BC:190 @13747E term=FC
+Ur Pale
+#### 1376BC:191 @137485 term=FC
+Lena
+#### 1376BC:192 @137489 term=FC
+Sundrop Armor
+#### 1376BC:193 @137492 term=FC
+Chaos Fish
+#### 1376BC:194 @13749C term=FC
+Legendary Bynor
+#### 1376BC:195 @1374A4 term=FC
+Aqua Deformer
+#### 1376BC:196 @1374B0 term=FC
+King Neptas
+#### 1376BC:197 @1374BB term=FC
+Streaming Shaper
+#### 1376BC:198 @1374C4 term=FC
+King Ponitas
+#### 1376BC:199 @1374D0 term=FC
+Stinger Ball
+#### 1376BC:200 @1374DC term=FC
+Flood Valve
+#### 1376BC:201 @1374E8 term=FC
+Shtra
+#### 1376BC:202 @1374ED term=FC
+Angler Cluster
+#### 1376BC:203 @1374F9 term=FC
+Emeral
+#### 1376BC:204 @1374FE term=FC
+Liquid Scope
+#### 1376BC:205 @13750A term=FC
+Giriel
+#### 1376BC:206 @13750F term=FC
+Jack Viper
+#### 1376BC:207 @13751B term=FC
+Gamil
+#### 1376BC:208 @13751F term=FC
+Scratchclaw
+#### 1376BC:209 @137525 term=FC
+Ghastly Drain
+#### 1376BC:210 @137531 term=FC
+Hang Worm
+#### 1376BC:211 @137539 term=FC
+Baraga
+#### 1376BC:212 @13753E term=FC
+Eldritch Poison
+#### 1376BC:213 @137545 term=FC
+Mudman
+#### 1376BC:214 @13754B term=FC
+Belbetphlo
+#### 1376BC:215 @137556 term=FC
+Bone Piercer
+#### 1376BC:216 @137561 term=FC
+Snake Attack
+#### 1376BC:217 @13756A term=FC
+Garkago Dragon
+#### 1376BC:218 @137578 term=FC
+Jabaha
+#### 1376BC:219 @13757F term=FC
+Boltail Dragon
+#### 1376BC:220 @13758D term=FC
+Flametropus
+#### 1376BC:221 @137596 term=FC
+Blaze Cannon
+#### 1376BC:222 @1375A2 term=FC
+Muramasa
+#### 1376BC:223 @1375A7 term=FC
+Quelos
+#### 1376BC:224 @1375AC term=FC
+Searing Wave
+#### 1376BC:225 @1375B3 term=FC
+Joe
+#### 1376BC:226 @1375B8 term=FC
+Baby Zoppe
+#### 1376BC:227 @1375C2 term=FC
+Bullraizer
+#### 1376BC:228 @1375CB term=FC
+Volcanic Arrows
+#### 1376BC:229 @1375D7 term=FC
+Earthstomp Giant
+#### 1376BC:230 @1375DF term=FC
+Gigamantis
+#### 1376BC:231 @1375E7 term=FC
+Dawn Giant
+#### 1376BC:232 @1375EE term=FC
+Psyshroom
+#### 1376BC:233 @1375F9 term=FC
+Aurora of Reversal
+#### 1376BC:234 @137604 term=FC
+Pomegranate
+#### 1376BC:235 @13760B term=FC
+Pouch Shell
+#### 1376BC:236 @137614 term=FC
+Mana Nexus
+#### 1376BC:237 @13761E term=FC
+Dash-Horn
+#### 1376BC:238 @137628 term=FC
+Sword Butterfly
+#### 1376BC:239 @137634 term=FC
+Sniper Mosquito
+#### 1376BC:240 @137640 term=FC
+Roar of the Earth
+#### 1376BC:241 @137649 term=FC
+Rimuel
+#### 1376BC:242 @13764E term=FC
+Alcadeias
+#### 1376BC:243 @137657 term=FC
+Aeris
+#### 1376BC:244 @13765C term=FC
+Ouks
+#### 1376BC:245 @137661 term=FC
+Full Defensor
+#### 1376BC:246 @13766D term=FC
+Re Bil
+#### 1376BC:247 @137674 term=FC
+Fu Reil
+#### 1376BC:248 @13767A term=FC
+Milieus
+#### 1376BC:249 @13767F term=FC
+Mist Rias
+#### 1376BC:250 @137687 term=FC
+Scream. Sunburst
+#### 1376BC:251 @137693 term=FC
+Amber Grass
+#### 1376BC:252 @13769E term=FC
+Kolon
+#### 1376BC:253 @1376A2 term=FC
+Gulan Rias
+#### 1376BC:254 @1376AB term=FC
+Sarius
+#### 1376BC:255 @1376B0 term=FC
+Whisking Whirlwind

@@ -1,0 +1,21 @@
+# game data: never commit ROMs, saves or savestates
+*.gba
+*.sav
+*.ss[0-9]
+*.ss
+*.svs
+script_jp/
+
+# build output and local tools
+build/
+tools/armips/armips.exe
+emu/
+analysis/*
+!analysis/strigger/
+analysis/strigger/*
+!analysis/strigger/strigger_en.png
+__pycache__/
+*.pyc
+
+# working notes (kept locally)
+NOTES.md

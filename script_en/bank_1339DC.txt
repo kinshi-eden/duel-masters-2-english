@@ -1,0 +1,659 @@
+#### 1339DC:000 @1325A4 term=FC
+Please connect a GBA link cable.
+Press B to cancel.
+#### 1339DC:001 @1325CD term=FC
+Please connect a GBA link cable.
+B: Cancel   A: Start link
+#### 1339DC:002 @132606 term=FF
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 1339DC:003 @132621 term=FC
+Link error.
+Turn the power off and on again.
+#### 1339DC:004 @13263C term=FC
+You won't give anything. OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1339DC:005 @132661 term=F8
+DMP 10000!!
+For debugging
+#### 1339DC:006 @132676 term=F8
+All recipes unlocked!
+For debugging
+#### 1339DC:007 @13268D term=FC
+<CMD 0A>
+#### 1339DC:008 @13268D term=FC
+<CMD 0A>
+#### 1339DC:009 @13268D term=FC
+<CMD 0A>
+#### 1339DC:010 @13268D term=FC
+<CMD 0A>
+#### 1339DC:011 @13268D term=FC
+<CMD 0A>
+#### 1339DC:012 @13268D term=FC
+<CMD 0A>
+#### 1339DC:013 @13268D term=FC
+<CMD 0A>
+#### 1339DC:014 @132690 term=FC
+<CMD 0B>
+#### 1339DC:015 @132693 term=FC
+Light & Water Super Defense deck
+Control the board, then grind!
+#### 1339DC:016 @1326BB term=FC
+Water & Darkness Villain deck
+Never let 'em have their way!
+#### 1339DC:017 @1326E2 term=FC
+Darkness & Fire Wrecker deck
+Wipe out every enemy creature!
+#### 1339DC:018 @132709 term=FC
+Fire & Nature Super Rush deck
+Attack fast and hard!
+#### 1339DC:019 @132730 term=FC
+Nature & Light Big Guys deck
+Finish 'em with one big blast!
+#### 1339DC:020 @132756 term=FC
+Want to duel?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1339DC:021 @132770 term=FC
+Back to the main menu.
+#### 1339DC:022 @13277E term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1339DC:023 @13279A term=FC
+The place to buy packs!
+You can also pick opponents to duel.
+#### 1339DC:024 @1327BF term=FC
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 1339DC:025 @1327E8 term=FC
+Duel the Temple members
+under 3 special rules!
+#### 1339DC:026 @132808 term=FC
+Link battles, link trades
+and option settings.
+#### 1339DC:027 @13282D term=FC
+Build new decks
+or tune your decks.
+#### 1339DC:028 @132850 term=FC
+See information on
+all kinds of decks.
+#### 1339DC:029 @13286E term=FC
+<CMD 0A>'s
+battle record so far!
+#### 1339DC:030 @132883 term=FC
+Overwrite your save
+with the current data.
+#### 1339DC:031 @13289C term=FC
+Battle Arena now open!
+Enter for 300 DP!
+#### 1339DC:032 @1328BE term=FC
+Welcome! Booster pack
+Set 1 just came in!
+#### 1339DC:033 @1328E2 term=FC
+Pick any opponent you like
+and duel as often as you want.
+#### 1339DC:034 @132900 term=FC
+Use a link cable
+to duel with friends!
+#### 1339DC:035 @132921 term=FC
+Use a link cable
+to trade cards!
+#### 1339DC:036 @132944 term=FC
+Change options or check
+how to play.
+#### 1339DC:037 @132964 term=FC
+Enter passwords
+to get secret cards!
+#### 1339DC:038 @132985 term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 1339DC:039 @1329AB term=FC
+Read deck-building hints
+and keyword explanations.
+#### 1339DC:040 @1329CC term=FC
+Choose the controls
+used during duels.
+#### 1339DC:041 @1329EA term=FC
+Change the player's
+name.
+#### 1339DC:042 @132A00 term=FC
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 1339DC:043 @132A28 term=FC
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 1339DC:044 @132A4D term=FC
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 1339DC:045 @132A76 term=FC
+About this Duel Temple.
+#### 1339DC:046 @132A8B term=FC
+Copy a deck.
+Choose an empty deck case.
+#### 1339DC:047 @132AAB term=FC
+Copy the deck here?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1339DC:048 @132ACF term=FC
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Start!
+#### 1339DC:049 @132AEA term=FC
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Won!
+#### 1339DC:050 @132B05 term=FC
+Temple <CMD 0A> Battle
+Defeated in round <CMD 0B>!
+#### 1339DC:051 @132B22 term=FC
+Temple <CMD 0A> Battle
+Won all 3 duels!
+#### 1339DC:052 @132B3F term=FC
+Hmm, beating the Temple members...
+You're quite something, it seems.
+#### 1339DC:053 @132B66 term=FC
+As a reward, I'll give you this.
+Choose any pack you like.
+#### 1339DC:054 @132B8D term=FC
+New duelist: <CMD 0A>!
+Now available in free duels!
+#### 1339DC:055 @132BB7 term=FC
+Data saved.
+#### 1339DC:056 @132BC2 term=FC
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1339DC:057 @132C93 term=FC
+Arena Round <CMD 0A>
+VS <CMD 0B> - Start!
+#### 1339DC:058 @132CB4 term=FC
+Knocked out in round <CMD 0A>!
+#### 1339DC:059 @132CC7 term=FC
+<CMD 0A> got <CMD 0B> DP
+in prize money!
+#### 1339DC:060 @132CE7 term=FC
+You won all 7 arena rounds!
+<CMD 0A> is the champion!
+#### 1339DC:061 @132D0E term=FC
+Taking on the arena?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1339DC:062 @132D34 term=F8
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 1339DC:063 @132D58 term=FC
+Save your current data?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1339DC:064 @132D7F term=F8
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1339DC:065 @132E22 term=FC
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 1339DC:066 @132E3C term=FC
+Arena Final
+VS <CMD 0A> - Start!
+#### 1339DC:067 @132E56 term=F8
+That password is wrong.
+#### 1339DC:068 @132E6B term=FC
+<CMD 0A>
+got <CMD 0B>!
+#### 1339DC:069 @132E7A term=F8
+Welcome to Duel Masters!
+I'm Sho, the Duel Shaker!<wait>
+Now I'll explain how the game
+goes, so listen up!
+#### 1339DC:070 @132ECA term=F8
+First, at the very top is your house.
+There you can tune your decks<wait>
+and check your record.
+You save your data there, too.
+#### 1339DC:071 @132F15 term=FC
+When you want to duel,
+head to the shop or the arena.
+#### 1339DC:072 @132F3D term=F8
+The shop has free duels:
+1-point matches vs anyone you like.
+#### 1339DC:073 @132F6B term=F8
+The arena has 2-point matches:
+a 6-round knockout tournament!
+#### 1339DC:074 @132F98 term=F8
+Win free duels or arena duels
+and you get DP!<wait>
+Save up DP and the card shop
+will trade it for booster packs!<wait>
+Tune up your deck and
+go for the arena title!
+#### 1339DC:075 @133007 term=F8
+Link play and option settings
+are at the DM Center.
+#### 1339DC:076 @13302B term=F8
+So, that's about it.
+Got all that?<wait>
+First, let's head
+to the card shop!
+#### 1339DC:077 @133063 term=F8
+Welcome!
+Oh, a new face!<wait>
+Is this your first time
+playing Duel Masters?<wait>
+Alright, first I'll teach you
+the rules of Duel Masters!<wait>
+If you don't want to hear it,
+press START to skip.
+#### 1339DC:078 @1330ED term=F8
+Got it? If you want to see
+the rules again,<wait>
+you can review them in
+the DM Center options.<wait>
+To celebrate you starting
+Duel Masters, take this!<wait>
+Pick 1 of these 5 decks.
+#### 1339DC:079 @13316A term=F8
+Just this once, as a special treat,
+I'll throw this in too!
+#### 1339DC:080 @13318E term=F8
+<CMD 0A> got lots
+more cards!<wait>
+Check your decks and cards
+at your house.<wait>
+When you want more cards,
+I'll trade you packs for DP.<wait>
+Well then, go for the arena title.
+Good luck!
+#### 1339DC:081 @133210 term=F8
+Whoa, before you take on
+the arena,<wait>
+you'd better get used to dueling
+in free duels first.
+#### 1339DC:082 @133246 term=F8
+New duelist: Sayuki!
+Now available in free duels!
+#### 1339DC:083 @13326A term=F8
+New duelist: Teacher!
+Now available in free duels!
+#### 1339DC:084 @13328E term=F8
+New duelist: Gedo!
+Now available in free duels!
+#### 1339DC:085 @1332B3 term=FC
+A Button: Confirm
+B Button: Back
+#### 1339DC:086 @1332D7 term=FC
+Save failed.
+#### 1339DC:087 @1332E7 term=F8
+Mimi
+#### 1339DC:088 @1332EA term=F8
+Gyujiro
+#### 1339DC:089 @1332F1 term=F8
+Mikuni
+#### 1339DC:090 @1332F6 term=F8
+Aizen
+#### 1339DC:091 @1332FB term=F8
+Root
+#### 1339DC:092 @1332FF term=F8
+Fuayu
+#### 1339DC:093 @133304 term=FC
+Waiting for the other player...
+#### 1339DC:094 @13330F term=FC
+Cancel the trade and go back?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1339DC:095 @133336 term=FC
+Looks like you're short on DP.
+Win duels to earn DP!
+#### 1339DC:096 @133358 term=F8
+Cancelled.
+Going back somewhere.
+#### 1339DC:097 @13336D term=F8
+The trade was cancelled.
+Please press the A Button.
+#### 1339DC:098 @13338E term=F8
+No trade was made!
+#### 1339DC:099 @13339C term=F8
+Trade complete!
+#### 1339DC:100 @1333A8 term=F8
+Trade complete!<wait>
+<CMD 0A>
+got Deck Recipe 99!
+#### 1339DC:101 @1333D7 term=F8
+Some decks can't be used anymore
+because cards were removed.<wait>
+Please check the decks
+that can't be used.
+#### 1339DC:102 @13340F term=FC
+Done checking decks?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1339DC:103 @133434 term=F8
+Got every card!
+For debugging
+#### 1339DC:104 @13344D term=F8
+All characters unlocked!
+For debugging
+#### 1339DC:105 @133463 term=F8
+Enter after winning 6 titles.
+For debugging
+#### 1339DC:106 @133480 term=F8
+<CMD 0A>
+got 5000 DP!!
+#### 1339DC:107 @133495 term=F8
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1339DC:108 @1334D8 term=F8
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1339DC:109 @133519 term=F8
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!
+#### 1339DC:110 @13353F term=F8
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!
+#### 1339DC:111 @133563 term=FC
+Duel the same opponent again?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1339DC:112 @13358F term=FC
+Angel Command
+#### 1339DC:113 @13359C term=FC
+Starlight Tree
+#### 1339DC:114 @1335A7 term=FC
+Initiate
+#### 1339DC:115 @1335AE term=FC
+Berserker
+#### 1339DC:116 @1335B6 term=FC
+Guardian
+#### 1339DC:117 @1335BE term=FC
+Light Bringer
+#### 1339DC:118 @1335C8 term=FC
+Mecha Thunder
+#### 1339DC:119 @1335D0 term=FC
+Leviathan
+#### 1339DC:120 @1335D9 term=FC
+Cyber Virus
+#### 1339DC:121 @1335E4 term=FC
+Liquid People
+#### 1339DC:122 @1335F1 term=FC
+Gel Fish
+#### 1339DC:123 @1335FB term=FC
+Fish
+#### 1339DC:124 @133601 term=FC
+Cyber Lord
+#### 1339DC:125 @13360B term=FC
+Cyber Cluster
+#### 1339DC:126 @133617 term=FC
+Demon Command
+#### 1339DC:127 @133623 term=FC
+Living Dead
+#### 1339DC:128 @133630 term=FC
+Ghost
+#### 1339DC:129 @133636 term=FC
+Parasite Worm
+#### 1339DC:130 @133640 term=FC
+Dark Lord
+#### 1339DC:131 @133649 term=FC
+Chimera
+#### 1339DC:132 @13364E term=FC
+Brain Jacker
+#### 1339DC:133 @13365A term=FC
+Hedrian
+#### 1339DC:134 @133661 term=FC
+Armored Dragon
+#### 1339DC:135 @13366F term=FC
+Armored Wyvern
+#### 1339DC:136 @13367D term=FC
+Dragonoid
+#### 1339DC:137 @133687 term=FC
+Human
+#### 1339DC:138 @133690 term=FC
+Armorloid
+#### 1339DC:139 @133698 term=FC
+Rock Beast
+#### 1339DC:140 @1336A2 term=FC
+Machine Eater
+#### 1339DC:141 @1336AB term=FC
+Fire Bird
+#### 1339DC:142 @1336B7 term=FC
+Horned Beast
+#### 1339DC:143 @1336C1 term=FC
+Giant Insect
+#### 1339DC:144 @1336CF term=FC
+Beast Folk
+#### 1339DC:145 @1336D9 term=FC
+Colony Beetle
+#### 1339DC:146 @1336E4 term=FC
+Balloon Mushroom
+#### 1339DC:147 @1336F2 term=FC
+Tree Folk
+#### 1339DC:148 @1336FA term=FC
+Giant
+#### 1339DC:149 @133702 term=FC
+Rainbow Phantom
+#### 1339DC:150 @13370F term=FC
+Gladiator
+#### 1339DC:151 @13371A term=FC
+Sea Hacker
+#### 1339DC:152 @133722 term=FC
+Earth Eater
+#### 1339DC:153 @13372A term=FC
+Devil Mask
+#### 1339DC:154 @133733 term=FC
+Death Puppet
+#### 1339DC:155 @13373D term=FC
+Dune Gecko
+#### 1339DC:156 @133748 term=FC
+Xenoparts
+#### 1339DC:157 @133750 term=FC
+Mystery Totem
+#### 1339DC:158 @13375B term=FC
+Snow Faerie
+#### 1339DC:159 @133764 term=FC
+Survivor
+#### 1339DC:160 @13376C term=FC
+Take this!
+#### 1339DC:161 @133773 term=FC
+Now, to finish it!
+#### 1339DC:162 @13377C term=FC
+This is my love!
+#### 1339DC:163 @133788 term=FC
+Too late to say sorry now!
+#### 1339DC:164 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:165 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:166 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:167 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:168 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:169 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:170 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:171 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:172 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:173 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:174 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:175 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:176 @133799 term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1339DC:177 @1337B3 term=F8
+<CMD 0A>
+got Set 2 cards!!
+#### 1339DC:178 @1337CD term=F8
+<CMD 0A>
+got Set 3 cards!!
+#### 1339DC:179 @1337E7 term=F8
+<CMD 0A>
+got Set 4 cards!!
+#### 1339DC:180 @133801 term=F8
+<CMD 0A>
+got Set 5 cards!!
+#### 1339DC:181 @13381B term=F8
+<CMD 0A>
+got Set 6 cards!!
+#### 1339DC:182 @133835 term=F8
+Password OK!
+Now showing the ending.
+#### 1339DC:183 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:184 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:185 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:186 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:187 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:188 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:189 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:190 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:191 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:192 @13384E term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1339DC:193 @133872 term=FC
+Ngh! To think that I would
+be defeated here...
+#### 1339DC:194 @13388C term=FC
+With skills like those, you
+think you can beat me, Mikuni?<wait>
+How naive!
+#### 1339DC:195 @1338AE term=FC
+I'm gonna smash you
+and Mimi's gonna win♡
+#### 1339DC:196 @1338CA term=FC
+Nooo, so frustrating!
+I was soooo close!
+#### 1339DC:197 @1338E4 term=FC
+Lucky! Mimi wins!
+You were pretty strong, too!
+#### 1339DC:198 @133904 term=FC
+You can't beat me...
+I'll just have to show you.
+#### 1339DC:199 @133929 term=FC
+Impossible... This can't be!
+How could I be defeated!?
+#### 1339DC:200 @133947 term=FC
+Now you understand.
+You lack love.
+#### 1339DC:201 @13395F term=FC
+Oh my, is a widdle baby
+like you allowed in here?
+#### 1339DC:202 @13397F term=FC
+Dang it! I hate you!
+Go away! Ptoo, ptoo, ptoo!
+#### 1339DC:203 @1339A3 term=FC
+Well, that's how it should be.<wait>
+So the great Gyu wins it all?
+Like, totally?
+#### 1339DC:204 @1339C9 term=F8
+Success! <CMD 0A>
+Titles won: <CMD 07>
+#### 1339DC:205 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:206 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:207 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:208 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:209 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:210 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:211 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:212 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:213 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:214 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:215 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:216 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:217 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:218 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:219 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:220 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:221 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:222 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず
+#### 1339DC:223 @1339DC term=FF
+‥%べずヘ%べずざ&べず!&べず[3C]&べずあ&べずに&べずん&べずん&べずん&べずん&べずん&べずん&べずん&べず[90]&べず[93]&べずサ&べず[E2]&べずぜ'べず0'べずV'べずた'べずほ'べずぇ'べずソ'べず[E8]'べずず(べずー(べずP(べずせ(べずも(べずゃ(べずセ(べず[E2](べず　)べず!)べずD)べずえ)べずゆ)べずォ)べずフ)べず[EA])べず　*べず(*べずM*べずに*べずろ*べずォ*べずマ*べず[EA]*べずご+べず"+べず?+べずか+べずん+べずキ+べずツ+べず[93]、べずエ、べずヌ、べず[E7]、べずでーべず4ーべずXーべずまーべず".べず[3C].べずV.べずさ.べずは.べずハ.べずぱ/べず=/べずさ/べずぃ/べずじ0べず+0べずう0べず[ED]0べずこ1べず「1べずば2べずF2べずこ2べず「2べずウ2べずラ2べず[E7]2べず[EA]2べず魚べず<F6>2べず<wait>
+2べず

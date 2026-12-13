@@ -1,0 +1,98 @@
+#### 131128:000 @130F20 term=FC
+  King Aquakamui
+#### 131128:001 @130F2C term=FC
+　Astral Reef
+#### 131128:002 @130F36 term=FC
+　 Smile Angler
+#### 131128:003 @130F42 term=FC
+　　　 Aquan
+#### 131128:004 @130F4A term=FC
+  Hydro Hurricane
+#### 131128:005 @130F56 term=FC
+  Hunter Cluster
+#### 131128:006 @130F61 term=FC
+　 Sunlit Keeper
+#### 131128:007 @130F6C term=FC
+　  Aqua Jolter
+#### 131128:008 @130F78 term=FC
+　Marine Flower
+#### 131128:009 @130F82 term=FC
+　Clone Factory
+#### 131128:010 @130F8D term=FC
+　　  Ballom
+#### 131128:011 @130F95 term=FC
+　　　Trox
+#### 131128:012 @130F9D term=FC
+　　Gregoria
+#### 131128:013 @130FA7 term=FC
+　　 Photocide
+#### 131128:014 @130FB2 term=FC
+Chains of Sacrifice
+#### 131128:015 @130FBC term=FC
+  Volcano Smog
+#### 131128:016 @130FC5 term=FC
+　Mongrel Man
+#### 131128:017 @130FCD term=FC
+　  Locomotiver
+#### 131128:018 @130FD6 term=FC
+　  Gigabolver
+#### 131128:019 @130FE0 term=FC
+　　 Soul Gulp
+#### 131128:020 @130FEA term=FC
+Gregorian Worm
+#### 131128:021 @130FF6 term=FC
+　 Shadow Moon
+#### 131128:022 @131001 term=FC
+ Skeleton Thief
+#### 131128:023 @13100B term=FC
+　Purple Piercer
+#### 131128:024 @131018 term=FC
+　　 Darkpact
+#### 131128:025 @131022 term=FC
+  Galklife Dragon
+#### 131128:026 @13102F term=FC
+　Doboulgyser
+#### 131128:027 @13103B term=FC
+Chaotic Skyterror
+#### 131128:028 @131045 term=FC
+　　 Magmarex
+#### 131128:029 @131050 term=FC
+  Mega Detonator
+#### 131128:030 @13105B term=FC
+　 Missile Boy
+#### 131128:031 @131065 term=FC
+ Malevolent Sword
+#### 131128:032 @131071 term=FC
+　 Pippie Kuppie
+#### 131128:033 @13107E term=FC
+　　  Blasto
+#### 131128:034 @13108A term=FC
+　　 Kamikaze
+#### 131128:035 @131093 term=FC
+　　　 Niofa
+#### 131128:036 @13109B term=FC
+  Supporting Tulip
+#### 131128:037 @1310A7 term=FC
+　 Ancient Giant
+#### 131128:038 @1310B1 term=FC
+Mystic Inscription
+#### 131128:039 @1310BC term=FC
+Benevolent Sword
+#### 131128:040 @1310C7 term=FC
+3-Eyed Dragonfly
+#### 131128:041 @1310D2 term=FC
+ Dew Mushroom
+#### 131128:042 @1310DB term=FC
+　 Cannon Shell
+#### 131128:043 @1310E5 term=FC
+ Exploding Cactus
+#### 131128:044 @1310F0 term=FC
+　　 Torcon
+#### 131128:045 @1310FB term=FC
+　　  Valborg
+#### 131128:046 @131107 term=FC
+　  Your shields
+#### 131128:047 @131112 term=FC
+Opponent's shields
+#### 131128:048 @13111D term=FC
+Opponent's hand

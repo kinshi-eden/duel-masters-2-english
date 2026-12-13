@@ -1,0 +1,710 @@
+#### 12FCBC:000 @12DE48 term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 12FCBC:001 @12DE67 term=FC
+A tournament is being held!
+Win 5 rounds and take the title!
+#### 12FCBC:002 @12DE90 term=FC
+Booster packs on sale!
+You can also pick opponents to duel.
+#### 12FCBC:003 @12DEBB term=FC
+Link battles, link trades
+and option settings.
+#### 12FCBC:004 @12DEDC term=FC
+Tune your decks.
+#### 12FCBC:005 @12DEEE term=FC
+Check your duel record
+so far.
+#### 12FCBC:006 @12DF0A term=FC
+Overwrite your save
+with the current data.
+#### 12FCBC:007 @12DF22 term=FC
+Back to the main menu.
+#### 12FCBC:008 @12DF31 term=FC
+Overwrite your data. Is that OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:009 @12DF5C term=FC
+Want to enter the tournament?
+The entry fee is 300 DP.
+#### 12FCBC:010 @12DF7E term=FC
+Back to the main menu.
+#### 12FCBC:011 @12DF8D term=FC
+Taking on the tournament?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:012 @12DFB4 term=F8
+Sorry, you don't have enough DP.
+Go earn some DP in free duels!
+#### 12FCBC:013 @12DFDC term=FC
+Welcome! Want to buy
+booster packs with DP?
+#### 12FCBC:014 @12DFF9 term=FC
+Duel anyone you like in
+the shop's duel space!
+#### 12FCBC:015 @12E01E term=FC
+Back to the main menu.
+#### 12FCBC:016 @12E02C term=FC
+Use a link cable
+to duel with friends!
+#### 12FCBC:017 @12E04E term=FC
+Use a link cable
+to trade cards!
+#### 12FCBC:018 @12E071 term=FC
+Check how to play
+or change the options.
+#### 12FCBC:019 @12E092 term=FC
+Back to the main menu.
+#### 12FCBC:020 @12E0A1 term=FC
+Choose what L Button shows first.
+Now: <CMD 0C> first
+#### 12FCBC:021 @12E0CC term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 12FCBC:022 @12E0EB term=FC
+Read deck-building hints.
+#### 12FCBC:023 @12E0FE term=FC
+Choose the computer's speed.
+　　　　Fast　　　 Normal　　 Slow
+#### 12FCBC:024 @12E12A term=FC
+A deck has exactly 40 cards.
+No more, no less!<wait>
+You can put up to 4 copies
+of the same card in one deck.<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With too many civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win a duel!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel!<wait>
+With only expensive cards, you'll
+be overrun before you can move!<wait>
+Once you beat a rival, you can
+see their deck when tuning yours.<wait>
+Study the decks your rivals
+use and learn from them!
+#### 12FCBC:025 @12E2FA term=FC
+Duel Masters
+#### 12FCBC:026 @12E307 term=FC
+Duel Masters Set 1.
+Full of the basic cards!
+#### 12FCBC:027 @12E33C term=FC
+Master of Evolution
+#### 12FCBC:028 @12E34F term=FC
+Evolution creatures arrive!
+Duels get faster than ever!
+#### 12FCBC:029 @12E377 term=FC
+Master of Destruction
+#### 12FCBC:030 @12E38A term=FC
+Mono-color decks power up!
+Turn the tables with shield tricks!
+#### 12FCBC:031 @12E3B7 term=FC
+Challenge of Black Shadow
+#### 12FCBC:032 @12E3CD term=FC
+Light vs. Darkness, a fierce battle!
+Shield Trigger creatures arrive!
+#### 12FCBC:033 @12E3F3 term=FC
+Buy this pack?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:034 @12E416 term=F8
+Sorry, looks like you don't have
+enough DP. Win duels to earn DP!
+#### 12FCBC:035 @12E440 term=FC
+Choose your opponent.
+A: confirm  B: back to the shop
+#### 12FCBC:036 @12E472 term=FC
+　　 Shobu
+#### 12FCBC:037 @12E47B term=FC
+　　Hakuoh
+#### 12FCBC:038 @12E484 term=FC
+　　Kokujo
+#### 12FCBC:039 @12E48D term=FC
+　　  Mimi
+#### 12FCBC:040 @12E496 term=FC
+　　Saionji
+#### 12FCBC:041 @12E49F term=FC
+　 Saruyama
+#### 12FCBC:042 @12E4A8 term=FC
+　　  Toru
+#### 12FCBC:043 @12E4B1 term=FC
+　　Jamira
+#### 12FCBC:044 @12E4BA term=FC
+　　Rekuta
+#### 12FCBC:045 @12E4C3 term=FC
+　　Knight
+#### 12FCBC:046 @12E4CC term=FC
+Heh heh, let's have a hot duel!
+#### 12FCBC:047 @12E4E0 term=FC
+Not bad at all!
+But I won't go down easy either!
+#### 12FCBC:048 @12E503 term=FC
+Alright! I'm on a roll!
+Just one more point!
+#### 12FCBC:049 @12E51A term=FC
+Whoa! You're really strong!
+I'll win next time. Duel me again!
+#### 12FCBC:050 @12E541 term=FC
+Heh heh, I win after all!
+That was fun! Let's duel again!
+#### 12FCBC:051 @12E569 term=FC
+Will you manage to entertain
+me at least a little?
+#### 12FCBC:052 @12E585 term=FC
+Not bad...
+Perhaps I can expect something.
+#### 12FCBC:053 @12E5A2 term=FC
+Try not to disappoint me too much.
+#### 12FCBC:054 @12E5B7 term=FC
+Not bad... Next time, I'll show
+a little more of my true skill.
+#### 12FCBC:055 @12E5DF term=FC
+To me, you were nothing more
+than a stepping stone...
+#### 12FCBC:056 @12E5FF term=FC
+I'll show you hell!!
+#### 12FCBC:057 @12E60F term=FC
+You... You've made me angry.
+Better brace yourself...
+#### 12FCBC:058 @12E62E term=FC
+Hyahahahaha!
+I'll crush you just like this!
+#### 12FCBC:059 @12E648 term=FC
+Ngh! I let my guard down...
+#### 12FCBC:060 @12E655 term=FC
+Well, for small fry like you,
+you did pretty well.
+#### 12FCBC:061 @12E672 term=FC
+Mimi won't lose! My Pretty deck
+will beat you to a pulp♡
+#### 12FCBC:062 @12E699 term=FC
+Hey, kid...
+You'd better be ready for this...
+#### 12FCBC:063 @12E6B6 term=FC
+Just one more point!
+Fight, Mimi!
+#### 12FCBC:064 @12E6CD term=FC
+Nooo, Mimi lost!
+Not bad, <CMD 0A>♡
+#### 12FCBC:065 @12E6EB term=FC
+Yaaay, Mimi won!
+You were pretty strong too!
+#### 12FCBC:066 @12E70C term=FC
+Nobody can beat my deck!
+#### 12FCBC:067 @12E727 term=FC
+Damn! That was just luck!
+#### 12FCBC:068 @12E738 term=FC
+Hahaha! Too easy, too easy!
+One more point and I win!
+#### 12FCBC:069 @12E762 term=FC
+Ngh! No good...
+I need a stronger deck to win!
+#### 12FCBC:070 @12E783 term=FC
+Heh heh... I won! I won!
+This deck really is strong!
+#### 12FCBC:071 @12E7A8 term=FC
+I'll show you I'm no monkey!
+Kikki-kiiiih!
+#### 12FCBC:072 @12E7CA term=FC
+Mukkiiih!
+It's not over yet!
+#### 12FCBC:073 @12E7E5 term=FC
+Kikikiki!
+One more point and I win!
+#### 12FCBC:074 @12E806 term=FC
+Mukikikikiii!
+You're strong!
+#### 12FCBC:075 @12E818 term=FC
+Ukikii!
+See how strong my Nature deck is!
+#### 12FCBC:076 @12E834 term=FC
+Hmph. Let's see what
+you're made of...
+#### 12FCBC:077 @12E84E term=FC
+Hmph. You don't really think
+you can win like this, do you?
+#### 12FCBC:078 @12E86D term=FC
+What's wrong? Come at me for real!
+#### 12FCBC:079 @12E87F term=FC
+Ngh... I can't believe I lost!
+#### 12FCBC:080 @12E897 term=FC
+Well, that's about what I expected.
+#### 12FCBC:081 @12E8A5 term=FC
+Nyoro! You can never beat me!
+I'll prove it to you right now!
+#### 12FCBC:082 @12E8CE term=FC
+Hmph, enjoy it while you can.
+#### 12FCBC:083 @12E8E1 term=FC
+Heh heh, give up while you can.
+You've got no chance left!
+#### 12FCBC:084 @12E90A term=FC
+You won today, but next time
+I'll beat you for sure!
+#### 12FCBC:085 @12E92E term=FC
+See? Just like I said!
+You can't beat me! Nyoro~
+#### 12FCBC:086 @12E94F term=FC
+I'm not so confident, but I'll try!
+Please go easy on me!
+#### 12FCBC:087 @12E974 term=FC
+Whoa, you really are strong...
+I can't let you push me over!
+#### 12FCBC:088 @12E99C term=FC
+Phew, that was close!
+I managed to get a point!
+#### 12FCBC:089 @12E9B7 term=FC
+Aww, I couldn't win after all...
+#### 12FCBC:090 @12E9C9 term=FC
+Huh? I won!?
+Yaaay, I did it!
+#### 12FCBC:091 @12E9E3 term=FC
+Let me see just how strong
+the tournament champion is!
+#### 12FCBC:092 @12EA09 term=FC
+Not bad at all!
+#### 12FCBC:093 @12EA13 term=FC
+What's wrong?
+Is that all a champion's got?
+#### 12FCBC:094 @12EA2F term=FC
+To defeat me...
+That's a champion for you.
+#### 12FCBC:095 @12EA49 term=FC
+...I'm disappointed. Your
+tournament win was just a fluke.
+#### 12FCBC:096 @12EA6D term=FC
+You won the free duel!
+<CMD 0A> got 200 DP!
+#### 12FCBC:097 @12EA8D term=FC
+You won the free duel!
+<CMD 0A> got 100 DP!
+#### 12FCBC:098 @12EAAD term=FC
+Round 1: Start!
+#### 12FCBC:099 @12EABC term=FC
+On to Round 2!
+#### 12FCBC:100 @12EACD term=FC
+On to Round 3!
+#### 12FCBC:101 @12EADE term=FC
+Tournament semifinal!
+#### 12FCBC:102 @12EAEF term=FC
+Tournament final!
+#### 12FCBC:103 @12EAFF term=FC
+Knocked out in round 1.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 250 DP
+in prize money!
+#### 12FCBC:104 @12EB3C term=FC
+Knocked out in round 2.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 12FCBC:105 @12EB79 term=FC
+Knocked out in round 3.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 750 DP
+in prize money!
+#### 12FCBC:106 @12EBB6 term=FC
+Knocked out in the semifinal.
+So close! Almost there!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 12FCBC:107 @12EBEE term=FC
+Knocked out in the final.
+Just one step from champion!<wait>
+<CMD 0A> got 1250 DP
+in prize money!
+#### 12FCBC:108 @12EC29 term=FC
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3000 DP
+in prize money!
+#### 12FCBC:109 @12EC61 term=F8
+You won the tournament!
+You're the champion!!<wait>
+Set 2, Master of Evolution,
+is now in the card shops!<wait>
+Vicious evolution creatures
+will speed up your duels!!
+#### 12FCBC:110 @12ECD3 term=F8
+You won the tournament!
+You're the champion!!<wait>
+Set 3, Master of Destruction,
+is now in the card shops!<wait>
+Control the shield zone
+and seize victory!!
+#### 12FCBC:111 @12ED3F term=F8
+You won the tournament!
+You're the champion!!<wait>
+You got Valborg as a prize
+for winning the tournament!
+#### 12FCBC:112 @12ED7D term=F8
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Rekuta, appears!
+Duel him in the shop's free duels!
+#### 12FCBC:113 @12EDD4 term=F8
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Knight, appears!
+Duel him in the shop's free duels!
+#### 12FCBC:114 @12EE2B term=F8
+You won the tournament!
+You're the champion!!<wait>
+Polish your deck, then use a
+link cable to duel your friends!!
+#### 12FCBC:115 @12EE74 term=FC
+Is this OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:116 @12EE93 term=F8
+<CMD 0A> also got
+2 booster packs!
+#### 12FCBC:117 @12EEB0 term=FC
+Nature & Fire Super Rush deck
+Attack fast and hard!
+#### 12FCBC:118 @12EED5 term=FC
+Fire & Darkness: wrecking deck!
+I'll wipe out every enemy creature!
+#### 12FCBC:119 @12EEFC term=FC
+Water & Darkness: hand control!
+You won't get your way with me!
+#### 12FCBC:120 @12EF28 term=FC
+Light & Water: super-defense deck!
+I'll control the field and grind!
+#### 12FCBC:121 @12EF54 term=FC
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
+#### 12FCBC:122 @12EF80 term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:123 @12EFB2 term=FC
+Finish tuning your deck?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:124 @12EFD9 term=FC
+Your deck must have 40 cards.<wait>
+Restore the deck and go back?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:125 @12F01C term=FC
+　　Victory
+#### 12FCBC:126 @12F025 term=FC
+How many <CMD 0A> will you give?
+　　0　　1　　  2　　3　　 4
+#### 12FCBC:127 @12F046 term=FC
+Is this card OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:128 @12F069 term=FC
+Cancel the trade?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:129 @12F090 term=FC
+Waiting for the other player...
+#### 12FCBC:130 @12F0A2 term=FC
+The trade was canceled.
+Press A to return to DM Center.
+#### 12FCBC:131 @12F0CD term=FC
+Is this trade OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:132 @12F0F1 term=FC
+The trade was canceled.
+Press A to return to card select.
+#### 12FCBC:133 @12F11E term=FC
+Trading...
+#### 12FCBC:134 @12F127 term=FC
+Trade complete!
+Data saved.<wait>
+Trade again?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:135 @12F168 term=FC
+<CMD 0B>
+#### 12FCBC:136 @12F16B term=FC
+Choose your opponent.
+#### 12FCBC:137 @12F18C term=FC
+So you're <CMD 0A>!
+I'm looking forward to your duel!
+#### 12FCBC:138 @12F1AD term=FC
+Hahaha! A wonderful attack!
+I haven't been this excited in ages!
+#### 12FCBC:139 @12F1CF term=FC
+What's wrong, what's wrong?
+Surely that's not all you've got?
+#### 12FCBC:140 @12F1F3 term=FC
+Wonderful! That was a great duel!
+My Shobu had better watch out!
+#### 12FCBC:141 @12F21E term=FC
+That was a pretty good duel!
+My Shobu had better watch out!
+#### 12FCBC:142 @12F247 term=FC
+Build this deck?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:143 @12F26A term=FC
+Which slot gets this deck?
+　　　 1　　  2　　  3<CMD 06 03 02 08 02 0D 02>
+#### 12FCBC:144 @12F297 term=FF
+Built the <CMD 0A> deck
+in deck slot <CMD 0B>.
+#### 12FCBC:145 @12F2AD term=FC
+Make this card your trump card?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:146 @12F2D9 term=FC
+Unset this card as your trump card?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:147 @12F309 term=FC
+Bolshack Go
+#### 12FCBC:148 @12F314 term=FC
+Red Guided
+#### 12FCBC:149 @12F320 term=FC
+　 Mono Red
+#### 12FCBC:150 @12F32A term=FC
+　Shobu SP
+#### 12FCBC:151 @12F333 term=FC
+White Out
+#### 12FCBC:152 @12F33C term=FC
+　  Diamond
+#### 12FCBC:153 @12F347 term=FC
+　Beat Melon
+#### 12FCBC:154 @12F351 term=FC
+  Turbo Melon
+#### 12FCBC:155 @12F35B term=FC
+　 Dark Clan
+#### 12FCBC:156 @12F365 term=FC
+Amber Prison
+#### 12FCBC:157 @12F371 term=FC
+Black Out
+#### 12FCBC:158 @12F37B term=FC
+　The Abyss
+#### 12FCBC:159 @12F386 term=FC
+Super Pretty
+#### 12FCBC:160 @12F391 term=FC
+Hyper Pretty
+#### 12FCBC:161 @12F39C term=FC
+  Mega Pretty
+#### 12FCBC:162 @12F3A6 term=FC
+  Giga Pretty
+#### 12FCBC:163 @12F3B0 term=FC
+　 Ion Surge
+#### 12FCBC:164 @12F3BA term=FC
+Spell Chaser
+#### 12FCBC:165 @12F3C4 term=FC
+White Fire
+#### 12FCBC:166 @12F3CD term=FC
+　  Psion G
+#### 12FCBC:167 @12F3D6 term=FC
+Monkey Mountain
+#### 12FCBC:168 @12F3DF term=FC
+  Gorilla Mtn.
+#### 12FCBC:169 @12F3E9 term=FC
+Baboon Mountain
+#### 12FCBC:170 @12F3F4 term=FC
+Humbaba Mountain
+#### 12FCBC:171 @12F3FF term=FC
+Magma Drop
+#### 12FCBC:172 @12F40B term=FC
+ The Bouncer
+#### 12FCBC:173 @12F416 term=FC
+Shaper Blue
+#### 12FCBC:174 @12F421 term=FC
+Bounce Beat
+#### 12FCBC:175 @12F42C term=FC
+Jamila Poison
+#### 12FCBC:176 @12F438 term=FC
+Jamila Viper
+#### 12FCBC:177 @12F444 term=FC
+Jamila Venom
+#### 12FCBC:178 @12F44F term=FC
+Jamila Nox
+#### 12FCBC:179 @12F459 term=FC
+　 Black Dot
+#### 12FCBC:180 @12F462 term=FC
+　  Diamond
+#### 12FCBC:181 @12F46B term=FC
+　　Sparkle
+#### 12FCBC:182 @12F474 term=FC
+　　Gomoku
+#### 12FCBC:183 @12F47D term=FC
+　Aqua Borg
+#### 12FCBC:184 @12F488 term=FC
+　 Darkness
+#### 12FCBC:185 @12F492 term=FC
+　Draw Beat
+#### 12FCBC:186 @12F49D term=FC
+　 The Deck
+#### 12FCBC:187 @12F4A8 term=FC
+Go! Bolshack Dragon!
+#### 12FCBC:188 @12F4BD term=FC
+Go! Valborg!
+#### 12FCBC:189 @12F4CD term=FC
+Go! Valborg!
+#### 12FCBC:190 @12F4DD term=FC
+Go! Valborg!
+#### 12FCBC:191 @12F4ED term=FC
+This... is the power of light.
+#### 12FCBC:192 @12F4FD term=FC
+This... is the end.
+#### 12FCBC:193 @12F509 term=FC
+Can you withstand this attack...?
+#### 12FCBC:194 @12F521 term=FC
+Go, Alcadeias.
+#### 12FCBC:195 @12F52D term=FC
+My servants rise again and again!
+#### 12FCBC:196 @12F545 term=FC
+I'll show you hell!!
+#### 12FCBC:197 @12F554 term=FC
+It's showtime!
+#### 12FCBC:198 @12F561 term=FC
+Hyahahahaha! I'll crush you!
+#### 12FCBC:199 @12F576 term=FC
+King Depthcon will squish you flat!
+#### 12FCBC:200 @12F58D term=FC
+Be a good kid and get stomped!
+#### 12FCBC:201 @12F59E term=FC
+I'm counting on you, Dual Fang!
+#### 12FCBC:202 @12F5B6 term=FC
+I'm counting on you, Dual Fang!
+#### 12FCBC:203 @12F5CE term=FC
+Hahahaha! That settles it!
+#### 12FCBC:204 @12F5E0 term=FC
+This is the finishing blow!
+#### 12FCBC:205 @12F5EA term=FC
+Ahahaha! Small fry, wiped out!
+#### 12FCBC:206 @12F5FF term=FC
+With this, it's game set!
+#### 12FCBC:207 @12F60E term=FC
+Ukikikikikikikikikiiiiiiiii!
+#### 12FCBC:208 @12F627 term=FC
+Ukikikii! See the power of Nature!
+#### 12FCBC:209 @12F63D term=FC
+Mukiki! Fear the mono-color deck!
+#### 12FCBC:210 @12F656 term=FC
+Can you keep up with Dash-Horn?
+#### 12FCBC:211 @12F672 term=FC
+This is speed! This is power!
+#### 12FCBC:212 @12F688 term=FC
+Time for me to finish this!
+#### 12FCBC:213 @12F698 term=FC
+Behold my razor-sharp attack!
+#### 12FCBC:214 @12F6AC term=FC
+This finishes you!
+#### 12FCBC:215 @12F6B7 term=FC
+Guhehe... I'll squeeze you
+nice and slow, nyoro~
+#### 12FCBC:216 @12F6D2 term=FC
+Hee hee... This is how snakes do it!
+#### 12FCBC:217 @12F6E8 term=FC
+Heh heh... I just love
+getting in people's way.
+#### 12FCBC:218 @12F704 term=FC
+Come on, come on! Suffer! Suffer!
+#### 12FCBC:219 @12F71A term=FC
+Umm... This one... maybe?
+#### 12FCBC:220 @12F729 term=FC
+I can do it too!
+#### 12FCBC:221 @12F737 term=FC
+This should be right... I think!
+#### 12FCBC:222 @12F749 term=FC
+Crystal Paladi... Huh? Lancer?
+#### 12FCBC:223 @12F764 term=FC
+Heh heh. This is how
+you use a trump card.
+#### 12FCBC:224 @12F77C term=FC
+You know how scary this one is...?
+#### 12FCBC:225 @12F793 term=FC
+Pesky blockers, kindly leave.
+#### 12FCBC:226 @12F7AB term=FC
+Now, it's game over. Holy Awe!
+#### 12FCBC:227 @12F7C9 term=FC
+Now, Valborg takes the stage!
+What will you do?
+#### 12FCBC:228 @12F7E7 term=FC
+Well, time for me to finish this.
+#### 12FCBC:229 @12F7F9 term=FC
+A card's strength isn't just power.
+#### 12FCBC:230 @12F812 term=FC
+This is my trump card!
+#### 12FCBC:231 @12F821 term=FC
+Data saved.
+#### 12FCBC:232 @12F830 term=FC
+????????
+#### 12FCBC:233 @12F839 term=FC
+Is this name OK?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 12FCBC:234 @12F85C term=FC
+Tune a deck with the cards
+in your file.
+#### 12FCBC:235 @12F87B term=FC
+Build a new deck with
+the cards in your file.
+#### 12FCBC:236 @12F89B term=FC
+Change the deck's name.
+#### 12FCBC:237 @12F8AE term=FC
+Choose 1 card in the deck
+as your trump card.
+#### 12FCBC:238 @12F8D1 term=FC
+Set the message shown when
+you use your trump card.
+#### 12FCBC:239 @12F8F5 term=FC
+Change the tag color.
+#### 12FCBC:240 @12F906 term=FC
+Choose the tag color with the
++Pad, then confirm with A.
+#### 12FCBC:241 @12F92D term=FC
+Clear this deck. A cleared
+deck can't be restored.
+#### 12FCBC:242 @12F95A term=FC
+Clear this deck?
+　　　 Yes　  No<CMD 18 03 02 09 02>
+#### 12FCBC:243 @12F97E term=FC
+Check the cards
+you've collected.
+#### 12FCBC:244 @12F998 term=FC
+Check your rivals' decks.
+#### 12FCBC:245 @12F9AF term=FC
+Read deck-building hints.
+#### 12FCBC:246 @12F9C2 term=FC
+A deck has exactly 40 cards.
+No more, no less!<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With more civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel,<wait>
+and with only expensive cards,
+you'll be overrun before you move!<wait>
+Win a tournament and you can
+see your rivals' deck recipes!<wait>
+Study the decks your rivals
+use and learn from them!
+#### 12FCBC:247 @12FB65 term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:248 @12FB97 term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:249 @12FBC9 term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:250 @12FBFB term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:251 @12FC2D term=FC
+How many <CMD 0A> in your deck?
+　　0　1　  2　3　 4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 12FCBC:252 @12FC5F term=FC
+Which screen shows first?
+　　　 Card Art　　 Card Data<CMD 17 03 02 0E 02>
+#### 12FCBC:253 @12FC97 term=FC
+Card Art
+#### 12FCBC:254 @12FCA1 term=FC
+Card Data
+#### 12FCBC:255 @12FCAB term=FC
+This is my trump card!

@@ -1,0 +1,1046 @@
+#### 14F060:000 @14BC58 term=FC
+I won't lose to anybody!
+#### 14F060:001 @14BC68 term=FC
+I'm gonna win, no matter what!
+#### 14F060:002 @14BC75 term=FC
+This one finishes it!
+#### 14F060:003 @14BC80 term=FC
+Here I goooooo!
+#### 14F060:004 @14BC8B term=FC
+I win!
+#### 14F060:005 @14BC95 term=FC
+I won't lose to anybody!
+#### 14F060:006 @14BCA5 term=FC
+This... is a true iron wall.
+#### 14F060:007 @14BCB4 term=FC
+You took my blockers too lightly.
+#### 14F060:008 @14BCC8 term=FC
+Do you think you can stop this?
+#### 14F060:009 @14BCD9 term=FC
+This is the end.
+#### 14F060:010 @14BCE2 term=FC
+This is a wall you can't overcome!
+#### 14F060:011 @14BCF6 term=FC
+Now, for the finale.
+#### 14F060:012 @14BD00 term=FC
+This one's gonna finish you!
+#### 14F060:013 @14BD0F term=FC
+I'll crush you to pieces!
+#### 14F060:014 @14BD1A term=FC
+Now, let the show begin!
+#### 14F060:015 @14BD29 term=FC
+Fuhahahahahahahahahahaha!
+#### 14F060:016 @14BD3B term=FC
+Devour everything, Olgate!
+#### 14F060:017 @14BD4E term=FC
+Go! Frost Specter!
+#### 14F060:018 @14BD5E term=FC
+Mow them down! Dual Fang!
+#### 14F060:019 @14BD72 term=FC
+This is where the hell begins!
+#### 14F060:020 @14BD83 term=FC
+Go ahead and get squashed flat!
+#### 14F060:021 @14BD91 term=FC
+Now to call an even bigger ace!
+#### 14F060:022 @14BDA5 term=FC
+Crystal Jouster, go get 'em!
+#### 14F060:023 @14BDBA term=FC
+Guess I really am a genius, huh?
+#### 14F060:024 @14BDCB term=FC
+Rushing isn't just punching, y'know?
+#### 14F060:025 @14BDDF term=FC
+THIS is what technical means!
+#### 14F060:026 @14BDF2 term=FC
+Why not just give up already?
+#### 14F060:027 @14BDFF term=FC
+You can't keep up with me!
+#### 14F060:028 @14BE09 term=FC
+This is the final push!
+#### 14F060:029 @14BE19 term=FC
+This is the finishing blow!
+#### 14F060:030 @14BE23 term=FC
+Behold this fiercely burning love!
+#### 14F060:031 @14BE34 term=FC
+Now, let's bring this to an end!
+#### 14F060:032 @14BE44 term=FC
+This guy comes back again and again!
+#### 14F060:033 @14BE57 term=FC
+Now then, what's in that hand~?
+#### 14F060:034 @14BE69 term=FC
+Heh... You were waiting for this one!
+#### 14F060:035 @14BE7C term=FC
+Who knows what'll happen? Enjoy!
+#### 14F060:036 @14BE8D term=FC
+THIS is how you use a trump card!
+#### 14F060:037 @14BEA2 term=FC
+Behold the Snake Style! Nyoro~!
+#### 14F060:038 @14BEAE term=FC
+Behold! This is my trump card!
+#### 14F060:039 @14BEC2 term=FC
+How's that! You can't stop it!
+#### 14F060:040 @14BECF term=FC
+This ends it!
+#### 14F060:041 @14BED9 term=FC
+Finishing with my old favorite!
+#### 14F060:042 @14BEEC term=FC
+Ahahaha, yes! This feels great!
+#### 14F060:043 @14BEFF term=FC
+Time for the pests to go home!
+#### 14F060:044 @14BF14 term=FC
+Thought bugs were weak, didja?
+#### 14F060:045 @14BF27 term=FC
+Yer turn! Xeno Mantis!
+#### 14F060:046 @14BF39 term=FC
+Nature ain't just bugs, y'know!
+#### 14F060:047 @14BF4F term=FC
+Niofa'll squash ya flat!
+#### 14F060:048 @14BF62 term=FC
+'Bout time this one came out!
+#### 14F060:049 @14BF72 term=FC
+Ultra Mantis! Let's go, y'all!
+#### 14F060:050 @14BF83 term=FC
+Get 'em! Great-Horn!
+#### 14F060:051 @14BF95 term=FC
+Here I go!
+#### 14F060:052 @14BF9F term=FC
+Go! King Neptas!
+#### 14F060:053 @14BFB0 term=FC
+That should settle it!
+#### 14F060:054 @14BFBD term=FC
+I-I-I-I summoned it!
+#### 14F060:055 @14BFC8 term=FC
+Let's start with this!
+#### 14F060:056 @14BFD2 term=FC
+Here I come! Bazagazeal Dragon!
+#### 14F060:057 @14BFEA term=FC
+Super move! Holy Awe!
+#### 14F060:058 @14BFFC term=FC
+I'll leave you in tatters like a rag.
+#### 14F060:059 @14C010 term=FC
+Otaotaotaotaota~!!
+#### 14F060:060 @14C01E term=FC
+Now then, time to discard, eh!
+#### 14F060:061 @14C02D term=FC
+Now sleep!
+#### 14F060:062 @14C035 term=FC
+Let's go! Trox!
+#### 14F060:063 @14C041 term=FC
+Burn it all! Bolmeteus!
+#### 14F060:064 @14C051 term=FC
+This... ends it.
+#### 14F060:065 @14C05B term=FC
+This is love!
+#### 14F060:066 @14C064 term=FC
+Take this!
+#### 14F060:067 @14C06B term=FC
+Go, Craze Valkyrie!
+#### 14F060:068 @14C07D term=FC
+How about this!
+#### 14F060:069 @14C085 term=FC
+Take this! Exorious!
+#### 14F060:070 @14C095 term=FC
+Flicker
+#### 14F060:071 @14C09B term=FC
+Sunrise
+#### 14F060:072 @14C0A2 term=FC
+Tropical
+#### 14F060:073 @14C0A9 term=FC
+Bulldozer
+#### 14F060:074 @14C0B3 term=FC
+Chromium
+#### 14F060:075 @14C0B9 term=FC
+Sho Beat
+#### 14F060:076 @14C0C2 term=FC
+Beat Sinker
+#### 14F060:077 @14C0CC term=FC
+Splash
+#### 14F060:078 @14C0D4 term=FC
+Power Dragon
+#### 14F060:079 @14C0E0 term=FC
+Nitro
+#### 14F060:080 @14C0E5 term=FC
+Dread Red
+#### 14F060:081 @14C0F1 term=FC
+White Knight
+#### 14F060:082 @14C0FA term=FC
+Diamond
+#### 14F060:083 @14C103 term=FC
+Melon
+#### 14F060:084 @14C107 term=FC
+Aquadias
+#### 14F060:085 @14C110 term=FC
+Power Melon
+#### 14F060:086 @14C119 term=FC
+Tapper Storm
+#### 14F060:087 @14C123 term=FC
+Black Fire
+#### 14F060:088 @14C12D term=FC
+Mono Black
+#### 14F060:089 @14C136 term=FC
+Dark Cycle
+#### 14F060:090 @14C140 term=FC
+Dark One
+#### 14F060:091 @14C148 term=FC
+Sin Eater
+#### 14F060:092 @14C150 term=FC
+Specter
+#### 14F060:093 @14C157 term=FC
+Lovely Turbo
+#### 14F060:094 @14C162 term=FC
+Love Trigger
+#### 14F060:095 @14C16B term=FC
+Pretty Spark
+#### 14F060:096 @14C176 term=FC
+Love Love Reef
+#### 14F060:097 @14C181 term=FC
+Lovely Soul
+#### 14F060:098 @14C18B term=FC
+Aqua Gyu
+#### 14F060:099 @14C193 term=FC
+GYUJIROX
+#### 14F060:100 @14C19C term=FC
+The Gyu
+#### 14F060:101 @14C1A3 term=FC
+Gyu Spark
+#### 14F060:102 @14C1AD term=FC
+Furinkazan
+#### 14F060:103 @14C1B6 term=FC
+Lightning Flash
+#### 14F060:104 @14C1BF term=FC
+Gale Thunder
+#### 14F060:105 @14C1CA term=FC
+Surling Hug
+#### 14F060:106 @14C1D5 term=FC
+Heat Up
+#### 14F060:107 @14C1DD term=FC
+Jami Guilty
+#### 14F060:108 @14C1E7 term=FC
+Hand Jammer
+#### 14F060:109 @14C1F2 term=FC
+Deck Jammer
+#### 14F060:110 @14C1FD term=FC
+Hydro Jammer
+#### 14F060:111 @14C208 term=FC
+Deck Jammer 2
+#### 14F060:112 @14C213 term=FC
+Jami Landes
+#### 14F060:113 @14C21D term=FC
+Unblockable
+#### 14F060:114 @14C228 term=FC
+Crystal Blue
+#### 14F060:115 @14C232 term=FC
+The Leviathan
+#### 14F060:116 @14C23D term=FC
+Razor Edge
+#### 14F060:117 @14C248 term=FC
+Hand Hoser
+#### 14F060:118 @14C253 term=FC
+Sharp Reaper
+#### 14F060:119 @14C25E term=FC
+Bug Bug Army
+#### 14F060:120 @14C267 term=FC
+Bug Bug Corps
+#### 14F060:121 @14C271 term=FC
+Bug Bug Minion
+#### 14F060:122 @14C27A term=FC
+Bug Bug Legion
+#### 14F060:123 @14C283 term=FC
+Bug Bug Horde
+#### 14F060:124 @14C28C term=FC
+Bug Swarm
+#### 14F060:125 @14C295 term=FC
+Reku Horn
+#### 14F060:126 @14C29C term=FC
+Reku Trico
+#### 14F060:127 @14C2A3 term=FC
+Reku Landes
+#### 14F060:128 @14C2AC term=FC
+Shield Keeper
+#### 14F060:129 @14C2B7 term=FC
+King Fatty
+#### 14F060:130 @14C2C1 term=FC
+Mixed Evo
+#### 14F060:131 @14C2C8 term=FC
+Dragon Rush
+#### 14F060:132 @14C2D3 term=FC
+Blue Spark
+#### 14F060:133 @14C2DE term=FC
+Gaiman Turbo
+#### 14F060:134 @14C2E8 term=FC
+Aqua Soul
+#### 14F060:135 @14C2F0 term=FC
+Turbo Lost
+#### 14F060:136 @14C2F9 term=FC
+Snow White
+#### 14F060:137 @14C302 term=FC
+Eclipse
+#### 14F060:138 @14C309 term=FC
+Fireworks
+#### 14F060:139 @14C312 term=FC
+Heath Keeper
+#### 14F060:140 @14C31C term=FC
+Mark Out
+#### 14F060:141 @14C324 term=FC
+Verdant
+#### 14F060:142 @14C32C term=FC
+Star Light
+#### 14F060:143 @14C334 term=FC
+Enigma
+#### 14F060:144 @14C33A term=FC
+Fresh Meat
+#### 14F060:145 @14C343 term=FC
+CWC
+#### 14F060:146 @14C347 term=FC
+Evo Rush
+#### 14F060:147 @14C34F term=FC
+TT Ver.T
+#### 14F060:148 @14C358 term=FC
+Reef Blaster
+#### 14F060:149 @14C362 term=FC
+Wyvern
+#### 14F060:150 @14C369 term=FC
+Library Out
+#### 14F060:151 @14C373 term=FC
+Igniter
+#### 14F060:152 @14C37B term=FC
+Trickster
+#### 14F060:153 @14C383 term=FC
+Detonator
+#### 14F060:154 @14C38B term=FC
+Delirium
+#### 14F060:155 @14C392 term=FC
+Full Bouncy
+#### 14F060:156 @14C39C term=FC
+Hydro Zald
+#### 14F060:157 @14C3A8 term=FC
+NAC Speed
+#### 14F060:158 @14C3B2 term=FC
+NAC Survivor
+#### 14F060:159 @14C3BD term=FC
+NAC Undead
+#### 14F060:160 @14C3C8 term=FC
+NAC Tapper
+#### 14F060:161 @14C3D1 term=FC
+NAC Surv 2
+#### 14F060:162 @14C3D9 term=FC
+NAC Beat
+#### 14F060:163 @14C3E1 term=FC
+NAC Trigger
+#### 14F060:164 @14C3E9 term=FC
+NAC Darkness
+#### 14F060:165 @14C3F3 term=FC
+Totem Veil
+#### 14F060:166 @14C3FD term=FC
+Aqua Hopper
+#### 14F060:167 @14C407 term=FC
+Chopper
+#### 14F060:168 @14C40E term=FC
+Gaia Gear
+#### 14F060:169 @14C415 term=FC
+Red Hot
+#### 14F060:170 @14C41E term=FC
+　　　　　　☹Flicker{K29D}
+A fire and water control deck
+built from Set 1 cards! It's packed
+with creatures whose abilities work
+when summoned. Once you get used
+to it, add Saucer-Head Shark and
+Spiral Gate and try out some
+combos!
+#### 14F060:171 @14C4BD term=FC
+　　　　　　☹Sunrise{K29D}
+A light and fire speed deck
+built from Set 1 cards!
+Attack with small creatures, and
+use light blockers and fire spells
+to get in your foe's way.
+It's fun to add fire Power
+Attacker creatures and try
+combos with Toel, too!
+#### 14F060:172 @14C560 term=FC
+　　　　　  ☹Tropical{K29D}
+A water and nature turbo deck
+built from Set 1 cards!
+Always fight with more mana
+and cards in hand than your foe.
+Except for King Depthcon, the
+creatures are all on the small side,
+so once you get used to it,
+add more big creatures!
+#### 14F060:173 @14C606 term=FC
+　　　　　 ☹Bulldozer{K29D}
+A nature and darkness power deck
+built from Set 1 cards!
+Just like the name says, battle
+boldly with big creatures!
+Add Dark Reversal, and you can
+use creatures that were destroyed
+all over again!
+#### 14F060:174 @14C69E term=FC
+　　　　　 ☹Chromium{K29D}
+A darkness and light stall deck
+built from Set 1 cards!
+Hold on with blockers and dark
+spells until you summon Deathliger!
+Once you get used to it, add cards
+that make your foe discard.
+#### 14F060:175 @14C722 term=FC
+　　　　　 ☹Sho Beat{K29D}
+Sho's Set 1 deck.
+Strike fast with fire creatures
+while nature creatures build mana!
+Take care of pesky enemy
+creatures with spells or Rothus.
+Summon Gatling Skyterror, and
+you've as good as won!
+#### 14F060:176 @14C7C1 term=FC
+　　　　  ☹Beat Sinker{K29D}
+Sho's Set 2 deck.
+A fire and nature super-offense
+evolution creature deck. Usually
+you can summon an evolution
+creature and attack by turn 3. If
+your foe summons big blockers,
+Rothus is your only hope. Pick
+your moment to summon it!
+#### 14F060:177 @14C86C term=FC
+　　　　　　☹Splash{K29D}
+Sho's Set 3 deck.
+Humanoid speed, backed up by
+water and light spells! Fire attack,
+water hand control, light defense:
+a deck that wants it all!
+#### 14F060:178 @14C8DC term=FC
+　　　　☹Power Dragon{K29D}
+Sho's Set 4 deck.
+Boost your mana and hand,
+then summon dragons fast!
+Once you reach 7 mana,
+fire off dragon after dragon
+from Velyrika Dragon!
+#### 14F060:179 @14C950 term=FC
+　　　　　　  ☹Nitro{K29D}
+Sho's Set 5 deck.
+Speed attackers added to an
+evolution deck for more speed!
+Strike the instant your foe slips
+and slam in Twin-Cannon
+Skyterror!
+#### 14F060:180 @14C9CA term=FC
+　　　　　☹Dread Red{K29D}
+Sho's Set 6 deck.
+With evolution creatures, speed
+attackers, and Astral Reef's draw,
+you'll corner your foe in no time!
+#### 14F060:181 @14CA2D term=FC
+　　　　 ☹White Knight{K29D}
+Hakuoh's Set 1 deck.
+Light civilization blockers give
+it an ironclad defense!
+When creatures face off in a
+standoff, use Miele or Solar Ray
+to take enemy creatures out.
+Finish them off with Holy Awe!
+#### 14F060:182 @14CABE term=FC
+　　　　　  ☹Diamond{K29D}
+Hakuoh's Set 2 deck.
+Line up blocker after blocker
+and shut out your foe's attacks!
+Don't worry about attacking. Just
+line up your creatures.
+When you've got enough creatures,
+cast Diamond Cutter and attack
+all at once!
+#### 14F060:183 @14CB5D term=FC
+　　　　　　 ☹Melon{K29D}
+Hakuoh's Set 3 deck.
+Boost your mana with nature's
+power, then summon Miar,
+the mightiest creature in Set 3!
+#### 14F060:184 @14CBB4 term=FC
+　　　　　 ☹Aquadias{K29D}
+Hakuoh's Set 4 deck.
+Grow your hand with Aquan and
+Cyber Brain, then attack hard
+with your Guardians!
+Summon Alcadeias right before
+your final all-out attack,
+and your foe won't be able to use
+most of their Shield Triggers!
+#### 14F060:185 @14CC4C term=FC
+　　　　 ☹Power Melon{K29D}
+Hakuoh's Set 5 deck.
+The Melon deck returns!
+La Byle shuts out your foe's
+small-fry creatures!
+Obsidian Scarab is very effective
+against spells that put creatures
+into the graveyard!
+#### 14F060:186 @14CCDC term=FC
+　　　　 ☹Tapper Storm{K29D}
+Hakuoh's Set 6 deck.
+Stop your foe's moves with
+blockers. In a standoff, tap
+enemy creatures one by one with
+Screaming Sunburst or Miele
+and take them out one at a time!
+#### 14F060:187 @14CD5D term=FC
+　　　　　☹Black Fire{K29D}
+Kokujo's Set 1 deck.
+It's packed with creatures with
+special abilities that get in
+your foe's way!
+Finish them off with Zagaan!
+#### 14F060:188 @14CDC5 term=FC
+　　　　　☹Mono Black{K29D}
+Kokujo's Set 2 deck.
+A darkness classic! Cheap
+creatures that die quickly come
+back from the graveyard again
+and again with Amber Piercer's
+attack trigger ability!
+#### 14F060:189 @14CE43 term=FC
+　　　　　☹Dark Cycle{K29D}
+Kokujo's Set 3 deck.
+These weak creatures end up in
+the graveyard fast, but Jack
+Viper's ability brings them back
+again and again! Whatever it takes,
+protect your key card, Jack Viper!
+#### 14F060:190 @14CED1 term=FC
+　　　　　 ☹Dark One{K29D}
+Kokujo's Set 4 deck.
+Just having Shadow Moon out
+powers up your creatures!
+But it powers up your foe's
+darkness creatures too,
+so be careful!
+And of course, at the end,
+finish with Ballom!
+#### 14F060:191 @14CF69 term=FC
+　　　　　 ☹Sin Eater{K29D}
+Kokujo's Set 5 deck.
+When Olgate is out, go for
+creature trades
+aggressively!
+Get your destroyed creatures
+back with Amber Piercer's
+ability, and you're all set!
+#### 14F060:192 @14CFF2 term=FC
+　　　　　  ☹Specter{K29D}
+Kokujo's Set 6 deck.
+Give your creatures Slayer with
+Frost Specter and go for trades!
+Even if your creatures are
+destroyed, Jack Viper brings them
+back to your hand!
+#### 14F060:193 @14D084 term=FC
+　　　　 ☹Lovely Turbo{K29D}
+Mimi's Set 2 deck.
+A classic Turbo Land deck.
+Speed up your mana with nature
+and quickly summon big creatures
+to the battle zone!
+Nature's weak spots, refilling your
+hand and handling blockers, are
+covered with water cards!
+#### 14F060:194 @14D12D term=FC
+　　　　 ☹Love Trigger{K29D}
+Mimi's Set 3 deck.
+A classic Trigger Turbo deck.
+Like Turbo Land, it speeds up
+mana to get creatures out fast!
+Plus, shield-setting cards let
+you plant Shield Triggers,
+so its defense is better too!
+#### 14F060:195 @14D1C9 term=FC
+　　　　 ☹Pretty Spark{K29D}
+Mimi's Set 4 deck.
+Set 4 adds the Shield Trigger
+creature Torcon, making
+the deck even steadier!
+If you're quick, you can summon
+Dual Fang by turn 4!
+#### 14F060:196 @14D24A term=FC
+　　　  ☹Love Love Reef{K29D}
+Mimi's Set 5 deck.
+The old Liquid People are swapped
+for Cyber Virus to power up
+draw and speed!
+#### 14F060:197 @14D2AB term=FC
+　　　　  ☹Lovely Soul{K29D}
+Mimi's Set 6 deck.
+It's loaded with Crystal Jouster,
+the Double Breaker that comes
+back again and again! Aqua Surfer,
+a Shield Trigger creature, buys
+you a precious turn!
+#### 14F060:198 @14D329 term=FC
+　　　　　 ☹Aqua Gyu{K29D}
+Gyujiro's Set 3 deck.
+A Liquid People speed attack
+backed up by bounce!
+Bounce means returning your
+foe's cards to their hand.
+In this pure water deck,
+Angler Cluster is a 6000-power
+blocker for just 3 mana!
+#### 14F060:199 @14D3C9 term=FC
+　　　　 ☹GYUJIROX{K29D}
+Gyujiro's Set 4 deck.
+Packed with Astral Reef, which
+draws 3 cards when summoned!
+Just like Gyujiro, it's loaded
+with bounce cards, too!
+It's so nasty, nobody can stop it!
+#### 14F060:200 @14D44D term=FC
+　　　　　  ☹The Gyu{K29D}
+Gyujiro's Set 5 deck.
+Aqua Surfer powers up
+the bounce even more.
+Pokolul works well against your
+foe's Shield Triggers, especially
+Holy Awe!
+#### 14F060:201 @14D4BF term=FC
+　　　　　☹Gyu Spark{K29D}
+Gyujiro's Set 6 deck.
+On top of his beloved bounce,
+he uses Emeral to plant even
+Holy Awe in his shields.
+It's nasty, but it's really strong!
+#### 14F060:202 @14D52B term=FC
+　　　　　☹Furinkazan{K29D}
+Mikuni's Set 4 deck.
+A pure fire speed deck!
+It's all about attacking.
+If your foe lines up creatures,
+don't hold back your shields:
+use Searing Wave!
+#### 14F060:203 @14D5A0 term=FC
+　　　　☹Lightning Flash{K29D}
+Mikuni's Set 5 deck.
+Speed attackers added in Set 5
+strike when your foe's guard is
+down! Against light and water
+blockers, Storm Javelin Wyvern
+works great!
+#### 14F060:204 @14D615 term=FC
+　　　　 ☹Gale Thunder{K29D}
+Mikuni's Set 6 deck.
+Force your foe's defense open
+and push your attacks through!
+Rikabu's Screwdriver can destroy
+an enemy blocker just by tapping.
+It can attack from turn 3 or
+use its ↺ability. Either way,
+it's a super creature!
+#### 14F060:205 @14D6BC term=FC
+　　　　  ☹Surling Hug{K29D}
+Aizen's Set 5 deck.
+A light deck, but super offensive!
+It has few blockers. Tap your foe's
+creatures with Screaming
+Sunburst and attack all at once!
+Get rid of pesky creatures with
+fire spells!
+#### 14F060:206 @14D74C term=FC
+　　　　　  ☹Heat Up{K29D}
+Aizen's Set 6 deck.
+Another aggressive light deck. Its
+main creatures are the Initiates,
+powered up in Set 6! Tap your
+foe's creatures with Miele or
+Craze Valkyrie and attack!
+#### 14F060:207 @14D7D9 term=FC
+　　　　　☹Jami Guilty{K29D}
+Jamira's Set 1 deck.
+Bounce creatures, destroy them,
+make your foe discard...
+Keep getting in your foe's way
+until they're fed up, then
+slowly attack with Aqua Knight,
+which returns to your hand!
+#### 14F060:208 @14D875 term=FC
+　　　　 ☹Hand Jammer{K29D}
+Jamira's Set 2 deck.
+Early on, don't attack yourself.
+Instead, control everything
+your foe does.
+Once your foe is totally worn out,
+finish with Gatling Skyterror!
+When you use Lost Soul
+decides who wins!
+#### 14F060:209 @14D914 term=FC
+　　　　 ☹Deck Jammer{K29D}
+Jamira's Set 3 deck.
+It wins when your foe's deck runs
+out! Keep destroying creatures
+and wait for their deck to empty.
+Even if you get a chance, never
+attack your foe's shields yourself.
+#### 14F060:210 @14D9A3 term=FC
+　　　　☹Hydro Jammer{K29D}
+Jamira's Set 4 deck.
+Line up light and darkness
+creatures, then Hydro Hurricane!
+Once it lands, you're in control.
+Your foe shouldn't be able to
+do a thing. Finish with Ballom!
+#### 14F060:211 @14DA23 term=FC
+　　　　☹Deck Jammer 2{K29D}
+Jamira's Set 5 deck.
+The deck-out deck returns!
+When decking your foe won't win,
+go for the win all at once
+with your secret weapon,
+Death Cruzer! If Damudo is out
+when you summon Death Cruzer,
+it can take enemy creatures too!
+#### 14F060:212 @14DACA term=FC
+　　　　 ☹Jamira Death{K29D}
+Jamira's Set 6 deck.
+This time the target is your
+foe's mana! Boost your mana
+on turn 2 with Essence Elf
+or Faerie Life, then wreck
+the foe's mana zone from turn 3!
+#### 14F060:213 @14DB4C term=FC
+　　　　  ☹Unblockable{K29D}
+Toru's Set 1 deck.
+Defend with blockers while you
+chip away with creatures
+that can't be blocked.
+In the Set 1 environment,
+blockers are very strong!
+#### 14F060:214 @14DBBF term=FC
+　　　　 ☹Crystal Blue{K29D}
+Toru's Set 2 deck.
+A pure water deck that makes the
+most of water evolution creatures!
+With creatures in the battle zone,
+keep bouncing foes with
+Spiral Gate and Corile!
+#### 14F060:215 @14DC54 term=FC
+　　　　☹The Leviathan{K29D}
+Toru's Set 3 deck.
+The moment Legendary Bynor is
+summoned, none of your creatures
+can be blocked! The key is whether
+you can safely evolve into
+Legendary Bynor.
+#### 14F060:216 @14DCD1 term=FC
+　　　　  ☹Razor Edge{K29D}
+Toru's Set 4 deck.
+Water's Liquid People backed
+up by light cards!
+Draw tons of cards
+with Mist Rias!
+#### 14F060:217 @14DD2F term=FC
+　　　　  ☹Hand Hoser{K29D}
+Toru's Set 5 deck.
+A deck of draw, bounce, and making
+your foe discard! Keep bouncing
+your foe's creatures, then make
+them discard it all at once with
+Lost Soul!
+#### 14F060:218 @14DDA0 term=FC
+　　　　 ☹Sharp Reaper{K29D}
+Toru's Set 6 deck.
+Water's bounce plus fire's speed!
+Open gaps with bounce, then
+charge in with speed attackers!
+The creatures are all small, but
+your foe's big guys and blockers
+are no problem once bounced!
+#### 14F060:219 @14DE3C term=FC
+　　　　☹Bug Bug Army{K29D}
+Kabutomaru's Set 1 deck.
+A pure nature deck overflowing
+with mana and creatures!
+Build up mana and go big!
+#### 14F060:220 @14DE97 term=FC
+　　　  ☹Bug Bug Corps{K29D}
+Kabutomaru's Set 2 deck.
+Nature's already-huge creatures
+get even stronger by evolving!
+Even expensive creatures
+are easy to summon
+with Elf-X around!
+#### 14F060:221 @14DF16 term=FC
+　　　  ☹Bug Bug Minion{K29D}
+Kabutomaru's Set 3 deck.
+Set 3's theme is single-color
+decks! In this pure nature deck,
+Dash-Horn is always a
+7000-power Double Breaker!
+#### 14F060:222 @14DF89 term=FC
+　　　  ☹Bug Bug Legion{K29D}
+Kabutomaru's Set 4 deck.
+Your hand tends to run low,
+so refill it with Mist Rias.
+In the late game, use the
+Terahorn and Niofa combo to
+line up creatures all at once!
+#### 14F060:223 @14E001 term=FC
+　　　　☹Bug Bug Horde{K29D}
+Kabutomaru's Set 5 deck.
+Creatures beaten early return
+as mana with Enchanted Soil!
+Stars: Ambush Scorpion and
+Obsidian Scarab, back from mana
+when they're destroyed!
+#### 14F060:224 @14E08A term=FC
+　　　　　☹Bug Swarm{K29D}
+Kabutomaru's Set 6 deck.
+Super-fast mana boosting with
+Faerie Life and Enchanted Soil!
+Plus, Forbidding Totem
+throws off your foe's
+attack math!
+#### 14F060:225 @14E0F9 term=FC
+　　　　　☹Reku Horn{K29D}
+Rekuta's Set 1 deck.
+None of its cards are
+all that strong,
+but its mana curve is smooth.
+Check the mana curve on
+the Deck Balance screen!
+#### 14F060:226 @14E16B term=FC
+　　　　　☹Reku Trico{K29D}
+Rekuta's Set 2 deck.
+Use light creatures that fetch
+spells from your deck or grave
+when summoned or attacking,
+and reuse the same spell!
+#### 14F060:227 @14E1E6 term=FC
+　　　　  ☹Reku Landes{K29D}
+Rekuta's Set 3 deck.
+Fight while destroying your foe's
+mana! If you can summon Bolzard
+Dragon, you should win easily!
+Use Kipo and Bombersaur to go
+for creature trades aggressively.
+#### 14F060:228 @14E272 term=FC
+　　　　☹Shield Keeper{K29D}
+Rekuta's Set 4 deck.
+Your own shields come first! Fight
+while planting Shield Triggers.
+Plant all your Shield Trigger
+creatures in your shields if you
+can, and let your foe summon them!
+#### 14F060:229 @14E2FC term=FC
+　　　　　☹King Fatty{K29D}
+Rekuta's Set 5 deck.
+Speed up your mana big-time
+and summon big creatures!
+Once King Tsunami is summoned,
+your foe can't do a thing!
+#### 14F060:230 @14E36C term=FC
+　　　　　☹Mixed Evo{K29D}
+Rekuta's Set 6 deck.
+Innocent Hunter can evolve into all
+kinds of evolution creatures!
+Use Dimension Gate to fetch the
+evolution creature that fits
+the battle zone situation!
+#### 14F060:231 @14E3FE term=FC
+　　　　 ☹Dragon Rush{K29D}
+Sayuki's Set 6 deck.
+A dragon barrage deck!
+With 1 Cocco Lupia out, 7-mana
+dragons cost 5! With 2, you can
+summon them for just 3 mana!
+Above all, use Dimension Gate
+to go find Cocco Lupia!
+#### 14F060:232 @14E495 term=FC
+　　　　　☹Blue Spark{K29D}
+Fuayu's Set 6 deck.
+A water deck that's even
+faster than fire!
+Plus, with Holy Awe,
+its defense is rock-solid!
+#### 14F060:233 @14E4F7 term=FC
+　　　　 ☹Gaiman Turbo{K29D}
+P-chan's Set 6 deck.
+Ultra Mantis added to Turbo Land
+as a new finisher.
+A Double Breaker that can hardly
+be blocked is very powerful!
+#### 14F060:234 @14E565 term=FC
+　　　　　☹Aqua Soul{K29D}
+Ota Q's Set 6 deck.
+A water speed deck backed up by
+darkness cards!
+Cast Lost Soul right on turn 7!
+Bloody Squito is there to
+deal with your foe's Astral Reef.
+#### 14F060:235 @14E5EB term=FC
+　　　　　☹Turbo Lost{K29D}
+Root's Set 6 deck.
+Set up creatures while quickly
+building mana, then cast
+Lost Soul!
+Once Lost Soul hits, your foe
+can hardly do anything!
+#### 14F060:236 @14E669 term=FC
+　　　　  ☹Snow White{K29D}
+Hakuoh's Highlander deck.
+A light and water Highlander deck.
+Blockers are usually easy to
+deal with, but not in Highlander,
+since you only get 1 of each
+answer card!
+#### 14F060:237 @14E6E4 term=FC
+　　　　　　☹Eclipse{K29D}
+Aizen's Highlander deck.
+A mostly darkness Highlander
+deck. Every card is a single copy,
+so Crystal Memory is very
+powerful. You can always put the
+best card into your hand!
+#### 14F060:238 @14E769 term=FC
+　　　　　 ☹Fireworks{K29D}
+Mikuni's Highlander deck.
+In Highlander, it's easy to gather
+small creatures of the same type,
+so speed decks are strong too!
+#### 14F060:239 @14E7CA term=FC
+　　　　 ☹Heath Keeper{K29D}
+Hakuoh's Full Common deck.
+Stop your foe with light blockers,
+then use Miele's and Kolon's
+abilities to take out enemy
+creatures one by one.
+At the end, finish with
+Gestuchar's Double Breaker!
+#### 14F060:240 @14E84E term=FC
+　　　　　 ☹Mark Out{K29D}
+Aizen's Full Common deck.
+A pure darkness Full Common
+deck. Shadow Moon was actually a
+common card all along! Power up
+your creatures and crush your foe
+all at once!
+#### 14F060:241 @14E8CA term=FC
+　　　　　  ☹Verdant{K29D}
+Mikuni's Full Common deck.
+A pure nature Full Common deck.
+Good old Dash-Horn is
+actually a common card too.
+A 7000-power Double Breaker
+is hard to stop!
+#### 14F060:242 @14E944 term=FC
+　　　　　☹Star Light{K29D}
+Hakuoh's Set 6 Limited deck.
+An Initiate deck, powered up
+in Set 6.
+Use Aeropica and Chen Treg to
+force open gaps in your foe,
+then charge in with
+Craze Valkyrie!
+#### 14F060:243 @14E9C4 term=FC
+　　　　　　☹Enigma{K29D}
+Aizen's Set 6 Limited deck.
+It's packed with powerful
+creatures that have
+weaknesses in exchange.
+Play carefully!
+#### 14F060:244 @14EA2B term=FC
+　　　　  ☹Fresh Meat{K29D}
+Mikuni's Set 6 Limited deck.
+Refill creatures from your deck
+with Charmilia while you
+attack hard!
+If you can't cast Crisis Boulder
+by turn 5, put it in your
+mana zone.
+#### 14F060:245 @14EAAB term=FC
+　　　　　　 ☹CWC{K29D}
+A Set 1 deck.
+Attack with small creatures while
+removing your foe's blockers with
+spells! If enemy blockers line up
+in the battle zone, blow them all
+away with Scarlet Skyterror.
+#### 14F060:246 @14EB33 term=FC
+　　　　　 ☹Evo Rush{K29D}
+A Set 2 deck.
+An evolution creature deck with
+2 races: Humanoid, Liquid People.
+Collecting the cards is tough,
+but its strength is guaranteed!
+#### 14F060:247 @14EBA5 term=FC
+　　　　　☹TT Ver.T{K29D}
+A Set 3 deck.
+Trigger Turbo with Phal Eega
+added. When Trigger Turbo decks
+face off, it comes down to who
+plants more Shield Triggers.
+Phal Eega returns a spell you've
+already used
+to your hand!
+#### 14F060:248 @14EC35 term=FC
+　　　　 ☹Reef Blaster{K29D}
+A Set 4 deck.
+The classic fire/water speed
+deck. Line up small creatures, then
+discard the hand you grew with
+Astral Reef for Mega Detonator!
+#### 14F060:249 @14ECA1 term=FC
+　　　　　　☹Wyvern{K29D}
+A Set 5 deck.
+It destroys your foe's creatures
+and hand while grinding down
+their shields! Attack with Horrid
+Worm, and breaking shields won't
+grow your foe's hand!
+#### 14F060:250 @14ED20 term=FC
+　　　　  ☹Library Out{K29D}
+A Set 6 deck.
+Keep destroying enemy creatures
+and win when your foe's deck runs
+out! There are only 2 copies of the
+key card, Hell Slash, so if one
+goes to mana early on, use Mana
+Nexus to put it in your shields.
+#### 14F060:251 @14EDBA term=FC
+　　　　　　☹Igniter{K29D}
+A Set 6 deck.
+A fire and nature speed deck.
+Hit hard with evolution creatures!
+Pick the right moment
+to use Brutal Charge.
+#### 14F060:252 @14EE24 term=FC
+　　　　　 ☹Trickster{K29D}
+A Set 6 deck.
+A water and darkness trick deck.
+Grow your own hand with Astral
+Reef while making your foe discard
+with Ghost Touch! Once your
+foe's hand is empty, Horrid Worm
+and Spiral Gate make a combo!
+#### 14F060:253 @14EEC4 term=FC
+　　　　　 ☹Detonator{K29D}
+A Set 6 deck.
+A ruthless darkness and fire deck.
+Swap used-up small creatures for
+cards: Wicked Soul Reincarnation!
+If your foe has lots of small ones,
+send Damudo to the graveyard
+with Rothus or that same spell.
+#### 14F060:254 @14EF5C term=FC
+　　　　　  ☹Delirium{K29D}
+A Set 6 deck.
+Big nature creatures backed up
+by darkness spells.
+Late in the game, turn leftover
+mana into cards with Darkpact.
+#### 14F060:255 @14EFCE term=FC
+　　　　  ☹Full Bouncy{K29D}
+A Set 6 deck.
+A pure water bounce deck.
+Just keep on returning
+enemy creatures to their hand.
+Use Aeropica to return your own
+Corile to your hand, and you can
+lock down your foe's hand!

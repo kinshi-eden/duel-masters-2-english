@@ -1,0 +1,92 @@
+#### 12908C:000 @128E40 term=FC
+King Aquakamui
+#### 12908C:001 @128E4C term=FC
+Astral Reef
+#### 12908C:002 @128E56 term=FC
+Smile Angler
+#### 12908C:003 @128E62 term=FC
+Aquan
+#### 12908C:004 @128E67 term=FC
+Hydro Hurricane
+#### 12908C:005 @128E73 term=FC
+Hunter Cluster
+#### 12908C:006 @128E7E term=FC
+Keeper of the Sunlit Abyss
+#### 12908C:007 @128E88 term=FC
+Aqua Jolter
+#### 12908C:008 @128E94 term=FC
+Marine Flower
+#### 12908C:009 @128E9D term=FC
+Clone Factory
+#### 12908C:010 @128EA9 term=FC
+Ballom<nl2>Master of Death
+#### 12908C:011 @128EB5 term=FC
+Trox<nl2>General of Destruction
+#### 12908C:012 @128EC5 term=FC
+Gregoria<nl2>Princess of War
+#### 12908C:013 @128ED2 term=FC
+Photocide<nl2>Lord of the Wastes
+#### 12908C:014 @128EE5 term=FC
+Chains of Sacrifice
+#### 12908C:015 @128EED term=FC
+Volcano Smog<nl2>Deceptive Shade
+#### 12908C:016 @128EFC term=FC
+Mongrel Man
+#### 12908C:017 @128F01 term=FC
+Locomotiver
+#### 12908C:018 @128F08 term=FC
+Gigabolver
+#### 12908C:019 @128F10 term=FC
+Soul Gulp
+#### 12908C:020 @128F19 term=FC
+Gregorian Worm
+#### 12908C:021 @128F2C term=FC
+Shadow Moon<nl2>Cursed Shade
+#### 12908C:022 @128F3D term=FC
+Skeleton Thief<nl2>the Revealer
+#### 12908C:023 @128F50 term=FC
+Purple Piercer
+#### 12908C:024 @128F5C term=FC
+Darkpact
+#### 12908C:025 @128F66 term=FC
+Galklife Dragon
+#### 12908C:026 @128F74 term=FC
+Doboulgyser<nl2>Giant Rock Beast
+#### 12908C:027 @128F88 term=FC
+Chaotic Skyterror
+#### 12908C:028 @128F96 term=FC
+Magmarex
+#### 12908C:029 @128FA0 term=FC
+Mega Detonator
+#### 12908C:030 @128FAA term=FC
+Missile Boy
+#### 12908C:031 @128FBC term=FC
+Sword of Malevolent Death
+#### 12908C:032 @128FC7 term=FC
+Pippie Kuppie
+#### 12908C:033 @128FD3 term=FC
+Blasto<nl2>Explosive Soldier
+#### 12908C:034 @128FE6 term=FC
+Kamikaze<nl2>Chainsaw Warrior
+#### 12908C:035 @128FF3 term=FC
+Niofa<nl2>Horned Protector
+#### 12908C:036 @128FFF term=FC
+Supporting Tulip
+#### 12908C:037 @12900B term=FC
+Ancient Giant
+#### 12908C:038 @129024 term=FC
+Mystic Inscription
+#### 12908C:039 @12902F term=FC
+Sword of Benevolent Life
+#### 12908C:040 @129039 term=FC
+Three-Eyed Dragonfly
+#### 12908C:041 @12904B term=FC
+Dew Mushroom
+#### 12908C:042 @129052 term=FC
+Cannon Shell
+#### 12908C:043 @12905B term=FC
+Exploding Cactus
+#### 12908C:044 @129065 term=FC
+Torcon
+#### 12908C:045 @129078 term=FC
+Syrius<nl2>Firmament Elemental

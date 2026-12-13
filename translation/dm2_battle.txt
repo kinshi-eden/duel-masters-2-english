@@ -1,0 +1,394 @@
+# Duel Masters 2: battle prompts 144F7C / 134680 (DM2 wording of DM3's 1C53C0 / 1B4A0C; drafts from DM3, checked)
+#### 134680:009
+Gigazald's ability makes
+your opponent discard.
+#### 134680:012
+Cosmogold's ↺ability returns
+a spell from mana to hand.
+#### 134680:015
+Aeropica's ↺ability returns
+a creature to the hand.
+#### 134680:020
+Grim Soul's ↺ability returns
+a Darkness creature to hand.
+#### 134680:024
+Charmilia's ↺ability puts a
+creature from deck into hand.
+#### 134680:034
+Choose a Giant Insect from the
+deck and put it into the hand.
+#### 134680:035
+Choose creatures to return
+from the graveyard to the hand.
+#### 134680:038
+Shuffle your hand into your deck,
+then draw that many cards.
+#### 134680:039
+Choose your creatures to return
+from the battle zone to hand.
+#### 134680:040
+Choose <CMD 07> opposing creatures to
+return from the battle zone to hand.
+#### 134680:042
+For Daidalos's attack/↺ability,
+1 creature was destroyed.
+#### 134680:050
+Search your deck for 1 Armored
+Dragon and put it into your hand.
+#### 134680:051
+Each player puts the top 2 cards of
+their deck into shields face down.
+#### 134680:052
+Add any number of cards to shields,
+then put as many shields in hand.
+#### 134680:055
+Choose up to 3 cards in your
+graveyard; return them to your deck.
+#### 134680:056
+Returned <CMD 07> card(s) from
+the graveyard to the deck.
+#### 134680:057
+Choose mana to pay the cost.
+A: choose  R: confirm
+#### 134680:058
+You can check the cards.
+R Button: go back
+#### 134680:059
+You don't have
+the mana you need.
+#### 144F7C:005
+<CMD 0A>
+summoned <CMD 0B>!
+#### 144F7C:006
+<CMD 0A>
+used <CMD 0B>!
+#### 144F7C:016
+<CMD 0A> went from
+the shields to the hand.<wait>
+<CMD 0A>'s Shield Trigger
+{@}Use{@}Don't use<CMD 2C 03 02 0C 02>
+#### 144F7C:017
+<CMD 0A>
+Shield Trigger activated!
+#### 144F7C:022
+Rock-paper-scissors decides
+who goes first.
+#### 144F7C:028
+Put <CMD 0A> into mana.
+B Button: cancel<F7>Choose mana for the cost.
+A: choose  START: confirm
+#### 144F7C:029
+Choose mana to pay the cost.
+A: choose  START: confirm
+#### 144F7C:036
+<CMD 0A> returned from
+the graveyard to the hand.
+#### 144F7C:037
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:038
+Put <CMD 0A> from the
+graveyard into the shields.
+#### 144F7C:039
+Discard 1 card from your hand to
+return Gigastand to your hand.
+#### 144F7C:040
+Discarded <CMD 0A> and returned
+Gigastand to your hand.
+#### 144F7C:043
+Return <CMD 0A> to the hand?
+{@}Return{@}Don't<CMD 2C 03 02 0C 02>
+#### 144F7C:044
+<CMD 0A> returned from
+the graveyard to the hand.
+#### 144F7C:045
+Return a creature from your
+mana zone to your hand.
+#### 144F7C:046
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:047
+Draw a card? Deck: <CMD 07>
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 144F7C:050
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 144F7C:056
+Choose up to <CMD 07> creatures in the
+battle zone; return them to hand.
+#### 144F7C:057
+Choose a card from your deck
+and put it into your hand.
+#### 144F7C:058
+Put a card from your deck
+into your hand.
+#### 144F7C:062
+Choose 1 creature in the battle
+zone and return it to the hand.
+#### 144F7C:064
+Choose 1 creature in your
+graveyard; return it to your hand.
+#### 144F7C:065
+You can check the cards.
+START: go back
+#### 144F7C:067
+Returned <CMD 0A> from
+the graveyard to the hand.
+#### 144F7C:069
+Choose 1 card face down from your
+opponent's hand; discard it.
+#### 144F7C:079
+Put the top 2 cards of the deck
+into the mana zone.
+#### 144F7C:080
+Choose a creature from your
+deck and put it into your hand.
+#### 144F7C:081
+Put <CMD 0A> from the deck
+into the hand.
+#### 144F7C:082
+Search your deck for 1 spell
+and put it into your hand.
+#### 144F7C:085
+Discarded the whole hand.
+#### 144F7C:087
+Destroyed all creatures
+with power 2000 or less.
+#### 144F7C:091
+Choose 1 spell in your mana zone
+and return it to your hand.
+#### 144F7C:092
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:093
+Choose 1 card in your mana zone
+and return it to your hand.
+#### 144F7C:096
+Reveal the top 4 cards of the deck;
+put all Water cards into your hand.
+#### 144F7C:097
+Put the Water cards into the hand.
+#### 144F7C:099
+Choose any number of your shields
+and put them into your hand.
+#### 144F7C:101
+Put <CMD 07> card(s) from
+the shields into the hand.
+#### 144F7C:103
+Choose 1 creature in your mana zone
+to return to your hand.
+#### 144F7C:105
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 144F7C:107
+Put the shield <CMD 0A>
+into the graveyard.
+#### 144F7C:113
+Choose 1 creature of cost 6 or more
+in your mana zone; return it to hand.
+#### 144F7C:116
+Returned the opponent's creatures
+and mana cards to the hand.
+#### 144F7C:117
+Choose up to <CMD 07> cards in your
+mana zone; return them to hand.
+#### 144F7C:120
+Your opponent discards
+their whole hand.
+#### 144F7C:122
+Choose <CMD 07> card(s) from
+your hand to discard.
+#### 144F7C:127
+Added the top <CMD 07> card(s)
+of the deck to the shields.
+#### 144F7C:129
+Put the card on top
+of the deck.
+#### 144F7C:139
+Choose a spell from your deck
+and put it into your hand.
+#### 144F7C:141
+Choose up to <CMD 07> cards in the
+mana zone; return them to hand.
+#### 144F7C:143
+Return all creatures with power
+2000 or less to their hands.
+#### 144F7C:144
+Choose 1 creature in the battle
+zone and return it to the hand.
+#### 144F7C:145
+Destroy all creatures with
+power 3000 or less.
+#### 144F7C:146
+Choose up to <CMD 07> creatures in
+your graveyard; return them to hand.
+#### 144F7C:147
+Returned the creatures from
+the graveyard to the hand.
+#### 144F7C:151
+Choose 1 of your creatures in
+the battle zone to destroy.
+#### 144F7C:152
+Choose 1 card face down from your
+opponent's hand; discard it.
+#### 144F7C:153
+Destroy all creatures
+that have Blocker.
+#### 144F7C:154
+Choose <CMD 07> card(s) in your mana
+zone; put them in the graveyard.
+#### 144F7C:155
+Each player chooses 1 of their
+own creatures to destroy.
+#### 144F7C:162
+Put the top card of the deck
+into the mana zone.
+#### 144F7C:163
+Choose 1 spell in your graveyard
+and return it to your hand.
+#### 144F7C:164
+Tap all opposing creatures
+that have Blocker.
+#### 144F7C:165
+Return all creatures that have
+Blocker to their owners' hands.
+#### 144F7C:166
+Choose 1 opposing creature and put
+it on top of its owner's deck.
+#### 144F7C:169
+Put the top 2 cards of the deck
+into the mana zone.
+#### 144F7C:171
+Search your deck for 1 creature
+and put it into your hand.
+#### 144F7C:172
+Choose 1 spell in your mana zone
+and return it to your hand.
+#### 144F7C:173
+Each player chooses <CMD 07> of their
+mana cards; return them to hand.
+#### 144F7C:174
+Add 1 card from your hand to your
+shields; put 1 shield into your hand.
+#### 144F7C:176
+Choose 1 of your shields
+and put it into your hand.
+#### 144F7C:177
+Put the top card of 1 opposing
+evolution creature in the graveyard.
+#### 144F7C:178
+Choose up to <CMD 07> opposing creatures
+in the battle zone and tap them.
+#### 144F7C:179
+Return Angel C. and Demon C.
+from your graveyard to your hand.
+#### 144F7C:180
+Returned Angel C. and Demon C.
+from the graveyard to the hand.
+#### 144F7C:181
+Reveal the top 5 cards; put the
+Light and Darkness cards into hand.
+#### 144F7C:182
+Put the Light and Darkness cards
+into the hand.
+#### 144F7C:183
+Destroy all creatures
+except Darkness creatures.
+#### 144F7C:184
+Choose <CMD 07> card(s) from your
+opponent's hand; discard them.
+#### 144F7C:185
+Choose 1 Living Dead in your
+graveyard; return it to your hand.
+#### 144F7C:186
+Destroy all Light creatures
+with power 4000 or less.
+#### 144F7C:188
+Destroy all creatures
+with power 1000.
+#### 144F7C:189
+Search your deck for 1 Nature
+creature; put it into your hand.
+#### 144F7C:192
+Look at 1 of your opponent's shields.
+#### 144F7C:193
+Return 1 Fire or Nature creature
+in the battle zone to the hand.
+#### 144F7C:196
+Choose 1 creature in your graveyard
+and return it to your hand.
+#### 144F7C:197
+Put the top card of the deck
+into the mana zone.
+#### 144F7C:198
+Choose 1 Light spell in your
+graveyard; return it to your hand.
+#### 144F7C:200
+Choose 1 creature with power 2000
+or less; return it to the hand.
+#### 144F7C:201
+Search your deck for 1 Water
+card and put it into your hand.
+#### 144F7C:202
+Choose 1 Darkness creature in your
+graveyard; return it to your hand.
+#### 144F7C:206
+Return all creatures in your
+mana zone to your hand.
+#### 144F7C:209
+Choose 1 card in your opponent's
+mana zone; return it to their hand.
+#### 144F7C:213
+Draw a card with <CMD 0A>?
+{@}Yes{@}No   Deck: <CMD 07><CMD 17 00 02 06 02>
+#### 144F7C:216
+Check the cards that
+were turned face up.
+#### 144F7C:217
+Decide the order in which the
+creatures go to the graveyard.
+#### 144F7C:218
+Decide the order in which the
+creatures go on top of the deck.
+#### 144F7C:225
+Return <CMD 0A>?
+{@}Yes{@}No<CMD 2C 03 02 0C 02>
+#### 144F7C:226
+<CMD 0A> returned from the
+graveyard to the mana zone.
+#### 144F7C:229
+Damudo's ability destroys all
+creatures with power 3000 or less.
+#### 144F7C:230
+Damudo's ability destroyed all
+creatures with power 3000 or less.
+#### 144F7C:237
+<CMD 0A>'s ability breaks
+1 shield.
+#### 144F7C:238
+Put a creature from the
+deck into the hand.
+#### 144F7C:243
+Put a spell from the
+deck into the hand.
+#### 144F7C:244
+Returned a Survivor creature
+from the graveyard to the hand.
+#### 144F7C:245
+Put a Survivor creature
+from the deck into the hand.
+#### 144F7C:246
+Choose a Survivor creature to
+return from graveyard to hand.
+#### 144F7C:248
+Reveal the top card of the deck; if
+it's a Survivor, put it into hand.
+#### 144F7C:252
+Return all other creatures
+to their owners' hands.
+#### 144F7C:253
+Destroy all of your creatures
+in the battle zone.
+#### 144F7C:255
+Both players shuffled their hands
+into their decks and drew that many.

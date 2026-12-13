@@ -1,0 +1,342 @@
+#### 154388:000
+Choose the strength with the
++Pad, then confirm with A.
+#### 154388:001
+Is this strength OK?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 154388:002
+Welcome to the Duel Temple...<wait>
+So you are the youngster who
+wishes to challenge the Four Elites?<wait>
+Only the chosen may
+enter this place.<wait>
+I cannot simply let
+an outsider in.<wait>
+If you can answer
+the questions I ask,<wait>
+I will allow you to challenge
+the Four Elites.<wait>
+Are you ready?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 154388:003
+What, you're back again?
+You don't give up, do you?<wait>
+If you can answer
+the questions I ask,<wait>
+I will allow you to challenge
+the Four Elites.<wait>
+#### 154388:004
+Here we go.
+First question.<wait>
+You know that the world of DM
+has several civilizations?<wait>
+How many civilizations are there?
+{@}3{@}4{@}5<CMD 06 03 02 09 02 0F 02>
+#### 154388:005
+Hm, correct!
+Now, the second question.<wait>
+When a creature's attack
+breaks a shield,<wait>
+where does it go for its owner?
+{@}Hand{@}Grave{@}Mana zone<CMD 06 03 02 09 02 0F 02>
+#### 154388:006
+Hmm, correct.
+You're not bad at all.<wait>
+Now, the final question!<wait>
+You know that a dueling deck
+is built with 40 cards?<wait>
+Then how many cards with
+the same name can one deck<wait>
+hold at most?
+{@}2{@}3{@}4<CMD 06 03 02 09 02 0F 02>
+#### 154388:007
+Wrong!<wait>
+With so little knowledge,
+I can't let you into the Temple.<wait>
+If you choose Options
+at the DM Center,<wait>
+you can learn all about
+Duel Masters.<wait>
+Study there,
+then come back.
+#### 154388:008
+Hm, all correct!<wait>
+It seems you do know
+a thing or two.<wait>
+I see you have
+a deck of sorts...<wait>
+But with that deck as it is,
+you can't beat the Four Elites.<wait>
+I'll share a few
+of my cards with you.<wait>
+Tune your deck with these and
+it might become a decent one.<wait>
+And take this as well.
+Here.<wait>
+A GBA original card!<wait>
+Heh heh heh... I wonder if
+you can master it?
+#### 154388:009
+Got Galberius Dragon
+and lots of other cards!<wait>
+#### 154388:010
+Challenging the Four Elites...
+What a reckless child.<wait>
+Well, do your best.
+#### 154388:011
+A knockout series against
+the Four Elites of the Temple.
+#### 154388:012
+You will challenge the Four Elites?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 154388:013
+Very well. Go on inside.
+#### 154388:014
+You can't duel
+without a deck.<wait>
+Come back once you
+have a 40-card deck.
+#### 154388:016
+Round <CMD 0B> VS <CMD 0A>
+Duel start!
+#### 154388:017
+Beat <CMD 0A>!
+#### 154388:019
+Keep going?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 154388:020
+Too bad! Out in round <CMD 0B>!
+#### 154388:021
+Hm. You are still no match
+for the Four Elites, it seems.<wait>
+Come back any time you
+want to challenge them again.
+#### 154388:022
+The Four Elites lost to the likes
+of you... What a useless bunch.<wait>
+I watched every one of your
+duels against the Four Elites.<wait>
+You beat them at the Temple
+and now you're full of yourself,<wait>
+but frankly, your dueling
+is nothing but amateurish.<wait>
+If that stings, win the Arena
+and try to beat me there.
+#### 154388:023
+Lord Hakuoh may say so, but...<wait>
+beating all of the Four Elites
+takes real skill.<wait>
+You might even be able
+to stand up to Lord Hakuoh.<wait>
+Lord Hakuoh has grown
+too strong...<wait>
+I want you to use your strength
+to open his eyes...<wait>
+Now go! Lord Hakuoh awaits you
+in the final of the Arena!<wait>
+Once you have grown strong enough,
+come back here again.
+#### 154388:024
+Duel the Four Elites
+at the Temple!
+#### 154388:025
+Change how strong your rivals are.
+Current setting: <CMD 0A>
+#### 154388:026
+Weak
+#### 154388:027
+Normal
+#### 154388:028
+Strong
+#### 154388:032
+I couldn't have lost...
+Why... Why did I lose...<wait>
+I gave up everything and
+devoted myself to dueling...<wait>
+Is it... still not enough...<wait>
+#### 154388:033
+Hi, <CMD 0A>.<wait>
+After I lost to you,
+I did a lot of thinking.<wait>
+And I figured it out!<wait>
+The most important thing
+is to enjoy dueling!<wait>
+Come on, let's
+have fun dueling!
+#### 154388:034
+That's <CMD 0A> for you.
+I'm no match for you after all.<wait>
+I lost the duel, but
+somehow I feel refreshed.<wait>
+But next time, I won't lose!<wait>
+Oh right, from the next Arena on,
+we can use Set 2.<wait>
+I wonder what cards Set 2
+will add... I can't wait.<wait>
+By the next Arena, I'll have a
+deck that won't lose to you!<wait>
+That was fun.
+Let's duel again sometime!
+#### 154388:035
+This time I win!<wait>
+Oh right, from the next Arena on,
+we can use Set 2.<wait>
+I wonder what cards Set 2
+will add... I can't wait.<wait>
+That was fun.
+Let's duel again sometime!
+#### 154388:036
+To be safe, I'll explain the
+rules of Duel Masters to you.<wait>
+If you don't want to hear them,
+press START to move on.
+#### 154388:038
+Hmph! To think you'd defeat me...
+Well done!
+#### 154388:040
+Next up, it's me, Mimi!
+I'm not gonna lose!
+#### 154388:049
+You........
+You're the strongest one?<wait>
+Then you must disappear...
+Right here, right now!<wait>
+My mission is to wipe out
+every duelist...<wait>
+Now, set your deck
+and let's begin...<wait>
+Hurry........
+I want your cards!
+#### 154388:050
+You........
+You lost to me,<wait>
+and you still haven't learned?
+You're still dueling........<wait>
+Pathetic........
+Truly pathetic.<wait>
+I despise duelists!
+I'll crush you right now!
+#### 154388:054
+Well, well, if it isn't the
+sorry champ I beat so badly.<wait>
+Still dueling,
+are you?<wait>
+Being so stubborn is
+not very wise, you know...<wait>
+Very well, let me teach you
+another painful lesson.
+#### 154388:069
+First, let me explain
+the duel table.<wait>
+#### 154388:070
+At the very bottom is your hand.
+Each player starts the game<wait>
+with a hand
+of 5 cards.<wait>
+Only you can see
+your own hand.<F6>
+#### 154388:071
+This is your mana zone,<wait>
+where you make mana, the energy
+for using cards.<wait>
+Cards here are placed
+upside down.<F6>
+#### 154388:072
+These face-down cards are the
+shields that protect you.<wait>
+You can't look inside shields,
+not even your own.<wait>
+You start with
+5 shields.<wait>
+Once they're all broken, a direct
+attack on you means you lose!<F6>
+#### 154388:073
+This is the battle zone.<wait>
+Creatures are summoned here
+and fight for you!<wait>
+Opposing creatures go at the top,
+your creatures at the bottom.<F6>
+#### 154388:074
+These are your opponent's shields.
+Break all of them<wait>
+and attack your opponent
+directly to win!<F6>
+#### 154388:077
+The current step
+is shown here.<wait>
+When the panel is red,
+it's your opponent's turn.<wait>
+When the panel is blue,
+it's your turn.<F6>
+#### 154388:133
+Hi! Lately I've finally
+started winning a little,<wait>
+and dueling is getting
+more and more fun.<wait>
+Hey, hey, wanna see how
+much stronger I've gotten?<wait>
+I'm feeling pretty confident!
+{@}All right{@}Pass<CMD 17 03 02 0C 02>
+#### 154388:138
+Hey, hey, have you seen
+Rekuta around here?<wait>
+That's weird...
+He promised we'd<wait>
+practice dueling
+together here...<wait>
+When I find him, he's in
+for a serious scolding.<wait>
+Hey, if you're free,
+why not duel with me?<wait>
+For a change, with me, okay?
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 154388:145
+Ugh!
+To think you'd beat me...
+#### 154388:148
+I've missed you,
+<CMD 0A>...<wait>
+I'll crush you
+with my own hands.<wait>
+I'll make you regret
+ever being a duelist.<wait>
+Now, let's begin...
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 154388:150
+......................
+#### 154388:199
+Losing to Rekuta is
+super frustrating.<wait>
+Won't you teach me
+some dueling tips?<wait>
+I'll beat Rekuta flat
+and show him!
+#### 154388:201
+No way, Rekuta!
+You just beat me, didn't you?
+#### 154388:203
+I'm the one you're teaching!
+#### 154388:207
+Well, if that's how it is,
+I can't count on <CMD 0A>.<wait>
+Let's do this, Rekuta!
+Set your deck!<wait>
+We have to get stronger
+with our own hands!<wait>
+That's what you mean, right,
+<CMD 0A>?
+#### 154388:214
+Yay, I won! ...Wait,
+you went easy on me, didn't you?<wait>
+Thanks. That gave me
+some confidence.<wait>
+See you!
+#### 154388:224
+What's this...
+You lack confidence?<wait>
+If you choose Options
+at the DM Center,<wait>
+you can learn all about
+Duel Masters.<wait>
+Study there,
+then come back.

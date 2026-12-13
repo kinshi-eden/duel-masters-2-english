@@ -1,0 +1,1318 @@
+#### 148B94:000 @14537C term=FC
+Hey, you look pretty tough.<wait>
+C'mon, teach me how
+to duel a little.<wait>
+You're free anyway, right?
+　　　 Sure!　　　No way<CMD 17 03 02 0C 02>
+#### 148B94:001 @1453C3 term=F8
+Tch! What a cheapskate!<wait>
+Whatever. I'll get that wimpy
+four-eyes over there to teach me.<wait>
+Later!
+#### 148B94:002 @1453F6 term=F8
+Dang it!
+Why can't I win!?<wait>
+I thought a simple game like
+this would be a piece of cake...
+#### 148B94:003 @145427 term=F8
+You'll pay for this!
+Next time, I'm NOT gonna lose!
+#### 148B94:004 @145443 term=F8
+Heh heh heh!
+Easy, easy!<wait>
+For a guy like me, a game like
+this is a total cakewalk!
+#### 148B94:005 @145471 term=FC
+Hey!
+Hold it, <CMD 0A>!<wait>
+I still haven't paid you back
+for beating me!<wait>
+I've been studying a ton
+since then!<wait>
+It won't go like last time!<wait>
+Come on, set your deck!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:006 @1454DD term=F8
+Hey, you're running away!?
+That's dirty! Duel me!<wait>
+I'm gonna fight you and win,
+no matter what!
+#### 148B94:007 @145516 term=F8
+Dang it! I lost again!
+Why can't I win!?<wait>
+Up to now, I've beaten every
+game in no time flat!
+#### 148B94:008 @145552 term=F8
+That's it! I'm not quitting
+until I beat you!
+#### 148B94:009 @14556C term=F8
+Huh... You looked tough,
+but you're really nothing special.<wait>
+That Rekuta guy was
+tougher than you.
+#### 148B94:010 @1455AE term=FC
+Ah!
+Found you, <CMD 0A>!<wait>
+This time I'm beating you
+for sure!<wait>
+Come on, set your deck!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:011 @1455EE term=F8
+What, you're running away!?<wait>
+Aha, I get it! You got scared
+of the great Sho, huh?<wait>
+Eh, whatever. Next time we meet,
+you're dueling me for sure!
+#### 148B94:012 @145639 term=F8
+Dang, it's no use...
+I can't see myself winning at all.<wait>
+Where does everybody go
+to practice dueling?<wait>
+What? I can test my skills
+if I enter the Arena?<wait>
+Maybe I'll give the Arena
+a shot too...
+#### 148B94:013 @1456A1 term=F8
+Thanks for teaching me
+all that stuff!<wait>
+I'll get way, way stronger
+before we meet again!
+#### 148B94:014 @1456D1 term=F8
+Heh heh!
+How's that? Give up yet?<wait>
+I've pretty much mastered
+this game already!<wait>
+Now, I'm off to play some soccer!
+#### 148B94:015 @14570F term=FC
+Yo!<wait>
+I've tried out a bunch of stuff
+since then,<wait>
+so I think I can give you a
+real run this time!<wait>
+Duel me!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:016 @14575D term=F8
+What? You in a hurry?
+Sorry for getting in your way.<wait>
+Eh, whatever. Let's duel
+some other time!
+#### 148B94:017 @145794 term=F8
+Grrr!
+Guess I still can't win.<wait>
+I thought I came pretty
+close this time, though.<wait>
+This game sure is deep!
+#### 148B94:018 @1457D5 term=F8
+That was fun!
+Let's duel again sometime!
+#### 148B94:019 @1457EF term=F8
+Yes!
+I beat <CMD 0A>!<wait>
+How about that?
+I've gotten way stronger, huh?<wait>
+At this rate, I'll win the
+Arena too!<wait>
+See ya!
+#### 148B94:020 @145835 term=FC
+Hey! What're you staring
+at my face for!?<wait>
+Hm? Hey, you're
+<CMD 0A>!<wait>
+Don't think you're getting
+home in one piece!<wait>
+Come on, set your deck!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:021 @145899 term=F8
+Tch! Chicken...
+Get lost. You're an eyesore!
+#### 148B94:022 @1458B7 term=F8
+Ugh! Not bad...
+I let my guard down.<wait>
+Dammit! If I'd known,<wait>
+I would've brought
+a real deck!<wait>
+This time, I lose...
+Here, take this!
+#### 148B94:023 @145910 term=F8
+Later!
+#### 148B94:024 @145916 term=F8
+Hyahahahaha!<wait>
+You're weak!
+Frankly, you're small fry!<wait>
+Seeing weaklings like you
+just makes me sick!<wait>
+Now get outta my sight!
+#### 148B94:025 @145957 term=FC
+Hey!
+Hold it, <CMD 0A>!<wait>
+I hear you won the Arena and
+it's gone straight to your head.<wait>
+I'll unmask you for the
+fluke champion you are!<wait>
+Let's duel! Get ready!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:026 @1459CD term=F8
+Tch! Chicken...
+Get lost. You're an eyesore!
+#### 148B94:027 @1459EB term=F8
+Looks like you didn't win
+the Arena by a fluke...<wait>
+Here, take this!
+#### 148B94:028 @145A16 term=F8
+Heh, that was just
+a little warm-up.<wait>
+Next time we meet,
+I'll crush you for real!<wait>
+You'd better be ready!
+Hyahahahahaha!
+#### 148B94:029 @145A55 term=F8
+Looks like you really did win
+by sheer dumb luck...<wait>
+Small fry who win by a fluke
+shouldn't get so full of themselves!<wait>
+Getting my hopes up like that!
+Get lost!
+#### 148B94:030 @145AAA term=FC
+Hey, hold it,
+<CMD 0A>!<wait>
+Before the Arena, I'm gonna
+crush you right here!<wait>
+Get ready!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:031 @145AEC term=F8
+Heh! Don't want me
+seeing your deck?<wait>
+What a coward!
+Get lost!
+#### 148B94:032 @145B1F term=F8
+You're a champion, all right.
+Don't you lose to anybody!<wait>
+'Cause the one who beats you
+is gonna be me!<wait>
+Take this with you.
+#### 148B94:033 @145B62 term=F8
+Next time, I'll beat you!
+You'd better be ready!
+#### 148B94:034 @145B7B term=F8
+Pathetic!
+Did your skills get rusty!?<wait>
+Back to being small fry, huh!
+Hyaahahahahaha!
+#### 148B94:035 @145BB5 term=FC
+Hiii!
+<CMD 0A>, got a minute?<wait>
+If you want, how about
+a duel with me?<wait>
+Mimi wants to duel you♡
+　　　 Okay　　　 Not now<CMD 17 03 02 0C 02>
+#### 148B94:036 @145C05 term=F8
+Awww, you won't play?
+Phooey! And here I found a sucker...<wait>
+I-I mean, I thought I'd get
+to duel with <CMD 0A>!<wait>
+Let's duel some other time.
+Bye-byee!
+#### 148B94:037 @145C57 term=F8
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+No wonder you won
+the Arena!<wait>
+Mimi's totally starstruck!
+Oh, right! I'll give you this.
+#### 148B94:038 @145C9A term=F8
+Mimi won't lose next time!
+See you later♡
+#### 148B94:039 @145CB3 term=F8
+Yaaay, Mimi wins!
+You were pretty strong too.<wait>
+Let's duel again sometime.
+Bye-byee!
+#### 148B94:040 @145CE9 term=FC
+Yoo-hoo! I heard all about it,
+<CMD 0A>!<wait>
+You've been winning the Arena
+a whole bunch, huh!<wait>
+Getting stronger and stronger
+all by yourself... No fair!<wait>
+Hey, won't you give Mimi
+some dueling tips too?<wait>
+Mimi wants you to teach her♡
+　　　 Sure!　　　No<CMD 17 03 02 0C 02>
+#### 148B94:041 @145D76 term=F8
+Awww, you won't teach me?
+No fair!<wait>
+Fine! Mimi will just get
+Lord Hakuoh to teach her!<wait>
+Nyeh!
+#### 148B94:042 @145DAE term=F8
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 148B94:043 @145DF2 term=F8
+Mimi won't lose next time!
+See you later♡
+#### 148B94:044 @145E0C term=F8
+Yaaay, Mimi wins!
+That was super educational.<wait>
+Let's duel again sometime.
+See you later!
+#### 148B94:045 @145E46 term=FC
+Found you, <CMD 0A>!
+Hey hey, won't you duel Mimi?<wait>
+Mimi wants to duel you♡
+　　　 Sure!　　　No<CMD 17 03 02 0C 02>
+#### 148B94:046 @145E89 term=F8
+Awww, you won't play?
+Phooey! And here was easy prey...<wait>
+I-I mean, I thought I'd get
+to duel with <CMD 0A>!<wait>
+Fine! Mimi will just go
+play with Lord Hakuoh!<wait>
+Bye-byee!
+#### 148B94:047 @145EE4 term=F8
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 148B94:048 @145F28 term=F8
+Mimi won't lose next time!
+See you later♡
+#### 148B94:049 @145F42 term=F8
+Yaaay, Mimi wins!
+That was super educational.<wait>
+Let's duel again sometime.
+See you later!
+#### 148B94:050 @145F7C term=FC
+Hey, <CMD 0A>,
+hold it right there!<wait>
+I hear you've been winning the
+Arena and getting all cocky.<wait>
+The great Gyu will show you who's
+stronger, so sit yourself down!<wait>
+C'mon, hurry up and get ready!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:051 @145FFE term=F8
+Pfft! Are you scared of
+little old me? You are, aren't you?<wait>
+Bwahyahyahyahya!
+Cowards, go away!
+#### 148B94:052 @14603C term=F8
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 148B94:053 @1460A7 term=F8
+Waaaaaaaahhh!
+#### 148B94:054 @1460B2 term=F8
+Bwahyahyahyahya!
+Hilarious! Hilarious!<wait>
+This guy's actually
+upset about it! Pffft!<wait>
+Ugh, I just can't stand
+weaklings!
+#### 148B94:055 @1460FC term=FC
+(This message is unused.)<wait>
+Nihihi, maybe I'll cause a little
+trouble before the Arena.<wait>
+And my poor sacrifice will be...
+<CMD 0A>! You!<wait>
+Hurry up and get ready to lose!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:056 @14616B term=F8
+He says he's scared! He's just
+sooo scared of the great Gyujiro!<wait>
+Pffffffft!
+How cuuute!<wait>
+Go on, stay like that,
+shaking forever! Hyahyahya!
+#### 148B94:057 @1461C8 term=F8
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 148B94:058 @146233 term=F8
+Bleh, what a boring duel.
+You're just too weak!<wait>
+Could you tell I was holding
+back the whole time?<wait>
+Now then, I'm off to find
+some other sucker!
+#### 148B94:059 @146287 term=FC
+Well, well, if it isn't Champion
+(Just a fluke, I bet!)<wait>
+<CMD 0A>!
+(Stupid, stupid!)<wait>
+Want to have a little spar
+(Vs. the great Gyu's genius deck!)<wait>
+with my deck?
+(I'll get a look at your cards!)<wait>
+Let's just practice a bit~
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:060 @146326 term=F8
+Aww, what a shame~
+(Heh! He's chicken!)<wait>
+Let's duel some other time!
+(As if I'd ever lose to you!)<wait>
+Bye-bye-bye!
+(Pbbbt! Stinky toot!)
+#### 148B94:061 @146377 term=F8
+Wow, <CMD 0A>, you're
+(I-I-I-I won't forgive this brat!)<wait>
+really strong!
+(Someday I'll smash you to bits!)<wait>
+Here, have this!
+(Take that, you punk!)
+#### 148B94:062 @1463CC term=F8
+Pbbbt! Stinky toot!
+(Pbbbt! Stinky toot!)
+#### 148B94:063 @1463E0 term=F8
+Looks like I win this time.
+(Gyaha! This guy's so weak!)<wait>
+Let's duel again sometime!
+(Zero talent whatsoever!)<wait>
+Stinky toot!
+(Stinky toot!)
+#### 148B94:064 @14643B term=FC
+Heh heh heh...
+Found myself some small fry!<wait>
+How about a duel with me?
+I'm not taking no for an answer!<wait>
+Come on, set your deck!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:065 @14648C term=F8
+Hey, wait!
+Get back here!
+#### 148B94:066 @146497 term=F8
+I-I-I-I-I... lost...?<wait>
+To a guy like this!?
+I'm in shock...<wait>
+Dammiiiiiiiiit!
+Just take this and get lost!
+#### 148B94:067 @1464D6 term=F8
+Dang it! I thought for sure
+I could beat this guy...
+#### 148B94:068 @1464F1 term=F8
+Heh heh heh heh...
+How's that! See how strong I am!?<wait>
+At this rate, I'll win
+the Arena too!<wait>
+Later, small fry!
+#### 148B94:069 @146535 term=FC
+We meet again...
+Let's have a duel, sssee?<wait>
+If you beat me, I'll give
+you something nice.<wait>
+Of course you're in, right?
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:070 @146584 term=F8
+What, you chickening out?
+How pathetic.<wait>
+Like that, you'll never beat
+the great Jamira in your life!<wait>
+Oh well, whatever.
+Later, small fry!
+#### 148B94:071 @1465D5 term=F8
+You beat the great Jamira...
+Not bad at all...<wait>
+But next time,
+it won't go like this!<wait>
+Here, take this.
+Be grateful for it!
+#### 148B94:072 @146626 term=F8
+Next time, I'm winning for sure!
+You'd better be ready!
+#### 148B94:073 @146643 term=F8
+Nyoro-ro! Nyoro!
+And I win!<wait>
+Even when the opponent's
+a guy like you,<wait>
+winning a duel sure
+feels good!<wait>
+Welp, I'm off to go win
+the Arena. Later!
+#### 148B94:074 @1466AB term=FC
+Dang it, I've been losing
+nonstop and I'm all wound up!<wait>
+You're gonna help me
+kill some time!<wait>
+Now, get your deck ready!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:075 @146703 term=F8
+Wh... WHAAAT!?
+You're kidding, right?<wait>
+Help me blow off some
+steam, would ya! Hey!
+#### 148B94:076 @14673B term=F8
+Gwaaaaah!
+Again! I lost agaaain!<wait>
+Dammit! A deal's a deal.
+Take this!
+#### 148B94:077 @14676B term=F8
+I'm going away for a while!
+Don't come looking for me! Later!
+#### 148B94:078 @14678D term=F8
+Nyoro-ro! Nyoro!
+And I win!<wait>
+Winning a duel sure
+feels good!<wait>
+Ahh, that cleared my head!
+See ya, <CMD 0A>!
+#### 148B94:079 @1467D3 term=FC
+Hey, <CMD 0A>.
+How's it going?<wait>
+I've got a deck
+I want to try out.<wait>
+Got a minute?
+　　　 Sure!　　　I'm busy<CMD 17 03 02 0C 02>
+#### 148B94:080 @146816 term=F8
+Oh, you're busy?
+Sorry for stopping you.<wait>
+Guess I'll grab Rekuta
+and duel him instead.<wait>
+Let's duel some other time.
+See ya!
+#### 148B94:081 @14685F term=F8
+You're pretty good!<wait>
+This deck still has plenty
+of room for improvement...<wait>
+Oh, right. You said you
+were short on cards, didn't you?<wait>
+Here, have this.
+It's a hand-me-down, though.
+#### 148B94:082 @1468B6 term=F8
+Take good care of it.
+See ya!
+#### 148B94:083 @1468C5 term=F8
+Phew, I managed to win somehow.<wait>
+Looks like this deck still has
+plenty of room to improve.<wait>
+Thanks for playing with me.
+See you at the Arena!
+#### 148B94:084 @14690E term=FC
+Hey, long time no see!<wait>
+Want to have a sparring match?
+　　　 Let's!　　  Pass<CMD 17 03 02 0C 02>
+#### 148B94:085 @14693E term=F8
+I see...<wait>
+And here I thought I could
+test out my new deck.<wait>
+...Oh well. See ya!
+#### 148B94:086 @146971 term=F8
+You've gotten a lot stronger.
+I'm kind of surprised.<wait>
+Just like I thought,
+you've got real talent!<wait>
+Oh yeah, I'll give you this.
+It's just a spare, though!
+#### 148B94:087 @1469C3 term=F8
+I can't afford to slack off either.
+See ya at the Arena!
+#### 148B94:088 @1469E5 term=F8
+All right! This new deck
+turned out pretty great!<wait>
+With this, the Arena title
+is as good as mine!<wait>
+Well, you can use my deck
+as a reference too. Good luck!
+#### 148B94:089 @146A37 term=FC
+Hey! How's it going?<wait>
+I made another new deck.
+Mind helping me tune it up<wait>
+with a quick game?
+　　　 Okay　　　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:090 @146A89 term=F8
+Oh, you're busy?
+Sorry for stopping you.<wait>
+I'll just tune it up all by
+my lonesome. See ya...
+#### 148B94:091 @146ABC term=F8
+Hmm, the balance still
+seems off...<wait>
+Take out some of this card,
+and put this one here...<wait>
+Wait a sec. What if I put
+that card in?<wait>
+Oh, thanks for playing with me.
+Here, take this.
+#### 148B94:092 @146B26 term=F8
+Help me tune up my deck
+again sometime!
+#### 148B94:093 @146B3E term=F8
+Whoa!
+This feels pretty good!<wait>
+It works, it really works!
+With this deck, I can win it all!<wait>
+Thanks for playing with me.
+You do your best too! See ya!
+#### 148B94:094 @146B8E term=FC
+Hi, how's it going?<wait>
+Just watching is boring, so I
+decided to enter the Arena too.<wait>
+I'm thinking of entering
+with this deck, but...<wait>
+Could you take a look at it?
+　　　 Okay　　　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:095 @146BFF term=F8
+Aww! Come on, take a look!
+I'm so nervous like this!
+#### 148B94:096 @146C20 term=F8
+Hmm, so this deck
+won't cut it after all...<wait>
+Thanks, that really helped!<wait>
+Oh, by the way, you said you
+wanted this card, right?<wait>
+I don't use it, so
+you can have it!
+#### 148B94:097 @146C7C term=F8
+Okay, I've gotta make my deck
+stronger before the Arena...<wait>
+See you later!
+#### 148B94:098 @146CA5 term=F8
+I never thought
+I'd actually win...<wait>
+All right! I'm taking on
+the Arena next!
+#### 148B94:099 @146CD1 term=FC
+Hi! I heard you won the
+Arena! That's amazing...<wait>
+Hey, why don't you
+duel with me?<wait>
+I want to practice so I can
+last longer in the Arena too!<wait>
+How about it?
+　　　 Sure!　　　Later<CMD 17 03 02 0C 02>
+#### 148B94:100 @146D3F term=F8
+Oh... okay.
+Never mind, then. See you...
+#### 148B94:101 @146D57 term=F8
+Boo-hoo-hoo...
+I couldn't win after all...<wait>
+We've been dueling together
+for so long,<wait>
+but I'm just not getting
+any better... How come?<wait>
+Oh, I know!
+You can have this.
+#### 148B94:102 @146DAE term=F8
+All right! I'll duel more and more
+and get strong like you!
+#### 148B94:103 @146DD1 term=F8
+I did it... I won!
+I beat the Arena champion!<wait>
+I'm so happy! So happy!
+So happy, happy, happy!
+#### 148B94:104 @146E10 term=FC
+Hi, looks like you're
+still on a winning streak!<wait>
+I'd like you to look at
+a deck I made.<wait>
+I'm thinking of taking on
+the Arena with it, but...<wait>
+Do you have time right now?
+　　　 Sure!　　　Later<CMD 17 03 02 0C 02>
+#### 148B94:105 @146E83 term=F8
+I see, too bad.
+Some other time, then!
+#### 148B94:106 @146E98 term=F8
+Boo-hoo, I can't win at all.
+This deck just won't cut it...<wait>
+I put in all the cards
+that looked strong,<wait>
+but I guess that's not enough...
+Oh, right. You can have this.
+#### 148B94:107 @146EEC term=F8
+All right, time to go home
+and retune it from scratch!
+#### 148B94:108 @146F0C term=F8
+I did it... I won!
+I finally won one!<wait>
+Before, I just crammed in as
+many strong cards as I could,<wait>
+but this time I thought about
+balance and used all kinds of cards.<wait>
+Balance really is the most
+important thing in a deck!
+#### 148B94:109 @146F89 term=FC
+Hey, hey, for a change,
+why not duel with me?<wait>
+I won't get any better if I
+only ever play Rekuta.<wait>
+How about it? Just for fun?
+　　　 Okay　　　 Later<CMD 17 03 02 0C 02>
+#### 148B94:110 @146FE5 term=F8
+Hmph, you're no fun!<wait>
+Fine! I'll just go play
+with Rekuta again.
+#### 148B94:111 @147009 term=F8
+You really are strong.
+I'm no match for you at all.<wait>
+It's been a while since my last
+duel, so my heart was racing♡<wait>
+Here's a thank-you
+for playing with me.
+#### 148B94:112 @147051 term=F8
+Let's play again sometime!
+#### 148B94:113 @147060 term=F8
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+You're nicer than you look.
+Let's play again!
+#### 148B94:114 @147093 term=FC
+Oh my, wait right there!<wait>
+Have you finished your homework?
+You can't just play all the time.<wait>
+Dueling is fine, but
+you need to study too.<wait>
+Now, that aside...<wait>
+How about a duel with Teacher?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 148B94:115 @14710F term=F8
+What's that? You can't duel
+against your own teacher?<wait>
+How rude!
+#### 148B94:116 @14713E term=F8
+Oh, come on!
+Why can't I win!?<wait>
+I studied Shobu and the others'
+duels and everything!<wait>
+Oh well. Here's a reward
+for beating Teacher.
+#### 148B94:117 @14718C term=F8
+Make sure you study too!
+#### 148B94:118 @14719E term=F8
+Ohohohoho!
+Nobody can beat Teacher, after all!<wait>
+I feel wonderful!
+Ohohohohohohohoho!
+#### 148B94:119 @1471CD term=FC
+Dang it, that makes our total
+10 wins, 10 losses...<wait>
+We're dead even...
+Right! One more round!
+#### 148B94:120 @147203 term=FC
+I'm sick of your deck.<wait>
+You just keep rushing with
+creatures like an idiot...
+#### 148B94:121 @147237 term=FC
+What did you say!?
+Don't knock speed attacks!<wait>
+When they hit just right,
+they're crazy powerful!
+#### 148B94:122 @14726C term=FC
+I know that already!<wait>
+But do the same thing 20 or 30
+times, and anyone gets bored!
+#### 148B94:123 @1472A1 term=FC
+How rude! I'm sick and tired
+of your darkness creatures too!<wait>
+I beat 'em and beat 'em,
+and they just keep coming!<wait>
+...Hm? <CMD 0A>?
+Wanna duel with me over here?
+#### 148B94:124 @1472FB term=FC
+Hold it! <CMD 0A>!<wait>
+You obviously came here
+to fight me, right?
+#### 148B94:125 @147320 term=FC
+No way! I'm the one who's
+fighting <CMD 0A>!
+#### 148B94:126 @147334 term=FC
+Don't be stupid, it's me!
+#### 148B94:127 @14733F term=FC
+Me!
+#### 148B94:128 @147343 term=FC
+Which one of us will you duel!?
+　　　 Shobu  Kokujo Neither<CMD 06 03 02 09 02 0F 02>
+#### 148B94:129 @147370 term=FC
+Wh-
+#### 148B94:130 @147372 term=FC
+Wh-
+#### 148B94:131 @147374 term=F8
+ Wh-<wait>
+                    Wh-<wait>
+WHAAAAT!?
+#### 148B94:132 @14738F term=FC
+......Tch!
+Fine, then!<wait>
+Hurry up and set that
+idiot speed-attack deck!
+#### 148B94:133 @1473C0 term=FC
+You don't have to tell me!
+I've been ready for ages!<wait>
+Here I come!
+#### 148B94:134 @1473E0 term=FC
+Bring it on!
+#### 148B94:135 @1473E9 term=F8
+Not bad! That's a champion
+for you.<wait>
+Until we meet again,
+don't you lose to anybody!<wait>
+'Cause the one who beats you
+is gonna be me!<wait>
+Take this with you!
+#### 148B94:136 @14743B term=FC
+Next time, I'll beat you!
+You'd better be ready!
+#### 148B94:137 @147453 term=F8
+Pathetic!
+Did your skills get rusty!?<wait>
+Back to being small fry, huh!
+Hyaahahahahaha!
+#### 148B94:138 @14748C term=F8
+Whoa!
+You've gotten super strong!<wait>
+You could give Kokujo
+a real good fight, I bet!<wait>
+I can't afford to slack off.
+Here, you can have this!
+#### 148B94:139 @1474DF term=FC
+That was fun!
+Let's duel again sometime!
+#### 148B94:140 @1474F9 term=F8
+Whew, that was close!
+I barely managed to win...<wait>
+You've definitely gotten
+stronger than before!<wait>
+That was fun.
+Let's duel again!
+#### 148B94:141 @147540 term=FC
+Oh, <CMD 0A>!
+Long time no see!<wait>
+If you're free, how about
+a duel with m-
+#### 148B94:142 @14755E term=FC
+<CMD 0A>~!<wait>
+Teach Mimi some dueling
+tricks, pleeease♡
+#### 148B94:143 @14757B term=FC
+Hey, I found <CMD 0A>
+first, you know!
+#### 148B94:144 @147590 term=FC
+Oh my, Sayuki, why don't you
+just get Rekuta to teach you?<wait>
+Come on, <CMD 0A>,
+let's go duel over there♡
+#### 148B94:145 @1475C7 term=FC
+<CMD 0A>, you ARE going
+to duel me... RIGHT?
+#### 148B94:146 @1475E1 term=FC
+So which one of us will you duel!?
+　　　 Sayuki Mimi　　Neither<CMD 06 03 02 09 02 0F 02>
+#### 148B94:147 @14760C term=F8
+Wh-what did you say!?
+#### 148B94:148 @147617 term=FC
+...Looks like the only way to
+settle this is with a duel...
+#### 148B94:149 @147638 term=FC
+Bring it on!
+Go! Bazagazeal Dragon!
+#### 148B94:150 @147658 term=FC
+I won't lose!
+Get her, Pokolul!
+#### 148B94:151 @147670 term=F8
+I'm no match for
+<CMD 0A> after all.<wait>
+It's been a while since my last
+duel, so my heart was racing.<wait>
+Here's a thank-you
+for playing with me.
+#### 148B94:152 @1476B0 term=F8
+Let's play again sometime!
+#### 148B94:153 @1476C0 term=F8
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+You're nicer than you look.
+Let's play again sometime!
+#### 148B94:154 @1476F6 term=F8
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 148B94:155 @14773A term=F8
+Mimi won't lose next time!
+See you later♡
+#### 148B94:156 @147752 term=F8
+Yaaay, Mimi wins!
+That was super fun.<wait>
+Let's duel again sometime.
+See you later!
+#### 148B94:157 @147788 term=F8
+Congratulations on winning
+the Arena! You're the champion!<wait>
+The Arena champion gets
+a rare pack as a prize!<wait>
+Choose any one pack you like!
+#### 148B94:158 @1477DA term=F8
+<CMD 0A> received
+2500 DP in prize money!<wait>
+Plus, you can now hold
+4 more decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 148B94:159 @147827 term=F8
+<CMD 0A> received
+3000 DP in prize money!<wait>
+Plus, you can now hold
+4 more decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 148B94:160 @147874 term=F8
+<CMD 0A> received
+3500 DP in prize money!<wait>
+Plus, you can now hold the
+maximum of 16 decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 148B94:161 @1478C8 term=F8
+<CMD 0A> also
+received 4000 DP!
+#### 148B94:162 @1478DF term=F8
+<CMD 0A> also
+received 4500 DP!
+#### 148B94:163 @1478F6 term=F8
+<CMD 0A> also
+received 5000 DP!
+#### 148B94:164 @14790D term=F8
+Congratulations, <CMD 0A>!
+You finally won the Arena!<wait>
+I always knew you could
+win the Arena.<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 2
+is available!<wait>
+With evolution creatures,
+battles get even speedier!<wait>
+Get the new packs at
+the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:165 @1479F3 term=F8
+Congratulations, <CMD 0A>!<wait>
+Thank you for waking up
+Lord Hakuoh!<wait>
+From now on, Mimi's
+joining in too!<wait>
+Next time, Mimi's gonna
+get serious♡<wait>
+See you at the Arena or
+in Free Duel!
+#### 148B94:166 @147A5F term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 2
+is available!<wait>
+With evolution creatures,
+battles get even speedier!<wait>
+Get the new expansion packs
+at the card shop!
+#### 148B94:167 @147AF3 term=F8
+<CMD 0A>, congrats on
+your 2nd Arena victory!<wait>
+Looks like you've really
+gotten used to dueling!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 3
+is available!<wait>
+Pack 3's theme is mono-color power.
+Build a deck from one civilization,<wait>
+and lots of its cards
+get stronger effects!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:168 @147BEE term=F8
+Hey, hey, so you beat Hakuoh
+and won the Arena. So what?<wait>
+Aren't you getting a little
+full of yourself?<wait>
+From now on, the great Gyujiro
+will get just a little serious,<wait>
+so be grateful!
+Hyahyahyahya!
+#### 148B94:169 @147C65 term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 3
+is available!<wait>
+Pack 3's theme is mono-color power.
+Build a deck from one civilization,<wait>
+and lots of its cards
+get stronger effects!<wait>
+Get the new expansion packs
+at the card shop!
+#### 148B94:170 @147D15 term=F8
+<CMD 0A>, congrats on
+your 3rd Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+When unused cards pile up,
+build a deck out of spares<wait>
+and try out all kinds
+of deck types!<wait>
+From now on, Expansion Pack 4
+is available!<wait>
+Pack 4 has a few extra
+Light and Darkness cards.<wait>
+Some cards also show their true
+power when paired with them!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:171 @147E3D term=F8
+So the skill that beat Lord
+Hakuoh was the real thing...<wait>
+Very well. From now on, I,
+Mikuni the Swift, will face you!<wait>
+I look forward to it!
+#### 148B94:172 @147E8D term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 4
+is available!<wait>
+Pack 4 has a few extra
+Light and Darkness cards.<wait>
+Some cards also show their true
+power when paired with them!<wait>
+Get the new expansion packs
+at the card shop!
+#### 148B94:173 @147F40 term=F8
+<CMD 0A>, congrats on
+your 4th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 5
+is available!<wait>
+Pack 5 introduces a new race:
+the Survivors!<wait>
+Survivors can share their
+abilities with each other.<wait>
+A whole row of Survivors is
+dangerously unstoppable!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:174 @148046 term=F8
+Congratulations on your win.<wait>
+Just what I'd expect from the
+one who saved Lord Hakuoh.<wait>
+From now on, I'll be
+joining in too.<wait>
+I look forward to
+dueling you.
+#### 148B94:175 @14809F term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 5
+is available!<wait>
+Pack 5 introduces a new race:
+the Survivors!<wait>
+Survivors can share their
+abilities with each other.<wait>
+A whole row of Survivors is
+dangerously unstoppable!<wait>
+Get the new expansion packs
+at the card shop!
+#### 148B94:176 @148172 term=F8
+<CMD 0A>, congrats on
+your 5th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 6
+is available!<wait>
+Pack 6 introduces a new ability:
+Tap Triggers!<wait>
+Instead of attacking, tap
+the creature to use its ability!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:177 @14825E term=F8
+Hyohhyohhyoi!
+You've gotten fairly strong, eh?<wait>
+From now on, I'll be testing
+<CMD 0A>'s skills myself.<wait>
+And if you put on a duel that
+disappoints me...<wait>
+it's hellish training for you!
+Hyohyohyo!
+#### 148B94:178 @1482C9 term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 6
+is available!<wait>
+Pack 6 introduces a new ability:
+Tap Triggers!<wait>
+Instead of attacking, tap
+the creature to use its ability!<wait>
+Get the new expansion packs
+at the card shop!
+#### 148B94:179 @148382 term=F8
+<CMD 0A>, congrats on
+your 6th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, the Duel Temple
+appears on the main menu!<wait>
+At the Temple, you build decks
+under special rules<wait>
+and fight three opponents
+in a row!<wait>
+Ask at the Temple
+for the full rules!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:180 @14843A term=F8
+You're pretty strong...<wait>
+The next time we meet,
+I'll crush you myself.<wait>
+I hate duelists...
+every last one of them!
+#### 148B94:181 @14847A term=F8
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, the Duel Temple
+appears on the main menu!<wait>
+At the Temple, you build decks
+under special rules<wait>
+and fight three opponents
+in a row!
+#### 148B94:182 @1484E9 term=F8
+<CMD 0A>, congrats on
+winning the Arena!<wait>
+You're a regular in the
+finals now!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+Power up your deck and duel
+your friends via link play!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 148B94:183 @148579 term=FC
+
+#### 148B94:184 @14857A term=FC
+I'll show you my power!
+#### 148B94:185 @14858A term=FC
+Dammit!
+#### 148B94:186 @14858F term=FC
+How's that!
+See my power!?
+#### 148B94:187 @1485A2 term=FC
+It's showtime!
+#### 148B94:188 @1485AF term=FC
+Ugh!
+Not bad!
+#### 148B94:189 @1485BC term=FC
+Fuhahahahahaha!
+Serves you right!
+#### 148B94:190 @1485CF term=FC
+Here I come!
+#### 148B94:191 @1485D8 term=FC
+Aww, I'm no match
+for you at all~
+#### 148B94:192 @1485E9 term=FC
+Mimi wins!
+Yaaay♡
+#### 148B94:193 @1485F8 term=FC
+C'mon, c'mon, better
+apologize while you can!
+#### 148B94:194 @14860D term=FC
+Grr... grrrgh...
+So frustwating!
+#### 148B94:195 @14861F term=FC
+Bwahyahyahyahya!
+You're way too weak!
+#### 148B94:196 @148635 term=FC
+I'll take my sweet time
+torturing you! Ready?
+#### 148B94:197 @148650 term=FC
+Figures I'd lose...
+#### 148B94:198 @148661 term=FC
+Woo-hoo!
+The great me wins!
+#### 148B94:199 @148675 term=FC
+Let's get started!
+#### 148B94:200 @148680 term=FC
+I-Impossible...
+I calculated that I'd win...
+#### 148B94:201 @14869C term=FC
+Right on schedule.
+I win.
+#### 148B94:202 @1486AC term=FC
+All right!
+I'll do my best!
+#### 148B94:203 @1486B8 term=FC
+Hyeeeeeek!
+I can't win after all!
+#### 148B94:204 @1486CF term=FC
+Hmph-hmph!
+See? I got stronger, right!?
+#### 148B94:205 @1486E6 term=FC
+Come on, let's have fun!
+#### 148B94:206 @1486F2 term=FC
+Aww, no fair!
+You got serious just now!
+#### 148B94:207 @14870F term=FC
+Ufufufu, I win.
+That was fun!
+#### 148B94:208 @148726 term=FC
+It may be practice, but no
+holding back on either side!
+#### 148B94:209 @148742 term=FC
+Looks like I lose this time.
+#### 148B94:210 @148752 term=FC
+Looks like I win this time.
+#### 148B94:211 @148762 term=FC
+True strength is tested
+under strict limits!
+#### 148B94:212 @148780 term=FC
+As expected of <CMD 0A>.
+I never thought you'd go so far...
+#### 148B94:213 @14879A term=FC
+That was a little close.
+#### 148B94:214 @1487A8 term=FC
+Now, I'll be your opponent!
+#### 148B94:215 @1487B9 term=FC
+Ugh! I never thought you'd
+gotten this strong!
+#### 148B94:216 @1487D2 term=FC
+So that's all you've got!
+Come back when you're ready!
+#### 148B94:217 @1487EA term=FC
+Let's see how far
+you can go!
+#### 148B94:218 @1487FD term=FC
+Ngh! Quite skilled...
+You may go on ahead!
+#### 148B94:219 @148818 term=FC
+Heh... As I thought,
+you're still a fledgling!
+#### 148B94:220 @14882C term=FC
+Deck Recipe 82
+#### 148B94:221 @148837 term=FC
+Deck Recipe 83
+#### 148B94:222 @148842 term=FC
+Deck Recipe 84
+#### 148B94:223 @14884D term=FC
+Deck Recipe 85
+#### 148B94:224 @148858 term=FC
+Deck Recipe 86
+#### 148B94:225 @148863 term=FC
+Deck Recipe 87
+#### 148B94:226 @14886E term=FC
+5000 DP
+#### 148B94:227 @148875 term=FC
+Nihihi, maybe I'll cause a little
+trouble before the Arena.<wait>
+And my poor sacrifice will be...
+that little runt, <CMD 0A>!<wait>
+Hurry up and get ready to lose!
+　　　 Let's go!　 Pass<CMD 17 03 02 0C 02>
+#### 148B94:228 @1488D9 term=F8
+He says he's scared! He's just
+sooo scared of the great Gyujiro!<wait>
+Pffffffft!
+How cuuute!<wait>
+Go on, stay like that,
+shaking forever! Hyahyahya!
+#### 148B94:229 @148936 term=F8
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 148B94:230 @1489A1 term=F8
+Waaaaaaaahhh!
+#### 148B94:231 @1489AC term=F8
+Bleh, what a boring duel.
+You're just too weak!<wait>
+Could you tell I was holding
+back the whole time?<wait>
+Now then, I'm off to find
+some other sucker!
+#### 148B94:232 @148A00 term=FC
+Concede this duel?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 148B94:233 @148A26 term=FC
+Continue in the Arena?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 148B94:234 @148A4C term=FC
+Withdraw from the Arena here?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 148B94:235 @148A72 term=FC
+Withdrew in Arena Round 2.<wait>
+<CMD 0A> received
+500 DP in prize money!
+#### 148B94:236 @148A9E term=FC
+Withdrew in Arena Round 3.<wait>
+<CMD 0A> received
+700 DP in prize money!
+#### 148B94:237 @148ACA term=FC
+Withdrew in Arena Round 4.<wait>
+<CMD 0A> received
+1000 DP in prize money!
+#### 148B94:238 @148AF7 term=FC
+Withdrew in the Arena semifinals.<wait>
+<CMD 0A> received
+1500 DP in prize money!
+#### 148B94:239 @148B25 term=FC
+Withdrew in the Arena finals.<wait>
+<CMD 0A> received
+2000 DP in prize money!
+#### 148B94:240 @148B53 term=FC
+Welcome! We've got packs from
+Vol. 1 through Vol. 6 in stock!
+#### 148B94:241 @148B78 term=F8
+Got <CMD 0A>'s
+deck recipe!
+#### 148B94:242 @148B8E term=FC
+<CMD 0A>
+#### 148B94:243 @148B8E term=FC
+<CMD 0A>
+#### 148B94:244 @148B8E term=FC
+<CMD 0A>
+#### 148B94:245 @148B8E term=FC
+<CMD 0A>
+#### 148B94:246 @148B8E term=FC
+<CMD 0A>
+#### 148B94:247 @148B8E term=FC
+<CMD 0A>
+#### 148B94:248 @148B8E term=FC
+<CMD 0A>
+#### 148B94:249 @148B8E term=FC
+<CMD 0A>
+#### 148B94:250 @148B8E term=FC
+<CMD 0A>
+#### 148B94:251 @148B8E term=FC
+<CMD 0A>
+#### 148B94:252 @148B8E term=FC
+<CMD 0A>
+#### 148B94:253 @148B8E term=FC
+<CMD 0A>
+#### 148B94:254 @148B8E term=FC
+<CMD 0A>
+#### 148B94:255 @148B91 term=FC
+<CMD 0B>

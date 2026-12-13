@@ -1,0 +1,512 @@
+#### 1383E8:000 @137ABC term=FC
+King Aquakamui
+#### 1383E8:001 @137AC8 term=FC
+Astral Reef
+#### 1383E8:002 @137AD2 term=FC
+Smile Angler
+#### 1383E8:003 @137ADE term=FC
+Aquan
+#### 1383E8:004 @137AE3 term=FC
+Hydro Hurricane
+#### 1383E8:005 @137AEF term=FC
+Hunter Cluster
+#### 1383E8:006 @137AFA term=FC
+Sunlit Keeper
+#### 1383E8:007 @137B04 term=FC
+Aqua Jolter
+#### 1383E8:008 @137B10 term=FC
+Marine Flower
+#### 1383E8:009 @137B19 term=FC
+Clone Factory
+#### 1383E8:010 @137B24 term=FC
+Ballom
+#### 1383E8:011 @137B29 term=FC
+Trox
+#### 1383E8:012 @137B2F term=FC
+Gregoria
+#### 1383E8:013 @137B37 term=FC
+Photocide
+#### 1383E8:014 @137B40 term=FC
+Chains of Sacrifice
+#### 1383E8:015 @137B49 term=FC
+Volcano Smog
+#### 1383E8:016 @137B51 term=FC
+Mongrel Man
+#### 1383E8:017 @137B57 term=FC
+Locomotiver
+#### 1383E8:018 @137B5E term=FC
+Gigabolver
+#### 1383E8:019 @137B66 term=FC
+Soul Gulp
+#### 1383E8:020 @137B6F term=FC
+Gregorian Worm
+#### 1383E8:021 @137B7B term=FC
+Shadow Moon
+#### 1383E8:022 @137B85 term=FC
+Skeleton Thief
+#### 1383E8:023 @137B8F term=FC
+Purple Piercer
+#### 1383E8:024 @137B9B term=FC
+Darkpact
+#### 1383E8:025 @137BA4 term=FC
+Galklife Dragon
+#### 1383E8:026 @137BB1 term=FC
+Doboulgyser
+#### 1383E8:027 @137BBC term=FC
+Chaotic Skyterror
+#### 1383E8:028 @137BC5 term=FC
+Magmarex
+#### 1383E8:029 @137BCF term=FC
+Mega Detonator
+#### 1383E8:030 @137BD9 term=FC
+Missile Boy
+#### 1383E8:031 @137BE2 term=FC
+Malevolent Sword
+#### 1383E8:032 @137BED term=FC
+Pippie Kuppie
+#### 1383E8:033 @137BF9 term=FC
+Blasto
+#### 1383E8:034 @137C05 term=FC
+Kamikaze
+#### 1383E8:035 @137C0B term=FC
+Niofa
+#### 1383E8:036 @137C10 term=FC
+Supporting Tulip
+#### 1383E8:037 @137C1C term=FC
+Ancient Giant
+#### 1383E8:038 @137C25 term=FC
+Mystic Inscription
+#### 1383E8:039 @137C30 term=FC
+Benevolent Sword
+#### 1383E8:040 @137C3A term=FC
+3-Eyed Dragonfly
+#### 1383E8:041 @137C45 term=FC
+Dew Mushroom
+#### 1383E8:042 @137C4C term=FC
+Cannon Shell
+#### 1383E8:043 @137C55 term=FC
+Exploding Cactus
+#### 1383E8:044 @137C5F term=FC
+Torcon
+#### 1383E8:045 @137C6A term=FC
+Syrius
+#### 1383E8:046 @137C6F term=FC
+La Byle
+#### 1383E8:047 @137C76 term=FC
+Syforce
+#### 1383E8:048 @137C7C term=FC
+Snork La
+#### 1383E8:049 @137C85 term=FC
+Glory Snow
+#### 1383E8:050 @137C90 term=FC
+La Guile
+#### 1383E8:051 @137C96 term=FC
+Ballus Q
+#### 1383E8:052 @137C9C term=FC
+Thunder Net
+#### 1383E8:053 @137CA6 term=FC
+Gallia Zohl Q
+#### 1383E8:054 @137CB0 term=FC
+Kulus
+#### 1383E8:055 @137CB4 term=FC
+Calgo
+#### 1383E8:056 @137CB9 term=FC
+Le Quist
+#### 1383E8:057 @137CBE term=FC
+King Tsunami
+#### 1383E8:058 @137CCA term=FC
+King Mazelan
+#### 1383E8:059 @137CD5 term=FC
+Sea Slug
+#### 1383E8:060 @137CDE term=FC
+Pokolul
+#### 1383E8:061 @137CE4 term=FC
+Divine Riptide
+#### 1383E8:062 @137CEF term=FC
+Aqua Surfer
+#### 1383E8:063 @137CF9 term=FC
+Hydroturtle Q
+#### 1383E8:064 @137D04 term=FC
+Miracle Quest
+#### 1383E8:065 @137D0F term=FC
+Lurking Eel
+#### 1383E8:066 @137D1A term=FC
+Spikestrike Q
+#### 1383E8:067 @137D25 term=FC
+Steel-T. Cluster
+#### 1383E8:068 @137D2D term=FC
+Solidskin Fish
+#### 1383E8:069 @137D36 term=FC
+Death Cruzer
+#### 1383E8:070 @137D41 term=FC
+Damudo
+#### 1383E8:071 @137D47 term=FC
+Vashuna
+#### 1383E8:072 @137D4E term=FC
+Skullsweeper Q
+#### 1383E8:073 @137D59 term=FC
+Slime Veil
+#### 1383E8:074 @137D64 term=FC
+Gigakail
+#### 1383E8:075 @137D6B term=FC
+Horned Mutant
+#### 1383E8:076 @137D71 term=FC
+Scheming Hands
+#### 1383E8:077 @137D79 term=FC
+Gigaling Q
+#### 1383E8:078 @137D81 term=FC
+Gigazoul
+#### 1383E8:079 @137D88 term=FC
+Wisp Howler
+#### 1383E8:080 @137D92 term=FC
+Jewel Spider
+#### 1383E8:081 @137DA0 term=FC
+Billion-Deg. Dragon
+#### 1383E8:082 @137DAE term=FC
+Bladerush Skyt. Q
+#### 1383E8:083 @137DBB term=FC
+Twin-Cannon Skyt.
+#### 1383E8:084 @137DC5 term=FC
+Bargon
+#### 1383E8:085 @137DCC term=FC
+Catacl. Eruption
+#### 1383E8:086 @137DD6 term=FC
+Bolgash Dragon
+#### 1383E8:087 @137DE4 term=FC
+Bombat
+#### 1383E8:088 @137DEC term=FC
+Cyclone Panic
+#### 1383E8:089 @137DF8 term=FC
+Javelin Wyvern
+#### 1383E8:090 @137E05 term=FC
+Rikabu
+#### 1383E8:091 @137E0C term=FC
+Kip Chippotto
+#### 1383E8:092 @137E19 term=FC
+Blazosaur Q
+#### 1383E8:093 @137E26 term=FC
+Avalanche Giant
+#### 1383E8:094 @137E30 term=FC
+Obsidian Scarab
+#### 1383E8:095 @137E3C term=FC
+Nocturnal Giant
+#### 1383E8:096 @137E44 term=FC
+Bloodwing Mantis
+#### 1383E8:097 @137E50 term=FC
+Brutal Charge
+#### 1383E8:098 @137E5C term=FC
+Moon Horn
+#### 1383E8:099 @137E64 term=FC
+Balloonshroom Q
+#### 1383E8:100 @137E6F term=FC
+Enchanted Soil
+#### 1383E8:101 @137E77 term=FC
+Scissor Scarab
+#### 1383E8:102 @137E84 term=FC
+Ambush Scorpion
+#### 1383E8:103 @137E8E term=FC
+Smash Horn Q
+#### 1383E8:104 @137E99 term=FC
+Crow Winger
+#### 1383E8:105 @137EA3 term=FC
+Craze Valkyrie
+#### 1383E8:106 @137EB0 term=FC
+Laveil
+#### 1383E8:107 @137EB7 term=FC
+Lu Gila
+#### 1383E8:108 @137EC1 term=FC
+Invincible Aura
+#### 1383E8:109 @137EC7 term=FC
+Arc Bine
+#### 1383E8:110 @137ED0 term=FC
+Forbos
+#### 1383E8:111 @137EDC term=FC
+Gariel
+#### 1383E8:112 @137EE1 term=FC
+Cosmogold
+#### 1383E8:113 @137EEB term=FC
+Telitol
+#### 1383E8:114 @137EF2 term=FC
+Bonds of Justice
+#### 1383E8:115 @137F00 term=FC
+Dava Torey
+#### 1383E8:116 @137F09 term=FC
+Razorpine Tree
+#### 1383E8:117 @137F16 term=FC
+Adomis
+#### 1383E8:118 @137F1C term=FC
+Moontear
+#### 1383E8:119 @137F24 term=FC
+Rain of Arrows
+#### 1383E8:120 @137F2C term=FC
+Protective Force
+#### 1383E8:121 @137F38 term=FC
+Chen Treg
+#### 1383E8:122 @137F42 term=FC
+Chekicul
+#### 1383E8:123 @137F4A term=FC
+Kanesill
+#### 1383E8:124 @137F50 term=FC
+Lightning Grass
+#### 1383E8:125 @137F57 term=FC
+Ballas
+#### 1383E8:126 @137F5D term=FC
+Yuluk
+#### 1383E8:127 @137F61 term=FC
+Vess
+#### 1383E8:128 @137F66 term=FC
+Sphere of Wonder
+#### 1383E8:129 @137F72 term=FC
+Q-tronic Hypermind
+#### 1383E8:130 @137F7D term=FC
+Crystal Jouster
+#### 1383E8:131 @137F8A term=FC
+Aeropica
+#### 1383E8:132 @137F91 term=FC
+Inv. Technology
+#### 1383E8:133 @137F9B term=FC
+Fort Megacluster
+#### 1383E8:134 @137FA5 term=FC
+King Triumphant
+#### 1383E8:135 @137FB1 term=FC
+Midnight Crawler
+#### 1383E8:136 @137FBB term=FC
+Raptor Fish
+#### 1383E8:137 @137FC7 term=FC
+Kyuroro
+#### 1383E8:138 @137FCC term=FC
+Ripple Lotus Q
+#### 1383E8:139 @137FD6 term=FC
+Neon Cluster
+#### 1383E8:140 @137FE0 term=FC
+Hazard Crawler
+#### 1383E8:141 @137FED term=FC
+Overload Cluster
+#### 1383E8:142 @137FF7 term=FC
+Thrash Crawler
+#### 1383E8:143 @138002 term=FC
+Shock Hurricane
+#### 1383E8:144 @13800D term=FC
+Mystic Dreamscape
+#### 1383E8:145 @138017 term=FC
+Sopian
+#### 1383E8:146 @13801D term=FC
+Aqua Rider
+#### 1383E8:147 @138027 term=FC
+Promephius Q
+#### 1383E8:148 @138031 term=FC
+Madrillon Fish
+#### 1383E8:149 @13803D term=FC
+Steam Star
+#### 1383E8:150 @138048 term=FC
+Zepimeteus
+#### 1383E8:151 @138051 term=FC
+Energy Stream
+#### 1383E8:152 @13805B term=FC
+Spiral Gate
+#### 1383E8:153 @138067 term=FC
+Gigazald
+#### 1383E8:154 @138070 term=FC
+Daidalos
+#### 1383E8:155 @138078 term=FC
+Tank Mutant
+#### 1383E8:156 @138080 term=FC
+Invincible Abyss
+#### 1383E8:157 @138087 term=FC
+Frost Specter
+#### 1383E8:158 @138092 term=FC
+Gnarvash
+#### 1383E8:159 @138098 term=FC
+Schuka
+#### 1383E8:160 @13809D term=FC
+Grave Worm Q
+#### 1383E8:161 @1380A9 term=FC
+Vile Mulder
+#### 1383E8:162 @1380B3 term=FC
+Wicked Soul Reinc.
+#### 1383E8:163 @1380BC term=FC
+Gigagriff
+#### 1383E8:164 @1380C3 term=FC
+Bazooka Mutant
+#### 1383E8:165 @1380CA term=FC
+Skullcutter
+#### 1383E8:166 @1380D2 term=FC
+Lupa
+#### 1383E8:167 @1380D7 term=FC
+Hell Slash
+#### 1383E8:168 @1380E0 term=FC
+Death Proclaim.
+#### 1383E8:169 @1380E7 term=FC
+Zorvaz
+#### 1383E8:170 @1380EE term=FC
+Grim Soul
+#### 1383E8:171 @1380F8 term=FC
+Tentacle Worm
+#### 1383E8:172 @138102 term=FC
+Cursed Pincher
+#### 1383E8:173 @13810E term=FC
+Grinning Axe
+#### 1383E8:174 @138114 term=FC
+Junkatz
+#### 1383E8:175 @13811B term=FC
+Lone Tear
+#### 1383E8:176 @138126 term=FC
+Death Smoke
+#### 1383E8:177 @13812F term=FC
+Executo
+#### 1383E8:178 @13813A term=FC
+Bolmeteus Steel D.
+#### 1383E8:179 @138146 term=FC
+Exorious
+#### 1383E8:180 @13814F term=FC
+Inv. Cataclysm
+#### 1383E8:181 @138158 term=FC
+Q-tronic Gargant.
+#### 1383E8:182 @138163 term=FC
+Valkaizer
+#### 1383E8:183 @13816D term=FC
+Bazagazeal Drgn
+#### 1383E8:184 @13817D term=FC
+Badlands Lizard
+#### 1383E8:185 @13818B term=FC
+Rikabu's Screwdr.
+#### 1383E8:186 @13819A term=FC
+Crisis Boulder
+#### 1383E8:187 @1381A6 term=FC
+Rumblesaur Q
+#### 1383E8:188 @1381B1 term=FC
+Cutthroat Skyt.
+#### 1383E8:189 @1381C0 term=FC
+Migasa
+#### 1383E8:190 @1381C4 term=FC
+Cocco Lupia
+#### 1383E8:191 @1381CD term=FC
+Spastic Missile
+#### 1383E8:192 @1381D8 term=FC
+Comet Missile
+#### 1383E8:193 @1381E3 term=FC
+Legionnaire Lizard
+#### 1383E8:194 @1381EF term=FC
+Gestuchar
+#### 1383E8:195 @1381F8 term=FC
+Machai
+#### 1383E8:196 @1381FE term=FC
+Magnus
+#### 1383E8:197 @13820A term=FC
+Torchclencher
+#### 1383E8:198 @138216 term=FC
+Picora's Wrench
+#### 1383E8:199 @138220 term=FC
+Choya
+#### 1383E8:200 @138225 term=FC
+Phantom D. Flame
+#### 1383E8:201 @13822D term=FC
+Ultra Mantis
+#### 1383E8:202 @138236 term=FC
+Cliffcrush Giant
+#### 1383E8:203 @13823E term=FC
+Splinterclaw Wasp
+#### 1383E8:204 @13824A term=FC
+Invincible Unity
+#### 1383E8:205 @138251 term=FC
+Vosh
+#### 1383E8:206 @138258 term=FC
+Clobber Totem
+#### 1383E8:207 @138263 term=FC
+Factory Shell Q
+#### 1383E8:208 @13826E term=FC
+Forbidding Totem
+#### 1383E8:209 @138278 term=FC
+Charmilia
+#### 1383E8:210 @13827E term=FC
+Mystic Treasure
+#### 1383E8:211 @138288 term=FC
+Cantanker. Giant
+#### 1383E8:212 @138291 term=FC
+Bliss Totem
+#### 1383E8:213 @13829E term=FC
+Feather Horn
+#### 1383E8:214 @1382A8 term=FC
+Paradise Horn
+#### 1383E8:215 @1382B4 term=FC
+Innocent Hunter
+#### 1383E8:216 @1382BF term=FC
+Pangaea's Will
+#### 1383E8:217 @1382C8 term=FC
+Trench Scarab
+#### 1383E8:218 @1382D4 term=FC
+Illusory Berry
+#### 1383E8:219 @1382DD term=FC
+Carrier Shell
+#### 1383E8:220 @1382E7 term=FC
+Mighty Bandit
+#### 1383E8:221 @1382F5 term=FC
+Slumber Shell
+#### 1383E8:222 @1382FD term=FC
+Garabon
+#### 1383E8:223 @138303 term=FC
+Dimension Gate
+#### 1383E8:224 @138311 term=FC
+Faerie Life
+#### 1383E8:225 @13831B term=FC
+Valborg
+#### 1383E8:226 @138325 term=FC
+Zaschack
+#### 1383E8:227 @13832C term=FC
+Giliam
+#### 1383E8:228 @138331 term=FC
+Amnis
+#### 1383E8:229 @138336 term=FC
+Olgate
+#### 1383E8:230 @13833D term=FC
+Velyrika Dragon
+#### 1383E8:231 @13834B term=FC
+Brigade Shell Q
+#### 1383E8:232 @138359 term=FC
+Pearl Carras
+#### 1383E8:233 @138363 term=FC
+Kazamira
+#### 1383E8:234 @138369 term=FC
+Aqua Hunter
+#### 1383E8:235 @138372 term=FC
+Emperor Aloera
+#### 1383E8:236 @13837E term=FC
+Twilight Terror
+#### 1383E8:237 @138389 term=FC
+Millstone Man
+#### 1383E8:238 @138391 term=FC
+Ganzo
+#### 1383E8:239 @138396 term=FC
+Galberius Dragon
+#### 1383E8:240 @1383A4 term=FC
+Verdant Hammer
+#### 1383E8:241 @1383B1 term=FC
+Parthia
+#### 1383E8:242 @1383B8 term=FC
+Your shields
+#### 1383E8:243 @1383C2 term=FC
+Opponent's shields
+#### 1383E8:244 @1383CC term=FC
+Opponent's hand
+#### 1383E8:245 @1383D4 term=FC
+You
+#### 1383E8:246 @1383D8 term=FC
+Opponent
+#### 1383E8:247 @1383DC term=FC
+
+#### 1383E8:248 @1383DD term=FC
+
+#### 1383E8:249 @1383DE term=FC
+
+#### 1383E8:250 @1383DF term=FC
+
+#### 1383E8:251 @1383E0 term=FC
+
+#### 1383E8:252 @1383E1 term=FC
+
+#### 1383E8:253 @1383E2 term=FC
+
+#### 1383E8:254 @1383E3 term=FC
+
+#### 1383E8:255 @1383E4 term=FC
+
