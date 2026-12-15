@@ -6,6 +6,9 @@ no ROM; everything game-specific is read from your own copy of the Japanese ROM 
 
 Just want to play? Use [`release/`](release): the IPS patch `Duel Masters 2 (English).ips` and its README.
 
+**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): apply `Duel Masters 2 (Italian).bps` to the same Japanese ROM
+(instructions in Italian: `release/italian/LEGGIMI.txt`).
+
 Related: [Duel Masters 1](https://github.com/kinshi-eden/duel-masters-1-english), [Duel Masters 3](https://github.com/kinshi-eden/duel-masters-3-english).
 
 ## Building
@@ -50,6 +53,7 @@ and the Arial Black font once: the build stops and prints the command (`python t
 | `script_en/` | The English script that the build inserts (made by `tools/merge.py`) |
 | `translation/` | Translation sources: `zz_dm3_import.txt` (text shared with the Duel Masters 3 translation) and `dm2_*.txt` |
 | `tools/` | Build pipeline and analysis tools; `*_gfx.py` are the graphics steps |
+| `italian/` | The files of the Italian version and its build script (see below) |
 | `release/` | The patch, its README and screenshots |
 
 ## Notes
@@ -59,6 +63,24 @@ and the Arial Black font once: the build stops and prints the command (`python t
   passwords still work and share the reward and the used flag. Names can be typed on the ABC tab.
 - This is a non-commercial fan project, not affiliated with Takara Tomy, Shogakukan or Wizards of the Coast.
   Please don't share ROMs or patched ROMs.
+
+## Italian version
+
+`italian/` holds only the files that differ from the English version: the Italian text
+(`italian/translation/zzz_italian.txt`, applied after the English sources) and Italian copies of the tools that draw
+words into the graphics. With everything from "Building" in place, run from the repository root:
+
+```
+python italian/build_italian.py
+```
+
+It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
+`build/italian/build/DM2_IT.gba` and its patches. The release ROM has CRC32 `F58FB8AB`; as in the English build, a ROM built
+from this repository alone differs from it in the title logo.
+
+A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
+and set names stay in English. This is a first version: it was only partly checked in an emulator and has not been
+proofread by a native speaker yet, so corrections are welcome.
 
 ## Licence
 
