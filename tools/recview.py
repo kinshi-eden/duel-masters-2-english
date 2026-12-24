@@ -3,9 +3,10 @@ that use tiles of the 4bpp LZ sheet SHEET; colour = palette index (gfxinspect co
 import sys, os, struct
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 from lzscan import lz77
+from gfxcore import jp_rom
 from montage import write_rgb
 from gfxinspect import PAL
-rom = open(os.path.join(os.path.dirname(T), "dm2.gba"), "rb").read()
+rom = jp_rom()
 sh = int(sys.argv[1], 16); ra = int(sys.argv[2], 16); n = int(sys.argv[3]); out = sys.argv[4]
 W, H = (int(sys.argv[5]), int(sys.argv[6])) if len(sys.argv) > 6 else (12, 2)
 d = lz77(rom, sh)[0]; S = 3

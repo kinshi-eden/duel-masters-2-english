@@ -10,7 +10,7 @@ pictures with the same layout)."""
 import sys, os, struct, json, re
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T); sys.path.insert(0, T)
 from lzscan import lz77
-from gfxcore import compress, find_free
+from gfxcore import compress, find_free, jp_rom
 
 TABLE = 0x6E6290; NPAIRS = 500      # the table ends where the panel asset table 0x6E7230 starts
 DB = 0x15CBCC                       # card database, 28 bytes per card id (byte 0 = civilization)
@@ -57,12 +57,14 @@ def lum(pal, i):
 
 BAR_FIT = 0.8; STATS = {}; _TPL = []
 LAST = {}                            # of the last process() call: "ops" (Card.ops) and "ink" (the name's palette index)
+_PALRGB = {}                         # palette -> the (r, g, b) of its entries 1-255
 def nearest_index(pal, k):
     """palette entry 1-255 of a 512-byte palette nearest to the 15-bit colour k (ties: the lowest index). The
     patcher page has the same function (make_patcher_html.py nearestIndex)."""
-    col = lambda v: struct.unpack_from("<H", pal, 2 * v)[0] & 0x7FFF
-    dist = lambda a, b: sum(abs((a >> s & 31) - (b >> s & 31)) for s in (0, 5, 10))
-    return min(range(1, 256), key=lambda v: (dist(col(v), k), v))
+    pal = bytes(pal[:512]); r, g, b = k & 31, k >> 5 & 31, k >> 10 & 31
+    if pal not in _PALRGB: _PALRGB[pal] = [(c & 31, c >> 5 & 31, c >> 10 & 31) for c in struct.unpack("<256H", pal)[1:]]
+    dist = [abs(x - r) + abs(y - g) + abs(z - b) for x, y, z in _PALRGB[pal]]
+    return dist.index(min(dist)) + 1
 TPL_AREA = [(x, y) for y in range(2, BAR_Y1) for x in range(12, 104)]
 def bar_templates():
     """Clean name bars: [{(x, y): 15-bit colour}], the bar of a card picture without a name.
@@ -76,7 +78,7 @@ def bar_templates():
         among the lighter two thirds of the pictures is the bar"""
     if _TPL: return _TPL
     import collections
-    jp = open(os.path.join(B, "dm2.gba"), "rb").read()
+    jp = jp_rom()
     users = collections.Counter(struct.unpack_from("<I", jp, TABLE + 8 * k)[0] for k in range(NPAIRS))
     civs = collections.defaultdict(list)
     for i in range(1, NPAIRS + 1):

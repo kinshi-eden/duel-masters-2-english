@@ -190,6 +190,22 @@ def repoint(rom, old_addr, new_addr):
         i = rom.find(old, i + 4)
     return n
 
+# the "Duel Jacker Show" town tour draws the main menu / card shop labels itself (code 0x080508C6, table 0x086E7500),
+# from records of 2 rows x 13 entries: 5 menu lines x (plain, label at column 2; highlighted at +52, label at column 0)
+SCENE = {0x679518: (0x677EB0, 0x677F10, 0x677F70, 0x677FD0, 0x678030),      # My House, Card Shop, Arena, Temple, DM Center
+         0x67D3C8: (0x67BF38, 0x67BF98, None, None, 0x67C0AE)}              # Buy Packs, Free Duel, -, -, Back
+
+def scene_labels(rom):
+    for base, recs in SCENE.items():
+        for k, a in enumerate(recs):
+            if a is None: continue
+            for copy, (src, lead) in enumerate(((a, 2), (a + 4 * W, 0))):
+                rows = [struct.unpack_from("<%dH" % W, rom, src + 2 * W * r) for r in range(H)]
+                first = min(i for row in rows for i, e in enumerate(row) if e & 0x3FF)
+                for r, row in enumerate(rows):
+                    out = ([0] * lead + list(row[first:]) + [0] * 13)[:13]
+                    struct.pack_into("<13H", rom, base + 52 * (2 * k + copy) + 26 * r, *out)
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     rom = bytearray(open(args[0], "rb").read())
@@ -198,6 +214,10 @@ def main():
     for sheet, items in MENUS.items():
         data, clen, nold, nused = process(rom, sheet, items, png)
         print("menu sheet 0x%X: %d label tiles -> %d, %s" % (sheet, nold, nused, store(rom, sheet, data, clen)))
+    scene_labels(rom)
+    for a in (0x6DDAC4, 0x6DDAF8, 0x6DE338, 0x6DE36C):          # Link Trade: the cell left of "Deck Trade" (tile 0x55 = left edge of the Japanese label)
+        assert struct.unpack_from("<H", rom, a)[0] & 0x3FF == 0x55, hex(a)
+        struct.pack_into("<H", rom, a, 0)
     open(args[0], "wb").write(rom)
 
 if __name__ == "__main__":

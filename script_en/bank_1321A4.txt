@@ -241,13 +241,13 @@ Shaper Blue
 #### 1321A4:068 @131DFE term=FC
 Bounce Beat
 #### 1321A4:069 @131E09 term=FC
-Jamila Poison
+Jamira Poison
 #### 1321A4:070 @131E15 term=FC
-Jamila Viper
+Jamira Viper
 #### 1321A4:071 @131E21 term=FC
-Jamila Venom
+Jamira Venom
 #### 1321A4:072 @131E2C term=FC
-Jamila Nox
+Jamira Nox
 #### 1321A4:073 @131E36 term=FC
   Black Dot
 #### 1321A4:074 @131E3D term=FC
@@ -294,24 +294,24 @@ Is this OK?
 Continuing will overwrite your save.
 　　　 Yes　  No<CMD 18 03 02 09 02>
 #### 1321A4:092 @131FA1 term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:093 @131FCE term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　1　  2　3　 4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:094 @131FFB term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　1　  2　3　 4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:095 @132028 term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　1　  2　3　 4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:096 @132055 term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　1　  2　3　 4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:097 @132082 term=F8
 Set 4, Challenge of Black Shadow,
 is now in the card shops!<wait>
-The fated clash of ゔ and _
+The clash of Light and Darkness
 draws everyone in... It begins now!!
 #### 1321A4:098 @1320D6 term=FC
 Returning to the DM Center.

@@ -3,8 +3,9 @@ after it are empty and unreferenced by the BG maps"""
 import sys, os, struct
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 from lzscan import lz77
+from gfxcore import jp_rom
 from vramview import layers, VOFF
-rom = open(os.path.join(os.path.dirname(T), "dm2.gba"), "rb").read()
+rom = jp_rom()
 F = lz77(rom, 0x657E88)[0]; key = F[32:32 * 4]
 for p in sys.argv[1:]:
     d = open(p, "rb").read(); V = d[VOFF:VOFF + 0x18000]

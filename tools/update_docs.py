@@ -1,5 +1,5 @@
 """update_docs.py    the English ROM's checksums in README.md and release/README.txt.
-render(data) returns both files' new text; build.py packs release/README.txt from it into the zip first and writes the
+render(data) returns both files' new text; build.py --release packs release/README.txt from it into the zip first and writes the
 loose files only after the zip is in place. Run alone, it updates both files from build/DM2_EN.gba and prints the
 checksums (for NOTES.md)."""
 import re, zlib, hashlib, os
@@ -21,10 +21,14 @@ def render(d):
         out[f] = s2
     return out
 
+def newline(p):
+    """the line ending the file has now (git may have checked it out with CRLF)"""
+    return "\r\n" if b"\r\n" in open(p, "rb").read() else "\n"
+
 def write(texts):
     for f, s in texts.items():
         p = os.path.join(B, f)
-        with open(p + ".tmp", "w", encoding="utf-8", newline="\n") as h: h.write(s)
+        with open(p + ".tmp", "w", encoding="utf-8", newline=newline(p)) as h: h.write(s)
         os.replace(p + ".tmp", p)
 
 if __name__ == "__main__":

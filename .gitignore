@@ -8,6 +8,7 @@ script_jp/
 
 # build output and local tools
 build/
+release/*.zip
 tools/armips/armips.exe
 emu/
 analysis/*

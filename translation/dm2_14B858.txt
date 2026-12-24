@@ -423,7 +423,7 @@ goes to the graveyard.<wait>
 If they tie, both creatures
 go to the graveyard.<F6>
 #### 14B858:082
-As long as you have creatures that
+While you have creatures that
 can attack, you can keep attacking.<F6>
 #### 14B858:084
 First, declare an attack on
@@ -582,8 +582,8 @@ Linked with Duel Masters GC.
 Don't unplug the GBA cable
 or turn off the power.
 #### 14B858:120
-Link successful!
-Got the secret card <CMD 0A>
+Link successful! You got the
+secret card <CMD 0A>
 and Deck Recipe 100!
 #### 14B858:121
 Link successful!

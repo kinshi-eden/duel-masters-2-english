@@ -2,10 +2,11 @@
 The title bar (top left, 3 tile rows) is part of each menu screen's LZ sheet; its tilemap is a raw map in the ROM,
 22 entries wide, stored once per screen variant (found by searching the rows seen in RAM dumps, emu/g1/*.bin).
 The Japanese title (white ink F / D, outline 2) is erased row by row with that row's own background pattern (the rows
-are dithered: the pattern is repeated every 2 px from a clean stretch of the same row) and the English title is drawn
+are dithered with a 2-px pattern: the most common colours of the row's even and odd columns) and the English title is drawn
 in DM2's English font with strokes doubled, outlined. Tiles shared within the map are unshared (copies appended to
 the sheet; VRAM tiles 256-511 of these screens are empty) and the other map copies get the same entries."""
 import sys, os, struct, json
+from collections import Counter
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T); sys.path.insert(0, T)
 from textgfx import Sheet, MapView
 from menu_gfx import store, live_addr
@@ -24,7 +25,7 @@ TITLES = {
     0x6E118C: ([0x6E1132, 0x6E1A5A], 15, "Link Duel"),    # DM Center > Link Duel (15-wide maps)
     0x6DDBFC: ([0x6DDBA2, 0x6DE408], 15, "Link Trade"),
 }
-RECT = (15, 5, 127, 18)              # text area of the bar (pixels): the Japanese titles lie in x 15-126, y 5-17
+RECT = (13, 4, 127, 18)              # text area of the bar (pixels): the Japanese titles lie in x 13-126, y 4-17
 INK, INK2, OUT = 15, 13, 2           # white, the light lower rows of the Japanese ink, outline
 FONT = open(os.path.join(B, "build", "en_font.bin"), "rb").read()
 WID = {int(k, 16): v for k, v in json.load(open(os.path.join(B, "build", "en_widths.json"))).items()}
@@ -41,20 +42,25 @@ def mask(text):
     y0 = min(p[1] for p in pts); x1 = max(p[0] for p in pts)
     return {(px, py - y0) for px, py in pts}, x1 + 1
 
-def erase(v, rect):
+def erase(v, rect, text=(INK, 14, INK2, OUT)):
     x0, y0, x1, y1 = rect
     for y in range(y0, y1):
-        # clean reference: the 2-px pattern of the row just right of the text area
-        ref = [v.get(x, y) for x in range(x1, x1 + 4)]
-        pat = {x % 2: c for x, c in zip(range(x1, x1 + 4), ref) if c not in (None, INK, INK2, OUT)}
+        # the row's 2-px background pattern: the most common colour of its even and odd columns, text colours and
+        # transparent left out (the pixels right of the text area belong to the bar's end on some rows)
+        pat = {}
+        for p in (0, 1):
+            c = Counter(v.get(x, y) for x in range(x0, x1) if x % 2 == p)
+            for k in (None, 0) + tuple(text): c.pop(k, None)
+            if c: pat[p] = c.most_common(1)[0][0]
         if not pat: continue
         for x in range(x0, x1):
             v.put(x, y, pat.get(x % 2, list(pat.values())[0]))
 
 def bar_rect(v):
-    """text area of this bar: from x 15 to 6 px before the bar's inner right end (last colour-4 pixel of row 12)"""
-    end = max(x for x in range(8 * v.w) if v.get(x, 12) == 4)
-    return (RECT[0], RECT[1], end - 5, RECT[3])
+    """text area of this bar: from 9 px after its inner left end to 6 px before its inner right end (first / last
+    colour-4 pixel of row 12)"""
+    row = [x for x in range(8 * v.w) if v.get(x, 12) == 4]      # the Arena / Temple bars start 8 px further right
+    return (row[0] + 9, RECT[1], row[-1] - 5, RECT[3])
 
 def draw(v, text, rect):
     m, w = mask(text)

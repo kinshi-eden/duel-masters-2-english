@@ -610,7 +610,7 @@ Exploding Cactus
 #### 12908C:044
 Torcon
 #### 12908C:045
-Syrius<nl2>Firmament Elemental
+Divine Machine Armor Valborg
 #### 12CBF8:001
 ・Double breaker
 #### 12CBF8:002
@@ -722,8 +722,8 @@ Syrius<nl2>Firmament Elemental
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 12CBF8:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -1130,9 +1130,8 @@ Syrius<nl2>Firmament Elemental
 ・This creature can't be blocked.
 #### 12CBF8:139
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 12CBF8:140
 ・Shield trigger
@@ -1224,9 +1223,9 @@ Syrius<nl2>Firmament Elemental
 #### 12CBF8:159
 ・Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 12CBF8:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -1286,7 +1285,7 @@ Syrius<nl2>Firmament Elemental
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 12CBF8:172
 ・When you put this creature into
@@ -1362,7 +1361,7 @@ Syrius<nl2>Firmament Elemental
 #### 12CBF8:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 12CBF8:188
 ・Shield trigger
 ・Put this spell into your mana
@@ -1629,7 +1628,7 @@ Syrius<nl2>Firmament Elemental
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 12CBF8:238
 ・Power attacker +3000
 #### 12CBF8:239
@@ -1667,7 +1666,7 @@ Syrius<nl2>Firmament Elemental
 ・Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 12CBF8:246
 ・Double breaker
 ・Each other light creature in the
@@ -1886,7 +1885,7 @@ Syrius<nl2>Firmament Elemental
 #### 12DD90:035
 ・Evolution: Put on one of your
 　Horned Beasts.
-{K279} Double breaker
+・Double breaker
 ・When you put this creature into
 　the battle zone, search your
 　deck. You may take a nature
@@ -2162,6 +2161,9 @@ One more point and I win!
 #### 12FCBC:074
 Mukikikikiii!
 You're strong!
+#### 12FCBC:075
+Ukikii!
+See how strong my Nature deck is!
 #### 12FCBC:076
 Hmph. Let's see what
 you're made of...
@@ -2302,6 +2304,9 @@ Is this OK?
 #### 12FCBC:116
 <CMD 0A> also got
 2 booster packs!
+#### 12FCBC:117
+Nature & Fire Super Rush deck
+Attack fast and hard!
 #### 12FCBC:118
 Fire & Darkness: wrecking deck!
 I'll wipe out every enemy creature!
@@ -2311,8 +2316,11 @@ You won't get your way with me!
 #### 12FCBC:120
 Light & Water: super-defense deck!
 I'll control the field and grind!
+#### 12FCBC:121
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
 #### 12FCBC:122
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:123
 Finish tuning your deck?
@@ -2324,7 +2332,7 @@ Restore the deck and go back?
 #### 12FCBC:125
 {^96}Victory
 #### 12FCBC:126
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4
 #### 12FCBC:127
 Is this card OK?
@@ -2439,13 +2447,13 @@ Shaper Blue
 #### 12FCBC:174
 Bounce Beat
 #### 12FCBC:175
-Jamila Poison
+Jamira Poison
 #### 12FCBC:176
-Jamila Viper
+Jamira Viper
 #### 12FCBC:177
-Jamila Venom
+Jamira Venom
 #### 12FCBC:178
-Jamila Nox
+Jamira Nox
 #### 12FCBC:179
 {^96}Black Dot
 #### 12FCBC:180
@@ -2504,6 +2512,8 @@ Ahahaha! Small fry, wiped out!
 With this, it's game set!
 #### 12FCBC:207
 Ukikikikikikikikikiiiiiiiii!
+#### 12FCBC:208
+Ukikikii! See the power of Nature!
 #### 12FCBC:209
 Mukiki! Fear the mono-color deck!
 #### 12FCBC:210
@@ -2613,19 +2623,19 @@ see your rivals' deck recipes!<wait>
 Study the decks your rivals
 use and learn from them!
 #### 12FCBC:247
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:248
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:249
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:250
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:251
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:252
 Which screen shows first?
@@ -3487,13 +3497,13 @@ Shaper Blue
 #### 1321A4:068
 Bounce Beat
 #### 1321A4:069
-Jamila Poison
+Jamira Poison
 #### 1321A4:070
-Jamila Viper
+Jamira Viper
 #### 1321A4:071
-Jamila Venom
+Jamira Venom
 #### 1321A4:072
-Jamila Nox
+Jamira Nox
 #### 1321A4:073
   Black Dot
 #### 1321A4:074
@@ -3540,24 +3550,24 @@ Is this OK?
 Continuing will overwrite your save.
 {@48}Yes{@120}No<CMD 18 03 02 09 02>
 #### 1321A4:092
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:093
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:094
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:095
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:096
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 1321A4:097
 Set 4, Challenge of Black Shadow,
 is now in the card shops!<wait>
-The fated clash of ゔ and _
+The clash of Light and Darkness
 draws everyone in... It begins now!!
 #### 1321A4:098
 Returning to the DM Center.
@@ -3866,10 +3876,10 @@ Cancel the trade and go back?
 Looks like you're short on DP.
 Win duels to earn DP!
 #### 1339DC:096
-Cancelled.
+Canceled.
 Going back somewhere.
 #### 1339DC:097
-The trade was cancelled.
+The trade was canceled.
 Please press the A Button.
 #### 1339DC:098
 No trade was made!
@@ -4162,68 +4172,68 @@ What will <CMD 0A> do?
 Use this creature's ↺ability.
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 134680:002
-For Arc Vine's ↺ability,
+For Arc Bine's ↺ability,
 choose a Light creature to tap.
 #### 134680:003
-For F. Megacluster's ↺ability,
+For Fort Megacluster's ↺ability,
 choose a Water creature to tap.
 #### 134680:004
-For Grazaldo's ↺ability,
+For Gigazald's ↺ability,
 choose a Darkness creature to tap.
 #### 134680:005
-For Executor's ↺ability,
+For Executo's ↺ability,
 choose a Fire creature to tap.
 #### 134680:006
-For Babylon's ↺ability,
+For Vosh's ↺ability,
 choose a Nature creature to tap.
 #### 134680:007
-Arc Vine's ability taps
+Arc Bine's ability taps
 creatures in the battle zone.
 #### 134680:008
-F. Megacluster's ability
+Fort Megacluster's ability
 draws a card.
 #### 134680:010
-Executor's ability
+Executo's ability
 powers up a creature.
 #### 134680:011
-Babylon's ability puts a deck
+Vosh's ability puts a deck
 card into the mana zone.
 #### 134680:013
-Admis's ↺ability lets you
+Adomis's ↺ability lets you
 look at 1 shield.
 #### 134680:014
-Goule Chain's ↺ability taps
+Chen Treg's ↺ability taps
 a creature in the battle zone.
 #### 134680:016
-Shineshell C.'s ↺ability
-draws a card.
+Neon Cluster's ↺ability
+draws 2 cards.
 #### 134680:017
 Sopian's ↺ability makes a
 creature unblockable.
 #### 134680:018
-Tank Man's ↺ability destroys
+Tank Mutant's ↺ability destroys
 an opposing creature.
 #### 134680:019
-Paul's ↺ability gives
+Lupa's ↺ability gives
 a creature Slayer.
 #### 134680:021
-Pikap's Driver's ↺ability
+Rikabu's Screwdriver's ↺ability
 destroys an opposing blocker.
 #### 134680:022
 Migasa's ↺ability gives
 a creature Double Breaker.
 #### 134680:023
-Muramasa Lizard's ↺ability
+Legionnaire Lizard's ↺ability
 gives Speed Attacker.
 #### 134680:025
-Blessing Totem's ↺ability puts a
-graveyard card into the mana zone.
+Bliss Totem's ↺ability puts up to
+3 graveyard cards into mana.
 #### 134680:026
 Mighty Bandit's ↺ability
 powers up a creature.
 #### 134680:027
 Millstone Man's ↺ability puts
-enemy deck cards in the graveyard.
+opposing deck cards in the graveyard.
 #### 134680:028
 Choose 1 of your creatures
 in the battle zone to power up.
@@ -6385,8 +6395,8 @@ Opponent
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 13C2BC:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -6793,9 +6803,8 @@ Opponent
 ・This creature can't be blocked.
 #### 13C2BC:139
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 13C2BC:140
 {K27F} Shield trigger
@@ -6887,9 +6896,9 @@ Opponent
 #### 13C2BC:159
 {K279} Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 13C2BC:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -6949,7 +6958,7 @@ Opponent
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 13C2BC:172
 ・When you put this creature into
@@ -7025,7 +7034,7 @@ Opponent
 #### 13C2BC:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 13C2BC:188
 {K27F} Shield trigger
 ・Put this spell into your mana
@@ -7292,7 +7301,7 @@ Opponent
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 13C2BC:238
 ・Power attacker +3000
 #### 13C2BC:239
@@ -7330,7 +7339,7 @@ Opponent
 {K27F} Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 13C2BC:246
 {K279} Double breaker
 ・Each other light creature in the
@@ -7597,7 +7606,7 @@ Opponent
 #### 14047C:044
 {K27F} Shield trigger
 #### 14047C:045
-品 Triple breaker
+{K27A} Triple breaker
 {K278} Blocker
 #### 14047C:046
 {K278} Blocker
@@ -7655,7 +7664,7 @@ Opponent
 　fire creature in the battle zone
 　and tap it.
 #### 14047C:057
-品 Triple breaker
+{K27A} Triple breaker
 ・When you put this creature into
 　the battle zone, return all other
 　creatures from the battle zone
@@ -7704,7 +7713,7 @@ Opponent
 　from your mana zone to your
 　hand.
 #### 14047C:069
-品 Triple breaker
+{K27A} Triple breaker
 ・When you put this creature into
 　the battle zone, destroy all your
 　other creatures.
@@ -7750,7 +7759,7 @@ Opponent
 　You can't use the "shield trigger"
 　ability of that shield.
 #### 14047C:081
-品 Triple breaker
+{K27A} Triple breaker
 #### 14047C:082
 ☺{K279} Double breaker
 #### 14047C:083
@@ -7767,7 +7776,7 @@ Opponent
 　mana zone and put it into his
 　graveyard.
 #### 14047C:086
-品 Triple breaker
+{K27A} Triple breaker
 ・Power attacker +8000
 #### 14047C:087
 ヽ Speed attacker
@@ -7807,7 +7816,7 @@ Opponent
 　from your mana zone into the
 　battle zone.
 #### 14047C:095
-品 Triple breaker
+{K27A} Triple breaker
 ・Power attacker +7000
 ・This creature can't attack
 　creatures.
@@ -8257,7 +8266,7 @@ Opponent
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 14047C:191
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -8288,7 +8297,7 @@ Opponent
 #### 14047C:197
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 14047C:199
 ・Power attacker +1000
@@ -8503,10 +8512,9 @@ Opponent
 ・Power attacker +2000
 #### 14047C:241
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.
 #### 14290C:000
 <CMD 0A>'s house.
 Tune your decks or save here.
@@ -9139,7 +9147,7 @@ Boost mana with Nature, hand with
 Water, then attack with big guys!
 #### 14290C:221
 Summon like crazy, attack like crazy!
-Crush pests with Darkness spells!
+Wipe out pests with Darkness spells!
 #### 14290C:222
 Tie up your opponent with Light
 and Darkness spells and blockers!
@@ -9188,8 +9196,7 @@ Too bad,
 <CMD 0A>.<wait>
 Watch your shields
 against Set 3 decks!<wait>
-After Deep Green Magic Circle
-or Emeral,<wait>
+After Mana Nexus or Emeral,<wait>
 there's a good chance a Shield
 Trigger has been hidden!<wait>
 Early in a duel, it can help
@@ -9206,7 +9213,7 @@ When there's a rival
 you just can't beat,<wait>
 put cards that are strong
 against their civilization in your deck!<wait>
-Aries and Genocide have
+Aeris and Photocide have
 high power. I recommend them!<wait>
 Come back to the arena!
 #### 14290C:231
@@ -9306,8 +9313,8 @@ Attack this shield.
 Attack <CMD 0A>.
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 144F7C:012
-<CMD 0A> attacked a shield.
-Choose a blocker.
+<CMD 0A> attacked
+a shield. Choose a blocker.
 #### 144F7C:013
 <CMD 0A> is under attack.
 Choose a blocker.
@@ -9364,7 +9371,7 @@ mana zone into the graveyard.
 Each player puts 1 card from their
 mana zone into the graveyard.
 #### 144F7C:048
-How many will <CMD 0A> draw?
+<CMD 0A>: cards to draw?
 Cards left in deck: <CMD 07>
 #### 144F7C:049
 Is <CMD 07> OK?
@@ -9376,8 +9383,8 @@ that must attack.
 Choose up to <CMD 07> of your creatures
 that can't be blocked this turn.
 #### 144F7C:053
-Choose up to <CMD 07> opposing creatures
-in the battle zone and tap them.
+Choose opposing creatures to tap
+in the battle zone (up to <CMD 07>).
 #### 144F7C:054
 Choose 1 of your creatures
 that can't be blocked this turn.
@@ -9401,8 +9408,8 @@ Finish checking?
 Choose 1 untapped opposing
 creature and destroy it.
 #### 144F7C:070
-<CMD 0A> went from the hand
-to the graveyard.
+<CMD 0A> went from
+the hand to the graveyard.
 #### 144F7C:071
 Choose 1 of your creatures in
 the battle zone to power up.
@@ -9422,8 +9429,8 @@ put it into the mana zone.
 Choose 1 of your creatures and
 put it into the mana zone.
 #### 144F7C:078
-Put <CMD 0A> from the battle
-zone into the mana zone.
+Put <CMD 0A> from the
+battle zone into the mana zone.
 #### 144F7C:083
 No card was put
 into the hand.
@@ -9440,8 +9447,8 @@ mana zone; put it in the graveyard.
 Choose 1 card from your deck and
 put it into your mana zone.
 #### 144F7C:090
-Put <CMD 0A> from the deck
-into the mana zone.
+Put <CMD 0A> from
+the deck into the mana zone.
 #### 144F7C:094
 Choose 1 card from your hand
 and add it to your shields.
@@ -9457,8 +9464,8 @@ Is <CMD 07> OK?
 Choose 1 of your Darkness
 creatures to destroy.
 #### 144F7C:104
-Put <CMD 0A> from the battle
-zone into the graveyard.
+Put <CMD 0A> from the
+battle zone into the graveyard.
 #### 144F7C:106
 Choose 1 of your shields
 and put it into the graveyard.
@@ -9466,8 +9473,8 @@ and put it into the graveyard.
 Destroyed creatures in the battle
 zone with power 3000 or less.
 #### 144F7C:109
-Choose 1 creature with power 6000
-or less in the battle zone; destroy it.
+Choose 1 creature with power
+6000 or less; destroy it.
 #### 144F7C:110
 Put <CMD 07> card(s) from the
 shields into the mana zone.
@@ -9479,13 +9486,13 @@ Moved <CMD 0A> from the
 mana zone to the shields.
 #### 144F7C:114
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 144F7C:115
-Choose up to <CMD 07> cards in
+Choose up to <CMD 07> card(s) in
 your opponent's mana zone.
 #### 144F7C:118
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 144F7C:119
 Choose 1 of your creatures
 in the battle zone.
@@ -9493,8 +9500,8 @@ in the battle zone.
 Your opponent chooses and
 discards <CMD 07> card(s).
 #### 144F7C:123
-Choose any number of cards in your
-mana zone to put in the graveyard.
+Choose any number of mana cards
+to put in the graveyard.
 #### 144F7C:124
 Put <CMD 07> mana card(s) in the
 graveyard and drew <CMD 07> card(s).
@@ -9605,8 +9612,8 @@ graveyard into the mana zone.
 Destroy 1 of your creatures
 to power up.
 #### 144F7C:211
-Three-Eyed DF gained Double
-Breaker and power +2000.
+Three-Eyed Dragonfly gained
+Double Breaker and power +2000.
 #### 144F7C:212
 No card was drawn.
 #### 144F7C:214
@@ -9620,34 +9627,34 @@ Attack the player.
 Nothing is chosen. Is that OK?
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 144F7C:221
-<CMD 0A> attacked the player.
-Choose a blocker.
+<CMD 0A> attacked
+the player. Choose a blocker.
 #### 144F7C:222
-The destroyed Daba Torre
+The discarded Dava Torey
 came into the battle zone.
 #### 144F7C:223
-Choose 1 Obsidian B. in your mana
-zone to put into the battle zone.
+Choose 1 Obsidian Scarab from
+mana to put into the battle zone.
 #### 144F7C:224
-Put Obsidian B. from the mana
+Put Obsidian Scarab from the mana
 zone into the battle zone.
 #### 144F7C:227
-Choose 1 Ambush S. in your mana
-zone to put into the battle zone.
+Choose 1 Ambush Scorpion from
+mana to put into the battle zone.
 #### 144F7C:228
-Put Ambush S. from the mana
-zone into the battle zone.
+Put Ambush Scorpion from the
+mana zone into the battle zone.
 #### 144F7C:231
-Hauks's ability discards
+Schuka's ability discards
 both players' hands.
 #### 144F7C:232
-Choose a Poppo Chappy
+Choose a Kip Chippotto
 to destroy instead.
 #### 144F7C:233
 Save <CMD 0A>?
 {@}Yes{@}No<CMD 2C 03 02 0C 02>
 #### 144F7C:234
-Destroyed Poppo Chappy
+Destroyed Kip Chippotto
 instead of <CMD 0A>.
 #### 144F7C:235
 Choose the shield
@@ -11011,7 +11018,7 @@ Cancel the trade?
 Is this deck OK?
 {@36}Yes{@108}No<CMD 17 03 02 0C 02>
 #### 14B858:136
-The trade was cancelled.
+The trade was canceled.
 Please press the A Button.
 #### 14B858:140
 Some decks can't be used anymore
@@ -11448,7 +11455,7 @@ Pick your moment to summon it!
 #### 14F060:177
 {^216}☹Splash{K29D}
 Sho's Set 3 deck.
-Humanoid speed, backed up by
+Human speed, backed up by
 water and light spells! Fire attack,
 water hand control, light defense:
 a deck that wants it all!
@@ -11993,7 +12000,7 @@ away with Scarlet Skyterror.
 {^216}☹Evo Rush{K29D}
 A Set 2 deck.
 An evolution creature deck with
-2 races: Humanoid, Liquid People.
+2 races: Human, Liquid People.
 Collecting the cards is tough,
 but its strength is guaranteed!
 #### 14F060:247
@@ -12427,8 +12434,8 @@ You won't get past me that easily!
 I will never let you
 reach Lord Hakuoh!
 #### 154388:044
-Ugh, I never thought you'd get this
-far... Forgive me, Lord Hakuoh...
+Ugh, I never thought you'd go
+this far... Forgive me, Lord Hakuoh...
 #### 154388:045
 Heh heh heh...
 You're not even worth talking to.

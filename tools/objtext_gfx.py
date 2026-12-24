@@ -170,7 +170,7 @@ PROMPT = [(0, 0, (64, 56, 256, 64)), (192, 0, (0, 64, 64, 72))]
 PSTYLE = dict(ink=15, inkset=(3, 15), bg=2, fonts=("thin", "tiny"), align="left")
 PROMPT_TOPS = [(104, 32, 128, 40), (104, 40, 136, 48), (104, 48, 128, 56)]
 def prompt_labels(line1, line2):
-    return ([(PROMPT, (1, 0, 80, 8), line1, PSTYLE), (PROMPT, (80, 0, 81, 8), "", PSTYLE), (PROMPT, (81, 0, 160, 8), line2, PSTYLE),
+    return ([(PROMPT, (0, 0, 1, 8), "", PSTYLE), (PROMPT, (1, 0, 80, 8), line1, PSTYLE), (PROMPT, (80, 0, 81, 8), "", PSTYLE), (PROMPT, (81, 0, 160, 8), line2, PSTYLE),
              (PROMPT, (160, 0, 256, 8), "START: Set trump", PSTYLE)]
             + [([(0, 0, r)], (0, 6, r[2] - r[0], 8), "", PSTYLE) for r in PROMPT_TOPS])
 
@@ -269,7 +269,8 @@ def main():
                     if v.get(x, y) in st["inkset"]: v.put(x, y, st["bg"])
             if st.get("enh"):                       # one size for a whole set of words: English font at a fixed height
                 m = textgfx.en_mask(text, 1); h = st["enh"]
-                m = textgfx.resample(m, min(x1 - x0 - 2, max(1, round(len(m[0]) * h / len(m)))), h)
+                if round(len(m[0]) * h / len(m)) > x1 - x0 - 2: m = textgfx.small_mask(text, "thin")      # squeezed, its letters would touch
+                m = textgfx.resample(m, min(x1 - x0 - 2, len(m[0]), max(1, round(len(m[0]) * h / len(m)))), h)
                 tx = x0 + (x1 - x0 - len(m[0])) // 2; ty = y0 + (y1 - y0 - h) // 2
                 for yy in range(h):
                     for xx in range(len(m[0])):

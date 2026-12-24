@@ -119,8 +119,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 12CBF8:031 @129698 term=FC
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -545,9 +545,8 @@
 ・This creature can't be blocked.
 #### 12CBF8:139 @12AB8B term=FC
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 12CBF8:140 @12ABDA term=FC
 ・Shield trigger
@@ -641,9 +640,9 @@
 #### 12CBF8:159 @12B042 term=FC
 ・Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 12CBF8:160 @12B095 term=FC
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -703,7 +702,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 12CBF8:172 @12B410 term=FC
 ・When you put this creature into
@@ -779,7 +778,7 @@
 #### 12CBF8:187 @12B80F term=FC
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 12CBF8:188 @12B850 term=FC
 ・Shield trigger
 ・Put this spell into your mana
@@ -1050,7 +1049,7 @@
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 12CBF8:238 @12C79E term=FC
 ・Power attacker +3000
 #### 12CBF8:239 @12C7AF term=FC
@@ -1088,7 +1087,7 @@
 ・Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 12CBF8:246 @12C9CD term=FC
 ・Double breaker
 ・Each other light creature in the

@@ -11,6 +11,7 @@ from collections import Counter
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T); sys.path.insert(0, T)
 from lzscan import lz77
 from menu_gfx import store, live_addr
+from gfxcore import jp_rom
 
 TABLE = 0x6E6290
 SHEETS = [(0x706724, 108), (0x708EA8, 57)]
@@ -21,7 +22,7 @@ def picture(rom, card):
 
 def main():
     rom = bytearray(open(sys.argv[1], "rb").read())
-    jp = open(os.path.join(B, "dm2.gba"), "rb").read()
+    jp = jp_rom()
     for sheet, card in SHEETS:
         old, new = picture(jp, card), picture(rom, card)
         orig = lz77(jp, sheet)[0]

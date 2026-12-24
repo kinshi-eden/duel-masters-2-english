@@ -223,7 +223,7 @@
 #### 14047C:044 @13D3DD term=FC
 {K27F} Shield trigger
 #### 14047C:045 @13D3E5 term=FC
-品 Triple breaker
+{K27A} Triple breaker
 {K278} Blocker
 #### 14047C:046 @13D3F8 term=FC
 {K278} Blocker
@@ -281,7 +281,7 @@
 　fire creature in the battle zone
 　and tap it.
 #### 14047C:057 @13D6E7 term=FC
-品 Triple breaker
+{K27A} Triple breaker
 ・When you put this creature into
 　the battle zone, return all other
 　creatures from the battle zone
@@ -330,7 +330,7 @@
 　from your mana zone to your
 　hand.
 #### 14047C:069 @13D970 term=FC
-品 Triple breaker
+{K27A} Triple breaker
 ・When you put this creature into
 　the battle zone, destroy all your
 　other creatures.
@@ -376,7 +376,7 @@
 　You can't use the "shield trigger"
 　ability of that shield.
 #### 14047C:081 @13DBF4 term=FC
-品 Triple breaker
+{K27A} Triple breaker
 #### 14047C:082 @13DBFE term=FC
 ☺{K279} Double breaker
 #### 14047C:083 @13DC0A term=FC
@@ -393,7 +393,7 @@
 　mana zone and put it into his
 　graveyard.
 #### 14047C:086 @13DC96 term=FC
-品 Triple breaker
+{K27A} Triple breaker
 ・Power attacker +8000
 #### 14047C:087 @13DCB0 term=FC
 ヽ Speed attacker
@@ -433,7 +433,7 @@
 　from your mana zone into the
 　battle zone.
 #### 14047C:095 @13DE7A term=FC
-品 Triple breaker
+{K27A} Triple breaker
 ・Power attacker +7000
 ・This creature can't attack
 　creatures.
@@ -895,7 +895,7 @@
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 14047C:191 @13F693 term=FC
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -926,7 +926,7 @@
 #### 14047C:197 @13F82F term=FC
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 14047C:198 @13F87B term=FC
 
@@ -1149,7 +1149,6 @@
 ・Power attacker +2000
 #### 14047C:241 @14041B term=FC
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.

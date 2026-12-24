@@ -35,11 +35,11 @@ def row(*rects):
     for r in rects: out.append((x, 0, r)); x += r[2] - r[0]
     return out
 
-GREY = dict(ink=3, inkset=(3,), bg=2, fonts=("thin", "tiny"), align="rim.")
-WHITE = dict(ink=15, inkset=(15, 3), bg=0, fonts=("thin", "tiny"), align="rim.")
-HEAD = dict(ink=2, inkset=(2, 3), bg=15, fonts=("thin", "tiny"), align="rim.")
+GREY = dict(ink=3, inkset=(3,), bg=2, fonts=("thin", "tiny"), align="left")
+WHITE = dict(ink=15, inkset=(15, 3), bg=0, fonts=("thin", "tiny"), align="left")
+HEAD = dict(ink=2, inkset=(2, 3), bg=15, fonts=("thin", "tiny"), align="left")
 
-POPUP_ITEMS = ["Modifica mazzo", "Nome mazzo", "Frase dell'asso", "Colore", "Copia mazzo", "Svuota mazzo"]
+POPUP_ITEMS = ["Modif. mazzo", "Nome mazzo", "Frase dell'asso", "Colore", "Copia mazzo", "Svuota mazzo"]
 POPUP_OVERLAYS = [row((128, 48, 208, 64)), row((208, 48, 256, 64), (0, 64, 32, 80)), row((32, 64, 128, 80)),
                   row((128, 64, 240, 80)), row((0, 80, 96, 96)), row((96, 80, 192, 96))]
 POPUP_OVERLAY_X = [10, 8, 10, 8, 8, 8]      # overlay k's left edge in the window: its white word covers the grey one exactly
@@ -54,14 +54,14 @@ BLANK = True                    # piece shown empty (its word has no English cou
 G_DECK = [((136, 40, 160, 48), 84), ((128, 40, 160, 48), 76)]
 W_DECK = [((192, 24, 224, 32), 76)]
 TUNE_MENU = [
-    ("Deck Modif.", G_DECK + [((160, 40, 192, 48), 108), ((192, 40, 224, 48), 140, BLANK)],
+    ("Mazzo modif.", G_DECK + [((160, 40, 192, 48), 108), ((192, 40, 224, 48), 140, BLANK)],
                   W_DECK + [((160, 32, 192, 40), 108), ((192, 32, 224, 40), 140, BLANK)]),
-    ("Deck Equil.", G_DECK + [((160, 48, 192, 56), 108), ((192, 40, 224, 48), 132, BLANK)],
+    ("Mazzo equil.", G_DECK + [((160, 48, 192, 56), 108), ((192, 40, 224, 48), 132, BLANK)],
                      W_DECK + [((224, 16, 256, 24), 108), ((192, 32, 224, 40), 132, BLANK)]),
     ("Carte", [((32, 56, 64, 64), 84), ((192, 40, 224, 48), 108, BLANK)], [((192, 16, 224, 24), 84), ((192, 32, 224, 40), 108, BLANK)]),
-    ("Deck Reset", G_DECK + [((192, 48, 224, 56), 108), ((224, 48, 256, 56), 140, BLANK)],
+    ("Mazzo reset", G_DECK + [((192, 48, 224, 56), 108), ((224, 48, 256, 56), 140, BLANK)],
                    W_DECK + [((224, 32, 256, 40), 108), ((72, 48, 104, 56), 132, BLANK)]),
-    ("Deck Scelta", G_DECK + [((224, 40, 256, 48), 108), ((128, 48, 160, 56), 140, BLANK)],
+    ("Mazzo scelta", G_DECK + [((224, 40, 256, 48), 108), ((128, 48, 160, 56), 140, BLANK)],
                     W_DECK + [((224, 24, 256, 32), 108), ((128, 32, 160, 40), 140, BLANK)]),
 ]
 PHRASES = {0xDCB78: [(text, 86, grey, (3, 2)) for text, grey, white in TUNE_MENU]
@@ -69,7 +69,7 @@ PHRASES = {0xDCB78: [(text, 86, grey, (3, 2)) for text, grey, white in TUNE_MENU
 
 # Set selector of deck tune (sheet 0xDF468, row y 16-24, white ink F with grey antialias on transparent 0): three 8x8
 # sprites 第 + digit + 弾 (digits 1-6 are their own tiles) or プ ロ モ. English: DM + -N + (empty) = "DM-1", PROMO.
-SETSEL = dict(ink=15, inkset=tuple(range(1, 16)), bg=0, fonts=("tiny",), align="rim.")
+SETSEL = dict(ink=15, inkset=tuple(range(1, 16)), bg=0, fonts=("tiny",), align="left")
 SETSEL_LABELS = ([([(0, 0, (48, 16, 56, 24))], (0, 0, 8, 8), "DM", SETSEL), ([(0, 0, (64, 16, 72, 24))], (0, 0, 8, 8), "", SETSEL)]
                  + [([(0, 0, (x, 16, x + 8, 24))], (0, 0, 8, 8), "-%d" % n, SETSEL) for n, x in ((1, 56), (2, 72), (3, 80), (4, 88), (5, 96), (6, 104))]
                  + [([(0, 0, (112, 16, 136, 24))], (0, 0, 24, 8), "PROMO", SETSEL)])
@@ -85,10 +85,10 @@ SETSEL_LABELS = ([([(0, 0, (48, 16, 56, 24))], (0, 0, 8, 8), "DM", SETSEL), ([(0
 #   4 Return of the Survivor    [41-44]@24 [10-13]@56 [45-46]@88 [47]@104 [48-51]@112
 #   5 Invincible Soul           [52-55]@40 [56-59]@72 [60-61]@104 [62]@120
 # (strip x from, to, text, align): strip x = 8 * tile
-PACK_STRIP = [(0, 38, "Duel", "right"), (40, 72, "Master", "right"), (72, 80, "s", "rim."), (80, 112, "of", "center"),
-              (112, 160, "Destruction", "rim."), (160, 208, "Evolution", "rim."), (208, 224, "", "rim."),
-              (224, 264, "Challenge", "rim."), (264, 296, "Black", "rim."), (296, 328, "Shadow", "rim."),
-              (328, 360, "Return", "rim."), (360, 376, "the", "rim."), (376, 416, "Survivor", "rim."),
+PACK_STRIP = [(0, 38, "Duel", "right"), (40, 72, "Master", "right"), (72, 80, "s", "left"), (80, 112, "of", "center"),
+              (112, 160, "Destruction", "left"), (160, 208, "Evolution", "left"), (208, 224, "", "left"),
+              (224, 264, "Challenge", "left"), (264, 296, "Black", "left"), (296, 328, "Shadow", "left"),
+              (328, 360, "Return", "left"), (360, 376, "the", "left"), (376, 416, "Survivor", "left"),
               (416, 504, "Invincible Soul", "center")]
 
 def strip(s, items, ink=15, bg=1):
@@ -101,7 +101,7 @@ def strip(s, items, ink=15, bg=1):
         if len(m) < 7: m = [[0] * len(m[0])] * (7 - len(m)) + m
         w = len(m[0])
         if w > x1 - x0: raise SystemExit("pack name %r: %d px, %d room" % (text, w, x1 - x0))
-        tx = x0 + (0 if align == "rim." else x1 - x0 - w if align == "right" else (x1 - x0 - w) // 2)
+        tx = x0 + (0 if align == "left" else x1 - x0 - w if align == "right" else (x1 - x0 - w) // 2)
         for y, r in enumerate(m):
             for x, v in enumerate(r):
                 if v: s.put(*loc(tx + x, 1 + y), ink)
@@ -150,7 +150,7 @@ def sprite_titles(rom):
 # antialias on 12), in three 16-px bands; each word redrawn inside the span its Japanese used (12x16 English font).
 # あと N まい (cards left, x 240-256): あと empty, まい -> "left" (white F, outline 1, transparent).
 STEP = dict(ink=15, inkset=(13, 14, 15), bg=12, fonts=("en",), align="center", enh=10)
-LEFT = dict(ink=15, inkset=(1, 2, 15), bg=0, fonts=("thin", "tiny"), align="rim.", ring=1)
+LEFT = dict(ink=15, inkset=(1, 2, 15), bg=0, fonts=("thin", "tiny"), align="left", ring=1)
 # each word's rect = the sprite pieces the game shows for it (OAM dumps of the How to Play lessons, emu/tut/w*.bin):
 # END 40-88 / UNTAP 88-168 / DRAW 168-216, CHARGE 40-120 / MAIN 120-168 / COST 168-216, ATTACK 0-48 / TARGET 48-112 /
 # BLOCK 112-160. (Before: TARGET 48-100 / BLOCK 100-168, so BLOCK's B showed after TARGET as an 'E' and BLOCK as '3LOCK'.)
@@ -167,10 +167,10 @@ DUEL_LABELS = ([([(0, 0, r)], (0, 1, r[2] - r[0], 15), t, STEP) for r, t in STEP
 # as trump card). White F (antialias 3) on 2. The glyphs are 10 px tall: their top two rows are in the window pieces
 # above the bottom line (screen y 105: sheet (104-128, 32), (104-136, 40), (104-128, 48), rows 6-7), cleared to 2.
 PROMPT = [(0, 0, (64, 56, 256, 64)), (192, 0, (0, 64, 64, 72))]
-PSTYLE = dict(ink=15, inkset=(3, 15), bg=2, fonts=("thin", "tiny"), align="rim.")
+PSTYLE = dict(ink=15, inkset=(3, 15), bg=2, fonts=("thin", "tiny"), align="left")
 PROMPT_TOPS = [(104, 32, 128, 40), (104, 40, 136, 48), (104, 48, 128, 56)]
 def prompt_labels(line1, line2):
-    return ([(PROMPT, (1, 0, 80, 8), line1, PSTYLE), (PROMPT, (80, 0, 81, 8), "", PSTYLE), (PROMPT, (81, 0, 160, 8), line2, PSTYLE),
+    return ([(PROMPT, (0, 0, 1, 8), "", PSTYLE), (PROMPT, (1, 0, 80, 8), line1, PSTYLE), (PROMPT, (80, 0, 81, 8), "", PSTYLE), (PROMPT, (81, 0, 160, 8), line2, PSTYLE),
              (PROMPT, (160, 0, 256, 8), "START: asso", PSTYLE)]
             + [([(0, 0, r)], (0, 6, r[2] - r[0], 8), "", PSTYLE) for r in PROMPT_TOPS])
 
@@ -219,11 +219,11 @@ BLOCKS = [
     (0x70442C, DUEL_LABELS),
     (0xE03B4, LIB_LABELS),
     (0xFA010, []),
-    (0xDCB78, [([(0, 0, (0, 0, 40, 16))], (5, 1, 40, 11), "Menu", HEAD), ([(0, 0, (80, 0, 144, 16))], (5, 1, 64, 11), "Filtro", HEAD)]
+    (0xDCB78, [([(0, 0, (0, 0, 40, 16))], (5, 1, 40, 11), "Menu", HEAD), ([(0, 0, (80, 0, 144, 16))], (5, 1, 64, 11), "Aggiungi", HEAD)]
               + prompt_labels("Quante copie", "aggiungere?")),
     # the trade screen's copy (needs a link partner; not seen): tiles identical to the deck tune sheet's take over its
     # English (main()), its own prompt is redrawn here
-    (0x104A90, [([(0, 0, (0, 0, 40, 16))], (5, 1, 40, 11), "Menu", HEAD), ([(0, 0, (80, 0, 144, 16))], (5, 1, 64, 11), "Filtro", HEAD)]
+    (0x104A90, [([(0, 0, (0, 0, 40, 16))], (5, 1, 40, 11), "Menu", HEAD), ([(0, 0, (80, 0, 144, 16))], (5, 1, 64, 11), "Aggiungi", HEAD)]
                + prompt_labels("Quante copie", "dare?")),
 ]
 
@@ -269,7 +269,8 @@ def main():
                     if v.get(x, y) in st["inkset"]: v.put(x, y, st["bg"])
             if st.get("enh"):                       # one size for a whole set of words: English font at a fixed height
                 m = textgfx.en_mask(text, 1); h = st["enh"]
-                m = textgfx.resample(m, min(x1 - x0 - 2, max(1, round(len(m[0]) * h / len(m)))), h)
+                if round(len(m[0]) * h / len(m)) > x1 - x0 - 2: m = textgfx.small_mask(text, "thin")      # squeezed, its letters would touch
+                m = textgfx.resample(m, min(x1 - x0 - 2, len(m[0]), max(1, round(len(m[0]) * h / len(m)))), h)
                 tx = x0 + (x1 - x0 - len(m[0])) // 2; ty = y0 + (y1 - y0 - h) // 2
                 for yy in range(h):
                     for xx in range(len(m[0])):

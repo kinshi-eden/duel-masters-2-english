@@ -9,7 +9,7 @@ patch."""
 import sys, os, re, struct, zlib
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from codec import encode
+from codec import encode, CANON
 from strtables import raw_string
 HDR = re.compile(r"^#### ([0-9A-F]{6}):(\d{3}) @([0-9A-F]{6}) term=([0-9A-F]{2})$", re.M)
 TEXT_START, TEXT_END = 0x800000, 0xC00000
@@ -23,19 +23,30 @@ SCROLL_STRIDE = 8
 SCROLL_ENTRIES = 500
 SCROLL_TEXT = (0x13C2BC, 0x14047C)            # kanji card text, index = card id (256 + 242 entries)
 SCROLL_BANKS = {0x13C2BC, 0x14047C, 0x12CBF8, 0x12DD90}
-NAME_PX = 6 * 12      # assumed width of <CMD 0A> (player name, up to 6 wide capitals)
+NUMBER_PX = 10        # assumed width of <CMD 07> / <CMD 08> (a number of one digit)
+NAME_PX = 6 * 12      # assumed width of <CMD 0A> / <CMD 0B> (player name, up to 6 wide capitals) ...
+CARD_PX = 123         # ... in the duel messages the widest short card name (Bolmeteus Steel D.)
+CARD_BANKS = {0x134680, 0x144F7C}
+DUEL_BLOCKS = 18      # tile blocks (24 px of a line) in the duel's text box; the 19th overwrites the first letters of the page
+NAME_KIND = {(0x144F7C, i): NAME_PX for i in (24, 25, 26, 191)}                    # players: who goes first, who wins
+NAME_KIND[(0x144F7C, 16)] = 121                                                    # widest card with a shield trigger
+NAME_KIND.update({k: CARD_PX for k in ((0x1339DC, 2), (0x1339DC, 68), (0x14290C, 226), (0x14B858, 120))})
+NAME_KIND.update({(0x12FCBC, i): CARD_PX for i in (122, 126, *range(247, 252))})      # how many copies: deck, trade
+NAME_KIND.update({(0x1321A4, i): CARD_PX for i in range(92, 97)})
 import json as _json
 _WPATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "build", "en_widths.json")
 EN_W = {int(k, 16): v for k, v in _json.load(open(_WPATH)).items()} if os.path.exists(_WPATH) else {}
 
-def line_widths(text):
-    """pixel width per line with the VWF: ASCII from the English font, other glyphs 12 px, tags 0"""
+def line_widths(text, name=NAME_PX, number=NUMBER_PX):
+    """pixel width per line with the VWF: ASCII from the English font, other glyphs 12 px, tags 0, inserted names
+    (<CMD 0A>, <CMD 0B>) `name` px"""
     out = []
     for line in re.split(r"<wait>\n?|\n|<F7>", text):
         w = 0
-        for m in re.finditer(r"<CMD 0A>|<[^>]*>|\[[0-9A-F]{2}\]|\{F0[0-9A-F]{2}\}|\{K[0-9A-F]{3}\}|(.)", line):
+        for m in re.finditer(r"<CMD 0[78AB]>|<[^>]*>|\[[0-9A-F]{2}\]|\{F0[0-9A-F]{2}\}|\{K[0-9A-F]{3}\}|(.)", line):
             t = m.group(0)
-            if t == "<CMD 0A>": w += NAME_PX
+            if t in ("<CMD 0A>", "<CMD 0B>"): w += name
+            elif t in ("<CMD 07>", "<CMD 08>"): w += number
             elif m.group(1) is None: w += 0 if t.startswith("<") else 12
             else:
                 b = encode(t)
@@ -106,6 +117,8 @@ def main():
     for f in sorted(os.listdir(sdir)):
         if not (f.startswith("bank_") and f.endswith(".txt")): continue
         for table, idx, off, term, text in parse(os.path.join(sdir, f)):
+            bad = [c for c in text if CANON.get(c, ('', 0))[1] >= 0x300]
+            if bad: raise SystemExit("%06X:%03d: DM2 cannot print %s (its text reader knows no F3 codes)" % (table, idx, "".join(bad)))
             new = encode(text) + bytes([term])
             old, oterm = raw_string(src, off)
             if new == old + bytes([oterm]): unchanged += 1; continue
@@ -113,8 +126,13 @@ def main():
             for page in ([] if table in SCROLL_BANKS else re.split(r"<wait>\n?", text)):
                 if len([l for l in page.split("\n") if re.sub(r"<[^>]*>", "", l)]) > 2:
                     print("WARNING %06X:%03d has a page with more than 2 lines: %r" % (table, idx, page[:60]))
-            if any(w > MAX_LINE for w in line_widths(text)):
-                print("WARNING %06X:%03d has a line wider than %d px: %s" % (table, idx, MAX_LINE, max(line_widths(text))))
+            name = NAME_KIND.get((table, idx), CARD_PX if table in CARD_BANKS else NAME_PX)
+            for page in (re.split(r"<wait>\n?|<F7>", text) if table in CARD_BANKS else []):
+                blocks = sum(-(-w // 24) for w in line_widths(page, name, 2 * NUMBER_PX + 2))      # (a number can have two digits)
+                if blocks > DUEL_BLOCKS: print("WARNING %06X:%03d needs %d tile blocks, the duel box has %d: %r" % (table, idx, blocks, DUEL_BLOCKS, page[:60]))
+            widths = line_widths(text, name)
+            if any(w > MAX_LINE for w in widths):
+                print("WARNING %06X:%03d has a line wider than %d px: %s" % (table, idx, MAX_LINE, max(widths)))
             if new not in placed:
                 if cur + len(new) > limit: raise SystemExit("out of space")
                 d[cur:cur + len(new)] = new; placed[new] = cur; cur += len(new)

@@ -5,77 +5,77 @@ What will <CMD 0A> do?
 Use this creature's ↺ability.
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 134680:002 @133DAB term=F8
-For Arc Vine's ↺ability,
+For Arc Bine's ↺ability,
 choose a Light creature to tap.
 #### 134680:003 @133DD8 term=F8
-For F. Megacluster's ↺ability,
+For Fort Megacluster's ↺ability,
 choose a Water creature to tap.
 #### 134680:004 @133E06 term=F8
-For Grazaldo's ↺ability,
+For Gigazald's ↺ability,
 choose a Darkness creature to tap.
 #### 134680:005 @133E33 term=F8
-For Executor's ↺ability,
+For Executo's ↺ability,
 choose a Fire creature to tap.
 #### 134680:006 @133E62 term=F8
-For Babylon's ↺ability,
+For Vosh's ↺ability,
 choose a Nature creature to tap.
 #### 134680:007 @133E8F term=F8
-Arc Vine's ability taps
+Arc Bine's ability taps
 creatures in the battle zone.
 #### 134680:008 @133EBA term=F8
-F. Megacluster's ability
+Fort Megacluster's ability
 draws a card.
 #### 134680:009 @133ED6 term=F8
 Gigazald's ability makes
 your opponent discard.
 #### 134680:010 @133EF8 term=F8
-Executor's ability
+Executo's ability
 powers up a creature.
 #### 134680:011 @133F20 term=F8
-Babylon's ability puts a deck
+Vosh's ability puts a deck
 card into the mana zone.
 #### 134680:012 @133F47 term=F8
 Cosmogold's ↺ability returns
 a spell from mana to hand.
 #### 134680:013 @133F74 term=F8
-Admis's ↺ability lets you
+Adomis's ↺ability lets you
 look at 1 shield.
 #### 134680:014 @133F92 term=F8
-Goule Chain's ↺ability taps
+Chen Treg's ↺ability taps
 a creature in the battle zone.
 #### 134680:015 @133FC0 term=F8
 Aeropica's ↺ability returns
 a creature to the hand.
 #### 134680:016 @133FED term=F8
-Shineshell C.'s ↺ability
-draws a card.
+Neon Cluster's ↺ability
+draws 2 cards.
 #### 134680:017 @13400B term=F8
 Sopian's ↺ability makes a
 creature unblockable.
 #### 134680:018 @134031 term=F8
-Tank Man's ↺ability destroys
+Tank Mutant's ↺ability destroys
 an opposing creature.
 #### 134680:019 @13405B term=F8
-Paul's ↺ability gives
+Lupa's ↺ability gives
 a creature Slayer.
 #### 134680:020 @13407F term=F8
 Grim Soul's ↺ability returns
 a Darkness creature to hand.
 #### 134680:021 @1340AE term=F8
-Pikap's Driver's ↺ability
+Rikabu's Screwdriver's ↺ability
 destroys an opposing blocker.
 #### 134680:022 @1340DD term=F8
 Migasa's ↺ability gives
 a creature Double Breaker.
 #### 134680:023 @134102 term=F8
-Muramasa Lizard's ↺ability
+Legionnaire Lizard's ↺ability
 gives Speed Attacker.
 #### 134680:024 @13412A term=F8
 Charmilia's ↺ability puts a
 creature from deck into hand.
 #### 134680:025 @134153 term=F8
-Blessing Totem's ↺ability puts a
-graveyard card into the mana zone.
+Bliss Totem's ↺ability puts up to
+3 graveyard cards into mana.
 #### 134680:026 @134182 term=F8
 Mighty Bandit's ↺ability
 powers up a creature.
@@ -118,7 +118,7 @@ Choose your creatures to return
 from the battle zone to hand.
 #### 134680:040 @134378 term=F8
 Choose <CMD 07> opposing creatures to
-return from the battle zone to hand.
+return to the owner's hand.
 #### 134680:041 @1343A6 term=F8
 For Daidalos's attack/↺ability,
 choose 1 creature to destroy.
@@ -150,11 +150,11 @@ creature in the battle zone.
 Search your deck for 1 Armored
 Dragon and put it into your hand.
 #### 134680:051 @134549 term=F8
-Each player puts the top 2 cards of
-their deck into shields face down.
+Each player puts the top 2 cards
+of their deck into their shields.
 #### 134680:052 @134571 term=F8
-Add any number of cards to shields,
-then put as many shields in hand.
+Put any number of cards in shields,
+then as many shields into hand.
 #### 134680:053 @1345A2 term=F8
 Choose any number of cards from
 your hand to add to your shields.

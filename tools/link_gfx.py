@@ -24,7 +24,7 @@ def main():
         others = [(a, ww, 3) for a, ww, _, _ in HEADERS if a != m]
         v = MapView(s, rom, m, w=w, h=3, maps=others)
         v.unshare(rect)
-        title_gfx.erase(v, rect)
+        title_gfx.erase(v, rect, (INK, 14, INK2, OUT))
         x0, y0, x1, y1 = rect
         pts, wd = title_gfx.mask(text)
         if wd > x1 - x0:

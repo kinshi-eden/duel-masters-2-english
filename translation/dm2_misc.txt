@@ -57,6 +57,9 @@ Ugh...
 #### 14290C:215
 Wha...!?
 I... I lost?
+#### 14290C:221
+Summon like crazy, attack like crazy!
+Crush pests with Darkness spells!
 #### 14290C:235
 Sho
 #### 14290C:236
@@ -101,7 +104,7 @@ Wh-
 #### 14F060:083
 Melon
 #### 14F060:212
-{^216}☹Jamira Death{K29D}
+{^216}☹Jami Landes{K29D}
 Jamira's Set 6 deck.
 This time the target is your
 foe's mana! Boost your mana

@@ -33,11 +33,12 @@ for f in os.listdir(os.path.join(B, "script_jp")):
         for m in re.finditer(r"^#### ([0-9A-F]{6}):(\d{3}) @([0-9A-F]{6})", open(os.path.join(B, "script_jp", f), encoding="utf-8").read(), re.M):
             offs2.setdefault(m.group(1), {})[int(m.group(2))] = int(m.group(3), 16)
 # DM3 patches exactly as DM3's merge.py collects them (later files override earlier ones)
+# 品 is DM3's triple breaker icon (a code DM2 cannot print); DM2's own icon is glyph 27A
 TR = os.path.join(D3, "translation"); pat = {}
 for f in sorted(os.listdir(TR)):
     if f.endswith(".txt"):
         for b, i, body in entries(open(os.path.join(TR, f), encoding="utf-8").read()):
-            pat.setdefault(b, {})[i] = body
+            pat.setdefault(b, {})[i] = body.replace("品", "{K27A}")
 memory = {}
 for b, items in pat.items():
     for i, en in items.items():

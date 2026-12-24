@@ -13,6 +13,7 @@ import sys, os, struct
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 import textgfx
 from textgfx import Sheet
+from gfxcore import jp_rom
 from oamview import OAMView
 from menu_gfx import store, live_addr
 
@@ -177,7 +178,7 @@ def export(rom, jp, out):
 def main():
     rom = bytearray(open(sys.argv[1], "rb").read())
     if "--export" in sys.argv:
-        jp = bytearray(open(os.path.join(T, "..", "dm2.gba"), "rb").read())
+        jp = bytearray(jp_rom())
         export(rom, jp, os.path.join(T, "..", "analysis", "strigger")); return
     if os.path.exists(PICTURE): print("shield trigger: %d frame records laid out anew" % relayout(rom))
     for sheets, pieces, style, texts in BANNERS:

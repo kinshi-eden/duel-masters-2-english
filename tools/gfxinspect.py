@@ -3,8 +3,9 @@ palette index, a tile grid and pixel coordinates every 16 px (for picking text r
 import sys, os
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 from lzscan import lz77
+from gfxcore import jp_rom
 from montage import write_rgb
-ROM = open(os.path.join(os.path.dirname(T), "dm2.gba"), "rb").read()
+ROM = jp_rom()
 PAL = [(0, 0, 0), (40, 40, 40), (90, 90, 90), (150, 150, 150), (220, 0, 0), (0, 180, 0), (0, 0, 230), (220, 220, 0),
        (220, 0, 220), (0, 200, 200), (255, 140, 0), (140, 70, 0), (120, 0, 200), (255, 180, 180), (180, 255, 180), (255, 255, 255)]
 GRAYPAL = [(0, 0, 70)] + [(int(255 * i / 15),) * 3 for i in range(1, 16)]

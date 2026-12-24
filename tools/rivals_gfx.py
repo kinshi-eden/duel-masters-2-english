@@ -38,9 +38,9 @@ def draw(v, text):
     border = {x for x in range(W) if v.get(x, 1) == 15 and v.get(x, 14) == 15}
     for y in range(2, 14):
         row = [v.get(x, y) for x in range(W) if x not in border]
-        fill = max(set(c for c in row if c != 15), key=row.count)
-        for x in range(W):
-            if x not in border and v.get(x, y) == 15: v.put(x, y, fill)
+        fill = max(set(c for c in row if c not in (14, 15)), key=row.count)
+        for x in range(W):          # 14: the last kanji of 牛次郎 / カブト丸 has its own white
+            if x not in border and v.get(x, y) in (14, 15): v.put(x, y, fill)
     inner = [x for x in range(W) if x not in border]
     x0 = min(inner) + (1 if border else 0); x1 = max(inner) + (0 if border else 1)
     m = textgfx.en_mask(text, 1)
@@ -70,6 +70,7 @@ def free_duel(rom):
     m = textgfx.en_mask("FREE DUEL", 2)
     h, w = len(m), len(m[0])
     tx = x0 + (x1 - x0 - w) // 2; ty = 8 - h // 2
+    v.unshare((tx - 1, y0, tx + w + 1, y1))      # a word wider than BANNER would draw into the empty tile of the whole screen
     pts = {(tx + x, ty + y) for y in range(h) for x in range(w) if m[y][x]}
     for (px, py) in pts:
         for dx in (-1, 0, 1):

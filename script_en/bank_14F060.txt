@@ -406,7 +406,7 @@ your moment to summon it!
 #### 14F060:177 @14C86C term=FC
 　　　　　　☹Splash{K29D}
 Sho's Set 3 deck.
-Humanoid speed, backed up by
+Human speed, backed up by
 water and light spells! Fire attack,
 water hand control, light defense:
 a deck that wants it all!
@@ -697,7 +697,7 @@ Death Cruzer! If Damudo is out
 when you summon Death Cruzer,
 it can take enemy creatures too!
 #### 14F060:212 @14DACA term=FC
-　　　　 ☹Jamira Death{K29D}
+　　　　  ☹Jami Landes{K29D}
 Jamira's Set 6 deck.
 This time the target is your
 foe's mana! Boost your mana
@@ -966,7 +966,7 @@ away with Scarlet Skyterror.
 　　　　　 ☹Evo Rush{K29D}
 A Set 2 deck.
 An evolution creature deck with
-2 races: Humanoid, Liquid People.
+2 races: Human, Liquid People.
 Collecting the cards is tough,
 but its strength is guaranteed!
 #### 14F060:247 @14EBA5 term=FC

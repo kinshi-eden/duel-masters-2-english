@@ -1,10 +1,11 @@
 """findtitle.py DUMP.bin [BG] [SB] - find the ROM copies of the title-bar tilemap (rows 0-2, BG1) seen in a RAM dump"""
 import sys, struct
 from vramview import layers, VOFF
+from gfxcore import jp_rom
 d = open(sys.argv[1], "rb").read(); V = d[VOFF:]
 bg = int(sys.argv[2]) if len(sys.argv) > 2 else 1
 L = layers(d)[bg]; sb = L["sb"]
-rom = open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__))), "dm2.gba"), "rb").read()
+rom = jp_rom()
 rows = [[struct.unpack_from("<H", V, sb + 2 * (r * 32 + i))[0] for i in range(22)] for r in range(3)]
 n = max([i for r in rows for i, e in enumerate(r) if e] + [0]) + 1
 for palfix in (8, 0):

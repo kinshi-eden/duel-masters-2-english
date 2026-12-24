@@ -19,6 +19,9 @@ TITLES = [(0x655678, "Deck Menu", RECT, 30), (0x657922, "Deck Menu", RECT, 30), 
           (0x6551C8, "Deck Balance", RECT, 30), (0x654D18, "File", (8, 2, 76, 12), 30),      # file screen: a shorter tab
           # Copy Deck (choosing the target case): an 11 x 2 strip that the game writes over the title rows, デッキコピー
           (0x657E3A, "Copy Deck", (14, 2, 86, 12), 11)]
+# second copies of two titles (same entries in the Japanese ROM): (30-wide map, copy, its width)
+COPIES = [(0x6551C8, 0x657604, 13),       # the balance screen draws its left panel from this 13-wide map
+          (0x655678, 0x657E0E, 11)]       # 11 x 2 strip: the title written back when Copy Deck ends
 INKS = (1, 3, 12, 14)
 UNIT = 0xAA
 UNIT_SHEETS = [0x6DACC0, 0x6DE624]      # deck select before a duel, and another deck screen sheet
@@ -40,6 +43,8 @@ def main():
         v = MapView(s, rom, m, w=w, h=2, maps=others)
         v.unshare(rect)
         textgfx.label(v, rect, text, ink=1, inkset=INKS, bg=15, fonts=("thin", "tiny"))
+    for src, dst, dw in COPIES:
+        for r in (0, 1): rom[dst + 2 * dw * r:dst + 2 * dw * (r + 1)] = rom[src + 60 * r:src + 60 * r + 2 * dw]
     for sh, m, text, rect in OWN_TITLES:
         ls = Sheet(rom, sh); v = MapView(ls, rom, m, w=30, h=2)
         v.unshare(rect); textgfx.label(v, rect, text, ink=1, inkset=INKS, bg=15, fonts=("thin", "tiny"))

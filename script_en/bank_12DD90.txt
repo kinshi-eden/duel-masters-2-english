@@ -175,7 +175,7 @@
 #### 12DD90:035 @12DA4F term=FC
 ・Evolution: Put on one of your
 　Horned Beasts.
-{K279} Double breaker
+・Double breaker
 ・When you put this creature into
 　the battle zone, search your
 　deck. You may take a nature

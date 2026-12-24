@@ -14,6 +14,9 @@ a Darkness creature to hand.
 #### 134680:024
 Charmilia's ↺ability puts a
 creature from deck into hand.
+#### 134680:027
+Millstone Man's ↺ability puts
+enemy deck cards in the graveyard.
 #### 134680:034
 Choose a Giant Insect from the
 deck and put it into the hand.
@@ -28,7 +31,7 @@ Choose your creatures to return
 from the battle zone to hand.
 #### 134680:040
 Choose <CMD 07> opposing creatures to
-return from the battle zone to hand.
+return to the owner's hand.
 #### 134680:042
 For Daidalos's attack/↺ability,
 1 creature was destroyed.
@@ -36,11 +39,11 @@ For Daidalos's attack/↺ability,
 Search your deck for 1 Armored
 Dragon and put it into your hand.
 #### 134680:051
-Each player puts the top 2 cards of
-their deck into shields face down.
+Each player puts the top 2 cards
+of their deck into their shields.
 #### 134680:052
-Add any number of cards to shields,
-then put as many shields in hand.
+Put any number of cards in shields,
+then as many shields into hand.
 #### 134680:055
 Choose up to 3 cards in your
 graveyard; return them to your deck.
@@ -93,10 +96,10 @@ graveyard into the shields.
 Discard 1 card from your hand to
 return Gigastand to your hand.
 #### 144F7C:040
-Discarded <CMD 0A> and returned
-Gigastand to your hand.
+Discarded <CMD 0A> and
+returned Gigastand to your hand.
 #### 144F7C:043
-Return <CMD 0A> to the hand?
+Return <CMD 0A>?
 {@}Return{@}Don't<CMD 2C 03 02 0C 02>
 #### 144F7C:044
 <CMD 0A> returned from
@@ -144,8 +147,8 @@ into the mana zone.
 Choose a creature from your
 deck and put it into your hand.
 #### 144F7C:081
-Put <CMD 0A> from the deck
-into the hand.
+Put <CMD 0A> from
+the deck into the hand.
 #### 144F7C:082
 Search your deck for 1 spell
 and put it into your hand.
@@ -164,8 +167,8 @@ the mana zone to the hand.
 Choose 1 card in your mana zone
 and return it to your hand.
 #### 144F7C:096
-Reveal the top 4 cards of the deck;
-put all Water cards into your hand.
+Reveal the top 4 cards; put all
+Water cards into your hand.
 #### 144F7C:097
 Put the Water cards into the hand.
 #### 144F7C:099
@@ -184,14 +187,14 @@ the mana zone to the hand.
 Put the shield <CMD 0A>
 into the graveyard.
 #### 144F7C:113
-Choose 1 creature of cost 6 or more
-in your mana zone; return it to hand.
+Choose 1 creature of cost 6+ in
+your mana zone; return it to hand.
 #### 144F7C:116
 Returned the opponent's creatures
 and mana cards to the hand.
 #### 144F7C:117
-Choose up to <CMD 07> cards in your
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in your
+mana zone to return to hand.
 #### 144F7C:120
 Your opponent discards
 their whole hand.
@@ -208,11 +211,11 @@ of the deck.
 Choose a spell from your deck
 and put it into your hand.
 #### 144F7C:141
-Choose up to <CMD 07> cards in the
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in the
+mana zone to return to hand.
 #### 144F7C:143
-Return all creatures with power
-2000 or less to their hands.
+Return all power 2000 or less
+creatures to their owners' hands.
 #### 144F7C:144
 Choose 1 creature in the battle
 zone and return it to the hand.
@@ -277,8 +280,8 @@ and put it into your hand.
 Put the top card of 1 opposing
 evolution creature in the graveyard.
 #### 144F7C:178
-Choose up to <CMD 07> opposing creatures
-in the battle zone and tap them.
+Choose opposing creatures to tap
+in the battle zone (up to <CMD 07>).
 #### 144F7C:179
 Return Angel C. and Demon C.
 from your graveyard to your hand.
@@ -286,8 +289,8 @@ from your graveyard to your hand.
 Returned Angel C. and Demon C.
 from the graveyard to the hand.
 #### 144F7C:181
-Reveal the top 5 cards; put the
-Light and Darkness cards into hand.
+Reveal the top 5 cards; put Light
+and Darkness cards into your hand.
 #### 144F7C:182
 Put the Light and Darkness cards
 into the hand.
@@ -330,16 +333,19 @@ or less; return it to the hand.
 Search your deck for 1 Water
 card and put it into your hand.
 #### 144F7C:202
-Choose 1 Darkness creature in your
-graveyard; return it to your hand.
+Return 1 Darkness creature from
+your graveyard to your hand.
 #### 144F7C:206
 Return all creatures in your
 mana zone to your hand.
 #### 144F7C:209
 Choose 1 card in your opponent's
 mana zone; return it to their hand.
+#### 144F7C:211
+3-Eyed Dragonfly gained
+Double Breaker and power +2000.
 #### 144F7C:213
-Draw a card with <CMD 0A>?
+Draw with <CMD 0A>?
 {@}Yes{@}No   Deck: <CMD 07><CMD 17 00 02 06 02>
 #### 144F7C:216
 Check the cards that
@@ -354,8 +360,8 @@ creatures go on top of the deck.
 Return <CMD 0A>?
 {@}Yes{@}No<CMD 2C 03 02 0C 02>
 #### 144F7C:226
-<CMD 0A> returned from the
-graveyard to the mana zone.
+<CMD 0A> returned from
+the graveyard to the mana zone.
 #### 144F7C:229
 Damudo's ability destroys all
 creatures with power 3000 or less.
@@ -390,5 +396,5 @@ to their owners' hands.
 Destroy all of your creatures
 in the battle zone.
 #### 144F7C:255
-Both players shuffled their hands
-into their decks and drew that many.
+Both players shuffled their hand
+into their deck and drew as many.

@@ -378,7 +378,7 @@ I'll control the field and grind!
 Nature & Light Big Creature deck
 Finish 'em with one big blast!
 #### 12FCBC:122 @12EF80 term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:123 @12EFB2 term=FC
 Finish tuning your deck?
@@ -390,7 +390,7 @@ Restore the deck and go back?
 #### 12FCBC:125 @12F01C term=FC
 　　Victory
 #### 12FCBC:126 @12F025 term=FC
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 　　0　　1　　  2　　3　　 4
 #### 12FCBC:127 @12F046 term=FC
 Is this card OK?
@@ -507,13 +507,13 @@ Shaper Blue
 #### 12FCBC:174 @12F421 term=FC
 Bounce Beat
 #### 12FCBC:175 @12F42C term=FC
-Jamila Poison
+Jamira Poison
 #### 12FCBC:176 @12F438 term=FC
-Jamila Viper
+Jamira Viper
 #### 12FCBC:177 @12F444 term=FC
-Jamila Venom
+Jamira Venom
 #### 12FCBC:178 @12F44F term=FC
-Jamila Nox
+Jamira Nox
 #### 12FCBC:179 @12F459 term=FC
 　 Black Dot
 #### 12FCBC:180 @12F462 term=FC
@@ -685,19 +685,19 @@ see your rivals' deck recipes!<wait>
 Study the decks your rivals
 use and learn from them!
 #### 12FCBC:247 @12FB65 term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:248 @12FB97 term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:249 @12FBC9 term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:250 @12FBFB term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:251 @12FC2D term=FC
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 　　0　1　  2　3　 4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 12FCBC:252 @12FC5F term=FC
 Which screen shows first?

@@ -461,7 +461,7 @@ goes to the graveyard.<wait>
 If they tie, both creatures
 go to the graveyard.<F6>
 #### 14B858:082 @14A970 term=FC
-As long as you have creatures that
+While you have creatures that
 can attack, you can keep attacking.<F6>
 #### 14B858:083 @14A999 term=FC
 Now let's try attacking
@@ -625,8 +625,8 @@ Linked with Duel Masters GC.
 Don't unplug the GBA cable
 or turn off the power.
 #### 14B858:120 @14B1CA term=F8
-Link successful!
-Got the secret card <CMD 0A>
+Link successful! You got the
+secret card <CMD 0A>
 and Deck Recipe 100!
 #### 14B858:121 @14B1F5 term=F8
 Link successful!
@@ -676,7 +676,7 @@ you unable to build a deck!<wait>
 Trade anyway?
 　　　 Yes　　　  No<CMD 18 03 02 0C 02>
 #### 14B858:136 @14B3FC term=F8
-The trade was cancelled.
+The trade was canceled.
 Please press the A Button.
 #### 14B858:137 @14B41D term=F8
 Data saved.<wait>

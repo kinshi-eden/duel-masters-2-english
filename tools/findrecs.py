@@ -2,7 +2,8 @@
 followed by the normal copy) in the data around each menu sheet of the asset table 0x6E7488 (sheet, palette)."""
 import sys, os, struct, json
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
-rom = open(os.path.join(os.path.dirname(T), "dm2.gba"), "rb").read()
+from gfxcore import jp_rom
+rom = jp_rom()
 from lzscan import lz77
 def u16s(a, n): return list(struct.unpack_from("<%dH" % n, rom, a))
 res = {}

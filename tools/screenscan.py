@@ -5,6 +5,7 @@ import sys, os, struct, json
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T); sys.path.insert(0, T)
 from lzscan import lz77
 from vramview import layers, VOFF
+from gfxcore import jp_rom
 
 _BLOCKS = None
 def blocks(rom):
@@ -53,7 +54,7 @@ def mapsource(V, L, rom):
 
 def main():
     d = open(sys.argv[1], "rb").read(); V = d[VOFF:VOFF + 0x18000]
-    rom = open(sys.argv[2] if len(sys.argv) > 2 else os.path.join(B, "dm2.gba"), "rb").read()
+    rom = open(sys.argv[2], "rb").read() if len(sys.argv) > 2 else jp_rom()
     for L in layers(d):
         if not L["on"]: continue
         print("BG%d cb %04X sb %04X size %d" % (L["bg"], L["cb"], L["sb"], L["size"]))
