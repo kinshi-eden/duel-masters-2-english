@@ -1,7 +1,7 @@
 Duel Masters 2 - Kirifuda Shoubu Ver. - English translation patch (fan translation)
 ==================================================================================
 
-Build date: 7 December 2026
+Build date: 25 December 2026
 
 What you need
   Your own copy of the Japanese ROM:
@@ -19,9 +19,9 @@ How to patch
 
   The English ROM is 16 MB:
       16,777,216 bytes
-      CRC32   E3E501B6
-      MD5     011642e09e829db3d54d8b19ad6bf383
-      SHA-1   9f69d93ace672655c0d30fed9f8f2c15e5247179
+      CRC32   AF24072C
+      MD5     62389d333a022f06c321adff84b108de
+      SHA-1   851b8a3b8d0e3fd2e91bdfbb298134e30788c1a4
 
   IPS patches do not check the ROM you give them. If the result has another CRC32, or the game does not
   start, check the ROM above (unpatched, not headered, not trimmed) and patch again.
@@ -41,8 +41,21 @@ Good to know
   - Every password has an English word, typed on the ABC tab; the original Japanese passwords work too
     (all 79 are listed below). The kana keyboards stay for them. For names, use the ABC tab.
   - Rival strength (Weak / Normal / Strong) can be changed later under DM Center > Options.
-  - Still in Japanese: the pack box art (a picture) and the staff credits of the ending. The trade screen
-    could not be reached in testing (it needs a link partner); its English is in place but unseen.
+  - Still in Japanese: the pack box art (a picture) and the staff credits of the ending.
+  - Not tested: link duels and trades between two systems. The trade screens were only checked by opening
+    them directly, without a link partner.
+
+Changes since the release of 7 December 2026
+  Saves keep working.
+  - Messages with long card names no longer run out of the box or lose their first letters.
+  - Now in English: the card viewers in duels, the title of the duel status screen, the opponents' titles in the
+    Arena, the Duel Temple tower, the title of the link error screen and the link trade screens.
+  - Fixed pictures: the labels of the town tour, the Deck Balance and Deck Menu titles, leftover Japanese pixels in
+    title bars, some rival names, the Link Trade menu and the count window. The triple breaker icon shows on six cards.
+  - Ability messages and Arena tips use the real card names, and the messages of some tap abilities say how many cards
+    or creatures they affect.
+  - Several card texts corrected (Cocco Lupia, Parthia, Stained Glass, Metalwing Skyterror and the grammar of four
+    others). The names of rivals and decks are the same everywhere.
 
 Passwords
   Enter them under DM Center > Password. Type the English word on the ABC tab (R switches tabs), then

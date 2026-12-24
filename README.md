@@ -28,7 +28,7 @@ python -I tools/extract.py dm2.gba script_jp
 python -I tools/build.py
 ```
 
-It writes `build/DM2_EN.gba` (the English ROM, 16 MB, CRC32 `E3E501B6`), `build/DM2_EN.ips` (the release patch;
+It writes `build/DM2_EN.gba` (the English ROM, 16 MB, CRC32 `AF24072C`), `build/DM2_EN.ips` (the release patch;
 checked by applying it) and `build/DM2_EN.bps`. `build/DM2_EN.nogfx.gba` is the ROM before the graphics steps, for
 testing a single `*_gfx.py` step.
 
@@ -41,6 +41,9 @@ The English title logo of the release is a picture, `analysis/title/logo_en.png`
 (it is built on the game's own logo). Without it, `logo_gfx.py` draws its own subtitle, so a ROM built from this
 repository alone differs from the release ROM in the title logo (and in its CRC32). The "Shield Trigger activated!"
 banner, `analysis/strigger/strigger_en.png`, is included.
+
+A normal build does not touch `release/` or the checksums in the READMEs. The release files are written only on request,
+with `python -I tools/build.py --release`, and only if that logo picture is there.
 
 Banner letters (WIN!, the rival strength words) come from `tools/banner_masks.json`. A new text or size needs Pillow
 and the Arial Black font once: the build stops and prints the command (`python tools/textgfx.py --mask ...`).
@@ -75,11 +78,11 @@ python italian/build_italian.py
 ```
 
 It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
-`build/italian/build/DM2_IT.gba` and its patches. The release ROM has CRC32 `F58FB8AB`; as in the English build, a ROM built
+`build/italian/build/DM2_IT.gba` and its patches. The release ROM has CRC32 `09DFE889`; as in the English build, a ROM built
 from this repository alone differs from it in the title logo.
 
 A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
-and set names stay in English. This is a first version: it was only partly checked in an emulator and has not been
+and set names stay in English. The translation was only partly checked in an emulator and has not been
 proofread by a native speaker yet, so corrections are welcome.
 
 ## Licence
