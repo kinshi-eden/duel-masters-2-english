@@ -4,10 +4,13 @@ Fan translation of the Japan-only Game Boy Advance game **Duel Masters 2 - Kirif
 the translated script and the tools that build the English ROM and the patch. It contains
 no ROM; everything game-specific is read from your own copy of the Japanese ROM during the build.
 
-Just want to play? Use [`release/`](release): the IPS patch `Duel Masters 2 (English).ips` and its README.
+Just want to play? **[Download the English patch](https://github.com/kinshi-eden/duel-masters-2-english/releases/latest/download/Duel.Masters.2.English.zip)** (zip), unpack it and apply
+`Duel Masters 2 (English).ips` to your Japanese ROM (the README in the zip has the checksums, the details and all passwords).
 
-**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): apply `Duel Masters 2 (Italian).bps` to the same Japanese ROM
-(instructions in Italian: `release/italian/LEGGIMI.txt`).
+**Italiano:** there is also an Italian version: [download the Italian patch](https://github.com/kinshi-eden/duel-masters-2-english/releases/latest/download/Duel.Masters.2.Italian.zip)
+(zip) and apply `Duel Masters 2 (Italian).bps` to the same Japanese ROM (instructions in Italian: `LEGGIMI.txt` in the zip).
+
+All versions and what changed: [Releases](https://github.com/kinshi-eden/duel-masters-2-english/releases). The same files, with screenshots, are in [`release/`](release).
 
 Related: [Duel Masters 1](https://github.com/kinshi-eden/duel-masters-1-english), [Duel Masters 3](https://github.com/kinshi-eden/duel-masters-3-english).
 
